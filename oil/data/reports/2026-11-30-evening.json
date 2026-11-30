@@ -1,0 +1,294 @@
+{
+  "title": "F-Issue Report",
+  "subtitle": "뉴스 모니터링",
+  "base_date": "2026-11-30",
+  "slot": "evening",
+  "period_start": "2026-11-30T08:00:00+09:00",
+  "period_end": "2026-11-30T17:00:00+09:00",
+  "period_label": "2026-11-30 08:00 ~ 2026-11-30 17:00",
+  "generated_at": "2026-11-30T17:02:36.812445+09:00",
+  "keywords": [
+    "유가담합",
+    "유가 담합",
+    "정유사 담합",
+    "기름값 담합",
+    "석유 담합",
+    "휘발유 담합",
+    "경유 담합",
+    "주유소 담합",
+    "정유업계 담합",
+    "석유제품 담합",
+    "유류가격 담합",
+    "공정위 유가 담합",
+    "공정거래위원회 정유사 담합"
+  ],
+  "total_raw_count": 30,
+  "total_enriched_input_count": 5,
+  "total_in_period_unique_count": 4,
+  "total_unknown_time_count": 0,
+  "total_outside_period_count": 0,
+  "total_deduped_count": 3,
+  "total_ok_count": 1,
+  "total_review_count": 2,
+  "total_excluded_count": 1,
+  "grade_counts": {
+    "A": 1,
+    "B": 0,
+    "C": 2
+  },
+  "portal_counts": {
+    "naver": 20,
+    "daum": 10,
+    "google": 0
+  },
+  "query_counts": {
+    "SK에너지 담합": 1,
+    "경유 담합": 1,
+    "공정거래위원회 정유사 담합": 1,
+    "공정위 유가 담합": 2,
+    "기름값 담합": 1,
+    "석유 담합": 2,
+    "석유제품 담합": 2,
+    "유가 담합": 3,
+    "유가담합": 3,
+    "정유사 담합": 1,
+    "주유소 담합": 1,
+    "현대오일뱅크 담합": 1,
+    "휘발유 담합": 1
+  },
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "전체 검색",
+      "message": "public search coverage limit",
+      "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+      "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+      "created_at": "2026-11-30T17:01:50.691864+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "유가담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '유가담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9C%A0%EA%B0%80%EB%8B%B4%ED%95%A9+after%3A2026-11-30+before%3A2026-12-01&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-11-30T17:01:54.567708+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "기름값 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '기름값 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EA%B8%B0%EB%A6%84%EA%B0%92+%EB%8B%B4%ED%95%A9+after%3A2026-11-30+before%3A2026-12-01&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-11-30T17:02:02.621095+09:00"
+    }
+  ],
+  "telegram_alert_log": [],
+  "source_review": [
+    {
+      "title": "오늘의 프리미엄9 콘텐츠 다이제스트(11월 30일)",
+      "url": "https://www.hankyung.com/article/202611309365i",
+      "published_at": "2026-11-30T16:29:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026.11.30 16:29",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "KCC 정몽진 '조 단위' 대형 적자를 낸 배경 …어두운 전망이 더 문제",
+      "url": "http://www.nongaek.com/news/articleView.html?idxno=97672",
+      "published_at": "2026-11-30T16:03:12+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-11-30T16:03:12+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "KB금융, 내년 전망 밝아…6.8조대 순익에 환원 8% 증가 점친다",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=679982",
+      "published_at": "2026-11-30T13:52:45+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-11-30T13:52:45+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "“경쟁사 가격 받아 입금가 올렸다”…정유사 담합 재판서 SK에너지 팀장 인정 - 하이뉴스",
+      "url": "https://www.hinews.co.kr/view.php?ud=202611301309232841cd8b879b3c_48",
+      "published_at": "2026-11-30T13:14:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 최초 등록·입력 2026-11-30 13:14",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    }
+  ],
+  "articles": [
+    {
+      "title": "오늘의 프리미엄9 콘텐츠 다이제스트(11월 30일)",
+      "url": "https://www.hankyung.com/article/202611309365i",
+      "source": "한국경제",
+      "published_at": "2026-11-30T16:29:00+09:00",
+      "snippet": "외국인이 유가 증권시장에서 2조8700억원어치를 순매수했으며 삼성전자와 SK하이닉스는 각각 4.86%, 8.20% 상승했다. 코스닥지수도 3.89% 오른 736.55에 마감한... 한솔제지는 장항공장에서 발생한 사망사고로 일부 생산라인의 가동이 중단된 데다 인쇄용지 가격 담합 에 따른 피해구제 요구에도 직면했다. 인쇄용지...",
+      "collected_at": "2026-11-30T17:01:51.614687+09:00",
+      "normalized_title": "오늘의 프리미엄9 콘텐츠 다이제스트(11월 30일)",
+      "source_normalized": "한국경제",
+      "duplicate_key": "한국경제::오늘의 프리미엄9 콘텐츠 다이제스트(11월 30일)",
+      "portals": [
+        "naver",
+        "daum"
+      ],
+      "queries": [
+        "유가 담합",
+        "유가담합"
+      ],
+      "duplicate_count": 0,
+      "canonical_url": "https://www.hankyung.com/article/202611309365i",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 최초 등록·입력 2026.11.30 16:29",
+      "verified": false,
+      "verification_reason": "원문 본문 또는 최초시각 미확인",
+      "id": "c2e2178523514556",
+      "grade": "A",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "유가",
+        "담합"
+      ],
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "KCC 정몽진 '조 단위' 대형 적자를 낸 배경 …어두운 전망이 더 문제",
+      "url": "http://www.nongaek.com/news/articleView.html?idxno=97672",
+      "source": "논객닷컴",
+      "published_at": "2026-11-30T16:03:12+09:00",
+      "snippet": "국제 유가 와 석유화학 기반 도료 주원료 가격이 치솟자, KCC는 4월 초 도료 제품 가격을 품목별로 10~40% 인상하겠다고 선제 공지했다. 그러나 정부의 물가 안정 압박과 공정거래위원회의 담합 현장조사가 이어지자 인상 카드를 전격 철회했다. KCC 정몽진 대표이사 회장 (사진=연합뉴스) 반면 노루페인트는...",
+      "collected_at": "2026-11-30T17:01:51.615267+09:00",
+      "normalized_title": "KCC 정몽진 '조 단위' 대형 적자를 낸 배경 …어두운 전망이 더 문제",
+      "source_normalized": "논객닷컴",
+      "duplicate_key": "논객닷컴::kcc 정몽진 '조 단위' 대형 적자를 낸 배경 …어두운 전망이 더 문제",
+      "portals": [
+        "naver",
+        "daum"
+      ],
+      "queries": [
+        "공정위 유가 담합",
+        "석유 담합",
+        "석유제품 담합",
+        "유가 담합",
+        "유가담합"
+      ],
+      "duplicate_count": 0,
+      "canonical_url": "http://www.nongaek.com/news/articleView.html?idxno=97672",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 published_time 2026-11-30T16:03:12+09:00",
+      "verified": false,
+      "verification_reason": "원문 본문 또는 최초시각 미확인",
+      "id": "39f31892631d2599",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "유가",
+        "석유",
+        "공정거래위원회",
+        "담합",
+        "조사"
+      ],
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "“경쟁사 가격 받아 입금가 올렸다”…정유사 담합 재판서 SK에너지 팀장 인정 - 하이뉴스",
+      "url": "https://www.hinews.co.kr/view.php?ud=202611301309232841cd8b879b3c_48",
+      "source": "하이뉴스",
+      "published_at": "2026-11-30T13:14:00+09:00",
+      "snippet": "공정위 심사관은 두 회사가 2022년 2월부터 올해 3월까지 약 4년간 휘발유· 경유 ·등유의 입금가와 확정가, 판매 정책 등을 주고받았고, 올해 3월에는 두 차례 구체적인 입금가를 담합 했다고 판단했다. 과징금 산정 기준이 되는 관련 매출은 약 44조1000억원으로, 대부분이 4년간의 정보교환에 따른 것이다....",
+      "collected_at": "2026-11-30T17:01:51.616458+09:00",
+      "normalized_title": "“경쟁사 가격 받아 입금가 올렸다”…정유사 담합 재판서 SK에너지 팀장 인정 - 하이뉴스",
+      "source_normalized": "하이뉴스",
+      "duplicate_key": "하이뉴스::“경쟁사 가격 받아 입금가 올렸다”…정유사 담합 재판서 sk에너지 팀장 인정 - 하이뉴스",
+      "portals": [
+        "naver"
+      ],
+      "queries": [
+        "SK에너지 담합",
+        "경유 담합",
+        "공정거래위원회 정유사 담합",
+        "공정위 유가 담합",
+        "기름값 담합",
+        "석유 담합",
+        "석유제품 담합",
+        "유가 담합",
+        "유가담합",
+        "정유사 담합",
+        "주유소 담합",
+        "현대오일뱅크 담합",
+        "휘발유 담합"
+      ],
+      "duplicate_count": 1,
+      "canonical_url": "https://www.hinews.co.kr/view.php?ud=202611301309232841cd8b879b3c_48",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 최초 등록·입력 2026-11-30 13:14",
+      "verified": true,
+      "verification_reason": "발행사 본문·최초시각 확인",
+      "id": "c4ad232cb9ad8dfb",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "정유사",
+        "휘발유",
+        "경유",
+        "공정위",
+        "담합",
+        "과징금"
+      ],
+      "quality_status": "ok",
+      "status_label": "정상",
+      "status_reason": "유가담합 관련 맥락 확인"
+    }
+  ],
+  "summary": "수집 기사 3건, 발행사 본문·최초시각 확인 1건, 미확인 2건 구분",
+  "editorial_audit": {
+    "method": "automated-source-audit",
+    "raw_result_count": 30,
+    "exclusions": [
+      {
+        "url": "https://www.bloter.net/news/articleView.html?idxno=679982",
+        "title": "KB금융, 내년 전망 밝아…6.8조대 순익에 환원 8% 증가 점친다",
+        "reason": "duplicate_or_quality_exclusion"
+      }
+    ],
+    "collection_warnings": [
+      {
+        "level": "warning",
+        "portal": "naver",
+        "query": "전체 검색",
+        "message": "public search coverage limit",
+        "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+        "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+        "created_at": "2026-11-30T17:01:50.691864+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "유가담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '유가담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9C%A0%EA%B0%80%EB%8B%B4%ED%95%A9+after%3A2026-11-30+before%3A2026-12-01&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-11-30T17:01:54.567708+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "기름값 담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '기름값 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EA%B8%B0%EB%A6%84%EA%B0%92+%EB%8B%B4%ED%95%A9+after%3A2026-11-30+before%3A2026-12-01&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-11-30T17:02:02.621095+09:00"
+      }
+    ],
+    "limitations": [
+      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+    ]
+  }
+}
