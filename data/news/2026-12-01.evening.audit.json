@@ -1,0 +1,442 @@
+{
+  "date": "2026-12-01",
+  "slot": "evening",
+  "original_candidates": {
+    "schema_version": "2.6",
+    "date": "2026-12-01",
+    "report_slot": "evening",
+    "collected_at": "2026-12-01 17:01:25 KST",
+    "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS",
+    "queries": [
+      "국제유가 OR 유가 OR 원유 OR 브렌트유 OR WTI OR 두바이유",
+      "정유 OR 정유사 OR 석유제품 OR 주유소 OR 유류세 OR 휘발유 OR 경유",
+      "석유화학 OR 나프타 OR 에틸렌 OR 프로필렌 OR 화학제품",
+      "LNG OR 천연가스 OR 가스공사 OR 도시가스",
+      "최고가격제 OR 가격상한 OR 유류세 OR 석탄및석유제품",
+      "호르무즈 OR 원유 수급 OR 석유 공급망 OR OPEC",
+      "산업부 석유 OR 공정위 석유 OR 국회 유류세",
+      "생산자물가 석유제품 OR 소비자물가 유류세 OR 수입물가 원유",
+      "전력 LNG OR 에너지 국제유가 OR 물가 석유제품",
+      "경제 유가 OR 산업 에너지",
+      "정부 유류세 OR 전력 LNG",
+      "산업부 에너지 OR 기재부 물가 석유",
+      "국제유가",
+      "유가",
+      "원유",
+      "석유제품",
+      "정유",
+      "정유사",
+      "주유소",
+      "유류세",
+      "휘발유",
+      "경유",
+      "석유화학",
+      "나프타",
+      "LNG",
+      "천연가스",
+      "최고가격제",
+      "호르무즈",
+      "전력 LNG",
+      "에너지 국제유가",
+      "물가 석유제품",
+      "생산자물가 석유제품"
+    ],
+    "time_window": "2026-12-01 08:00~2026-12-01 17:00 KST",
+    "summary": "△석유 최고가격제·유류세 등 가격 안정 정책 △정유·석유화학 업계 실적·원가·제품 가격 △물가 지표와 에너지 비용 부담 △정부·국회 에너지 정책",
+    "topics": [
+      "석유 최고가격제·유류세 등 가격 안정 정책",
+      "정유·석유화학 업계 실적·원가·제품 가격",
+      "물가 지표와 에너지 비용 부담",
+      "정부·국회 에너지 정책"
+    ],
+    "articles": [
+      {
+        "title": "정부, 석유 최고가격제 손실보전액 1조674억원 확정",
+        "press": "매일일보",
+        "press_grade": "B",
+        "url": "https://cp.news.search.daum.net/p/185033101",
+        "published_date": "2026-12-01",
+        "published_at_kst": "",
+        "snippet": "매일일보 12분 전 정부, 석유 최고가격제 손실보전액 1조674억원 확정 추산했다. 정유업계는 국내 석유제품 공급가격이 싱가포르 국제 석유제품가격(MOPS)에 연동돼 온 만큼 국제 시세와 실제 공급가격의 차액을 보전해야 한다고 주장해왔다. 반면 정부는 최고가격제가 유가 급등에 대응하기 위한 한시적 비상조치라는 점을 고려해 원가...",
+        "score": 12,
+        "score_breakdown": {
+          "keyword": 5,
+          "title_importance": 4,
+          "press": 2,
+          "originality": 1,
+          "duplicate_or_low_quality": 0
+        },
+        "industry_relevance": 4,
+        "source_query": "국제유가",
+        "collector": "daum_news_search"
+      },
+      {
+        "title": "김정관 “프랑스 사회불안 보라… 최고가격제 없었다면 민생근간 흔들렸을 것”",
+        "press": "조선일보",
+        "press_grade": "A",
+        "url": "https://v.daum.net/v/20261201164732598",
+        "published_date": "2026-12-01",
+        "published_at_kst": "",
+        "snippet": "조선일보 13분 전 다음뉴스 김정관 “프랑스 사회불안 보라… 최고가격제 없었다면 민생근간 흔들렸을 것” 크게 흔들렸을 것”이라고 했다. 실제 지난 9월 프랑스에서는 유가 상승에 항의하는 어민들이 유류 저장 시설을 봉쇄했고, 포르투갈...사회적 갈등을 마주했을 수도 있다”고 했다. 정유업계가 국제 석유 제품 가격(MOPS)을 기준으로 손실을 정산해 달라고 요구해...",
+        "score": 13,
+        "score_breakdown": {
+          "keyword": 5,
+          "title_importance": 4,
+          "press": 3,
+          "originality": 1,
+          "duplicate_or_low_quality": 0
+        },
+        "industry_relevance": 4,
+        "source_query": "국제유가",
+        "collector": "daum_news_search"
+      },
+      {
+        "title": "최고가격제 첫 정산에 김정관 \"기회이익 보전하면 '고통 분담' 취지 무색\"",
+        "press": "뉴스1",
+        "press_grade": "A",
+        "url": "https://v.daum.net/v/20261201164250380",
+        "published_date": "2026-12-01",
+        "published_at_kst": "",
+        "snippet": "뉴스1 18분 전 다음뉴스 최고가격제 첫 정산에 김정관 \"기회이익 보전하면 '고통 분담' 취지 무색\" 떠올립니다'라는 제목의 글을 올려 이같은 입장을 밝혔다. 정부는 이날 지난 3월 13일부터 6월 30일까지 최고가격제 시행에 따른 정유사 5곳의 손실보전액을 1조 674억 원으로 확정했다. 원가 기준 손실액 6877억 원에 적정 마진 3797억 원을 더한 금액이다. 앞서...",
+        "score": 13,
+        "score_breakdown": {
+          "keyword": 5,
+          "title_importance": 4,
+          "press": 3,
+          "originality": 1,
+          "duplicate_or_low_quality": 0
+        },
+        "industry_relevance": 4,
+        "source_query": "정유사",
+        "collector": "daum_news_search"
+      },
+      {
+        "title": "'석유 최고가격제' 첫 손실정산 1조674억원…'원가손실+적정마진'",
+        "press": "뉴스1",
+        "press_grade": "A",
+        "url": "https://v.daum.net/v/20261201150406214",
+        "published_date": "2026-12-01",
+        "published_at_kst": "",
+        "snippet": "뉴스1 1시간 전 다음뉴스 2 '석유 최고가격제' 첫 손실정산 1조674억원…'원가손실+적정마진' 경우 이를 손실보전금 산정 과정에서 상계 처리한다는 방침이다. 정유업계에 따르면 11월 둘째 주 국제 휘발유 평균 가격에 유류세 와 주유소 마진 등을 더한 휘발유 판매가격은 리터(L)당 1828원대로 추산됐다. 12차 최고가격이 적용된 당시 전국 평균 판매가격인 L...",
+        "score": 13,
+        "score_breakdown": {
+          "keyword": 5,
+          "title_importance": 4,
+          "press": 3,
+          "originality": 1,
+          "duplicate_or_low_quality": 0
+        },
+        "industry_relevance": 4,
+        "source_query": "유류세",
+        "collector": "daum_news_search"
+      },
+      {
+        "title": "연구실 기술이 기업 경쟁력으로...울산 울주 강소특구 성과 '톡톡'",
+        "press": "한국경제",
+        "press_grade": "A",
+        "url": "https://v.daum.net/v/20261201164838650",
+        "published_date": "2026-12-01",
+        "published_at_kst": "",
+        "snippet": "한국경제 12분 전 다음뉴스 4 연구실 기술이 기업 경쟁력으로...울산 울주 강소특구 성과 '톡톡' 구체화하고, 공공연구기관의 핵심 기술을 도입해 경쟁력을 높였다. 2024년 전국 제2000호 연구소기업으로 등록된 이후 원전과 정유 ·화학 플랜트의 설비 결함을 AI로 분석하는 기술을 발전시켜 왔다. 미국 전력연구원(EPRI)의 AAPDD 인증과 산업통상자원부 신기술...",
+        "score": 7,
+        "score_breakdown": {
+          "keyword": 5,
+          "title_importance": 0,
+          "press": 3,
+          "originality": 2,
+          "duplicate_or_low_quality": -3
+        },
+        "industry_relevance": 1,
+        "source_query": "정유",
+        "collector": "daum_news_search"
+      },
+      {
+        "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 1일)",
+        "press": "한국경제",
+        "press_grade": "A",
+        "url": "https://v.daum.net/v/20261201165041749",
+        "published_date": "2026-12-01",
+        "published_at_kst": "",
+        "snippet": "한국경제 10분 전 다음뉴스 오늘의 프리미엄9 콘텐츠 다이제스트(12월 1일) 보험사업에 집중됐던 수익원을 다변화하고 자산운용 경쟁력을 높이는 데 주력할 전망이다. 원문 링크 🏠 부동산 1. 2100만원으로 주유소 낙찰…아는 사람만 아는 투자법 부동산 시장에서 부실채권(NPL)과 신탁공매를 활용해 일반 경매보다 적은 초기 자금으로 부동산...",
+        "score": 7,
+        "score_breakdown": {
+          "keyword": 2,
+          "title_importance": 0,
+          "press": 3,
+          "originality": 2,
+          "duplicate_or_low_quality": 0
+        },
+        "industry_relevance": 1,
+        "source_query": "주유소",
+        "collector": "daum_news_search"
+      },
+      {
+        "title": "코람코인프라리츠, 호텔 투자 5배 늘린다…2030년 3000억 목표",
+        "press": "뉴시스",
+        "press_grade": "A",
+        "url": "https://v.daum.net/v/20261201165107767",
+        "published_date": "2026-12-01",
+        "published_at_kst": "",
+        "snippet": "뉴시스 10분 전 다음뉴스 코람코인프라리츠, 호텔 투자 5배 늘린다…2030년 3000억 목표 예상 평균 운영수익률은 6.1%, 금융비용을 반영한 투자금 대비 연간 예상 현금수익률은 8.25%다. 서울 종로구 안국역 인근 보유 주유소 부지에는 지하 1층~지상 14층, 91객실 규모의 관광호텔을 개발 중이다. 내년 4분기 준공되면 국내 상장리츠 중 가장 많은 4...",
+        "score": 5,
+        "score_breakdown": {
+          "keyword": 2,
+          "title_importance": 0,
+          "press": 3,
+          "originality": 0,
+          "duplicate_or_low_quality": 0
+        },
+        "industry_relevance": 1,
+        "source_query": "주유소",
+        "collector": "daum_news_search"
+      },
+      {
+        "title": "연천군, 농어촌 기본소득 시행 후 지역화폐 월평균 결제액 2.8배 증가",
+        "press": "데일리안",
+        "press_grade": "B",
+        "url": "https://v.daum.net/v/20261201163805159",
+        "published_date": "2026-12-01",
+        "published_at_kst": "",
+        "snippet": "데일리안 23분 전 다음뉴스 연천군, 농어촌 기본소득 시행 후 지역화폐 월평균 결제액 2.8배 증가 음식점( 144억 6000만 원)이 29%로 가장 높았으며, 이어 ▲편의점·슈퍼·마트(22%) ▲의료·보건(11%) ▲시장·거리(9%) ▲ 주유소 (7%) 순으로 나타났다. 특히 음식점과 편의점·슈퍼·마트, 시장·거리의 사용 비중을 합하면 전체의 약 60%에 달해 기본소득이 주민...",
+        "score": 4,
+        "score_breakdown": {
+          "keyword": 2,
+          "title_importance": 0,
+          "press": 2,
+          "originality": 0,
+          "duplicate_or_low_quality": 0
+        },
+        "industry_relevance": 1,
+        "source_query": "주유소",
+        "collector": "daum_news_search"
+      },
+      {
+        "title": "'연말 랠리' 기대 커진 코스피… 증권가 \"내년 1분기까지 반등 기대\"",
+        "press": "한국일보",
+        "press_grade": "A",
+        "url": "https://v.daum.net/v/20261201165202824",
+        "published_date": "2026-12-01",
+        "published_at_kst": "",
+        "snippet": "한국일보 9분 전 다음뉴스 '연말 랠리' 기대 커진 코스피… 증권가 \"내년 1분기까지 반등 기대\" 경신하면서 삼성전자(0.78%)와 SK하이닉스(1.86%)도 동반 상승했다. 사흘째 이어진 외국인 매수세가 지수 상승을 이끌었다. 이날 유가 증권시장에서 외국인은 9,357억 원을 순매수했다. 반면 개인과 기관은 각각 1조3,401억 원, 4,539억 원을 순매도했다. 코스닥은...",
+        "score": 6,
+        "score_breakdown": {
+          "keyword": 2,
+          "title_importance": 1,
+          "press": 3,
+          "originality": 0,
+          "duplicate_or_low_quality": 0
+        },
+        "industry_relevance": -1,
+        "source_query": "유가",
+        "collector": "daum_news_search"
+      },
+      {
+        "title": "“언론 4법 일방 처리...친여매체 카르텔 위험성 커져”",
+        "press": "서울경제",
+        "press_grade": "A",
+        "url": "https://v.daum.net/v/20261201164650566",
+        "published_date": "2026-12-01",
+        "published_at_kst": "",
+        "snippet": "서울경제 14분 전 다음뉴스 “언론 4법 일방 처리...친여매체 카르텔 위험성 커져” 부수와 유가 부수를 신고, 검증, 공개한 신문 및 잡지를 정하고 있다. 민주당의 개정안은 이 대신에 광고의 홍보 효과성, 신뢰성, 재무건전성, 경영안전성 등 대통령령으로 정한 요건을 갖춘 매체로 변경하는 내용을 담았다. 강 위원장은 “발행 부수 기준으로는...",
+        "score": 5,
+        "score_breakdown": {
+          "keyword": 2,
+          "title_importance": 0,
+          "press": 3,
+          "originality": 0,
+          "duplicate_or_low_quality": 0
+        },
+        "industry_relevance": -1,
+        "source_query": "국제유가",
+        "collector": "daum_news_search"
+      },
+      {
+        "title": "휘발유·경유 가격 고공행진…전쟁에 정유시설 부족까지",
+        "press": "토큰포스트",
+        "press_grade": "C",
+        "url": "https://cp.news.search.daum.net/p/185033183",
+        "published_date": "2026-12-01",
+        "published_at_kst": "",
+        "snippet": "토큰포스트 11분 전 휘발유·경유 가격 고공행진…전쟁에 정유시설 부족까지 미국·이스라엘의 이란 분쟁에서 비롯됐다\"고 분석했다. 미국 석유 업계 경영진도 고유가 장기화를 예상했다. 댈러스 연방준비은행이...비중은 5년 평균을 밑돌았고 경유는 웃돌았다. 설비 구조상 제품 별 생산량을 바꾸기 어려운 만큼 몇 퍼센트의 변화도 시장 상황에...",
+        "score": 11,
+        "score_breakdown": {
+          "keyword": 5,
+          "title_importance": 3,
+          "press": 1,
+          "originality": 2,
+          "duplicate_or_low_quality": 0
+        },
+        "industry_relevance": 5,
+        "source_query": "석유제품",
+        "collector": "daum_news_search"
+      },
+      {
+        "title": "유류세 인하 내년 1월까지 두 달 연장… 휘발유 리터당 122원",
+        "press": "국제뉴스",
+        "press_grade": "C",
+        "url": "https://cp.news.search.daum.net/p/185008124",
+        "published_date": "2026-12-01",
+        "published_at_kst": "",
+        "snippet": "국제뉴스 6시간 전 유류세 인하 내년 1월까지 두 달 연장… 휘발유 리터당 122원 당초 지난 11월 30일 종료될 예정이었던 수송용 유류세 인하 조치가 내년 1월 31일까지 두 달간 추가 연장되면서 운전자들의 기름값 부담이 당분간 기존 수준으로 유지된다. 재정경제부는 지난 11월 11일 비상경제장관회의에서 결정한 유류세 인하 연장 방침이 관련...",
+        "score": 7,
+        "score_breakdown": {
+          "keyword": 4,
+          "title_importance": 2,
+          "press": 1,
+          "originality": 0,
+          "duplicate_or_low_quality": 0
+        },
+        "industry_relevance": 5,
+        "source_query": "유류세",
+        "collector": "daum_news_search"
+      }
+    ],
+    "errors": [
+      "naver 국제유가: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.01&de=2026.12.01&nso=so%3Ar%2Cp%3Afrom20261201to20261201%2Ca%3Aall&query=%EA%B5%AD%EC%A0%9C%EC%9C%A0%EA%B0%80",
+      "naver 유가: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.01&de=2026.12.01&nso=so%3Ar%2Cp%3Afrom20261201to20261201%2Ca%3Aall&query=%EC%9C%A0%EA%B0%80",
+      "naver 원유: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.01&de=2026.12.01&nso=so%3Ar%2Cp%3Afrom20261201to20261201%2Ca%3Aall&query=%EC%9B%90%EC%9C%A0",
+      "naver 석유제품: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.01&de=2026.12.01&nso=so%3Ar%2Cp%3Afrom20261201to20261201%2Ca%3Aall&query=%EC%84%9D%EC%9C%A0%EC%A0%9C%ED%92%88",
+      "naver 정유: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.01&de=2026.12.01&nso=so%3Ar%2Cp%3Afrom20261201to20261201%2Ca%3Aall&query=%EC%A0%95%EC%9C%A0",
+      "naver 정유사: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.01&de=2026.12.01&nso=so%3Ar%2Cp%3Afrom20261201to20261201%2Ca%3Aall&query=%EC%A0%95%EC%9C%A0%EC%82%AC",
+      "naver 주유소: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.01&de=2026.12.01&nso=so%3Ar%2Cp%3Afrom20261201to20261201%2Ca%3Aall&query=%EC%A3%BC%EC%9C%A0%EC%86%8C",
+      "naver 유류세: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.01&de=2026.12.01&nso=so%3Ar%2Cp%3Afrom20261201to20261201%2Ca%3Aall&query=%EC%9C%A0%EB%A5%98%EC%84%B8"
+    ],
+    "success": true,
+    "used_tier": "naver_html+daum_html"
+  },
+  "initial_generated_news": {
+    "summary": "△매일일보 = 김현우 기자 | 정부가 석유 최고가격제 시행에 따른 정유사의 첫 손실보전액을 1조674억원으로 확정 △정부가 중동전쟁발 유가 상승에 대응해 도입한 ‘석유 최고 가격제’의 첫 정유사 손실 보전액을 확정한 가운데, 김정관 산업통상부 장관이 프랑스 등 유럽의 시위 사태를 언급하며 “최고 가격제가 △김정관 산업통상부 장관은 1일 석유 최고가격제 첫 손실보전 정산과 관련해 \"국제 석유제품 가격을 기준으로 기회이익까지 보전해야 한다는 의견도 있다\"며 \"그렇게 되면 고통 분담의 취지가",
+    "trend_paragraphs": [
+      "매일일보는 매일일보 = 김현우 기자 | 정부가 석유 최고가격제 시행에 따른 정유사의 첫 손실보전액을 1조674억원으로 확정했다.",
+      "조선일보는 정부가 중동전쟁발 유가 상승에 대응해 도입한 ‘석유 최고 가격제’의 첫 정유사 손실 보전액을 확정한 가운데, 김정관 산업통상부 장관이 프랑스 등 유럽의 시위 사태를 언급하며 “최고 가격제가 없었다면 서민 생활과.",
+      "뉴스1는 김정관 산업통상부 장관은 1일 석유 최고가격제 첫 손실보전 정산과 관련해 \"국제 석유제품 가격을 기준으로 기회이익까지 보전해야 한다는 의견도 있다\"며 \"그렇게 되면 고통 분담의 취지가 무색해진다\"고 말했다."
+    ],
+    "articles": [
+      {
+        "title": "정부, 석유 최고가격제 손실보전액 1조674억원 확정",
+        "press": "매일일보",
+        "press_grade": "B",
+        "url": "https://cp.news.search.daum.net/p/185033101",
+        "summary": "매일일보 = 김현우 기자 | 정부가 석유 최고가격제 시행에 따른 정유사의 첫 손실보전액을 1조674억원으로 확정했다",
+        "snippet": "매일일보 12분 전 정부, 석유 최고가격제 손실보전액 1조674억원 확정 추산했다. 정유업계는 국내 석유제품 공급가격이 싱가포르 국제 석유제품가격(MOPS)에 연동돼 온 만큼 국제 시세와 실제 공급가격의 차액을 보전해야 한다고 주장해왔다. 반면 정부는 최고가격제가 유가 급등에 대응하기 위한 한시적 비상조치라는 점을 고려해 원가...",
+        "published_at_kst": "",
+        "industry_relevance": 4,
+        "score": 12,
+        "score_breakdown": {
+          "keyword": 5,
+          "title_importance": 4,
+          "press": 2,
+          "originality": 1,
+          "duplicate_or_low_quality": 0
+        },
+        "summary_basis": "article_body_extract",
+        "article_content_chars": 1411
+      },
+      {
+        "title": "김정관 “프랑스 사회불안 보라… 최고가격제 없었다면 민생근간 흔들렸을 것”",
+        "press": "조선일보",
+        "press_grade": "A",
+        "url": "https://v.daum.net/v/20261201164732598",
+        "summary": "정부가 중동전쟁발 유가 상승에 대응해 도입한 ‘석유 최고 가격제’의 첫 정유사 손실 보전액을 확정한 가운데, 김정관 산업통상부 장관이 프랑스 등 유럽의 시위 사태를 언급하며 “최고 가격제가 없었다면 서민 생활과",
+        "snippet": "조선일보 13분 전 다음뉴스 김정관 “프랑스 사회불안 보라… 최고가격제 없었다면 민생근간 흔들렸을 것” 크게 흔들렸을 것”이라고 했다. 실제 지난 9월 프랑스에서는 유가 상승에 항의하는 어민들이 유류 저장 시설을 봉쇄했고, 포르투갈...사회적 갈등을 마주했을 수도 있다”고 했다. 정유업계가 국제 석유 제품 가격(MOPS)을 기준으로 손실을 정산해 달라고 요구해...",
+        "published_at_kst": "",
+        "industry_relevance": 4,
+        "score": 13,
+        "score_breakdown": {
+          "keyword": 5,
+          "title_importance": 4,
+          "press": 3,
+          "originality": 1,
+          "duplicate_or_low_quality": 0
+        },
+        "summary_basis": "article_body_extract",
+        "article_content_chars": 1474
+      },
+      {
+        "title": "최고가격제 첫 정산에 김정관 \"기회이익 보전하면 '고통 분담' 취지 무색\"",
+        "press": "뉴스1",
+        "press_grade": "A",
+        "url": "https://v.daum.net/v/20261201164250380",
+        "summary": "김정관 산업통상부 장관은 1일 석유 최고가격제 첫 손실보전 정산과 관련해 \"국제 석유제품 가격을 기준으로 기회이익까지 보전해야 한다는 의견도 있다\"며 \"그렇게 되면 고통 분담의 취지가 무색해진다\"고 말했다",
+        "snippet": "뉴스1 18분 전 다음뉴스 최고가격제 첫 정산에 김정관 \"기회이익 보전하면 '고통 분담' 취지 무색\" 떠올립니다'라는 제목의 글을 올려 이같은 입장을 밝혔다. 정부는 이날 지난 3월 13일부터 6월 30일까지 최고가격제 시행에 따른 정유사 5곳의 손실보전액을 1조 674억 원으로 확정했다. 원가 기준 손실액 6877억 원에 적정 마진 3797억 원을 더한 금액이다. 앞서...",
+        "published_at_kst": "",
+        "industry_relevance": 4,
+        "score": 13,
+        "score_breakdown": {
+          "keyword": 5,
+          "title_importance": 4,
+          "press": 3,
+          "originality": 1,
+          "duplicate_or_low_quality": 0
+        },
+        "summary_basis": "article_body_extract",
+        "article_content_chars": 1224
+      }
+    ],
+    "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
+    "needs_review": true,
+    "report_slot": "evening"
+  },
+  "source_checks": [
+    {
+      "url": "https://www.yna.co.kr/view/AKR20261201110800003",
+      "input_url": "https://www.yna.co.kr/view/AKR20261201110800003",
+      "evidence": {
+        "title": "석유 최고가격제 2분기 손실보전액 1조674억…업계 \"3조6천억\"",
+        "source": "연합뉴스",
+        "published_at": "2026-12-01T15:00:01+09:00",
+        "verified": false,
+        "published_at_basis": "original_article",
+        "time_evidence": "원문 published_time 2026-12-01T15:00:01+09:00",
+        "body_available": false
+      },
+      "body": "장보인 기자 구독 구독중 이전 다음 산업부, 첫 정산액 발표…\"원가·적정마진 고려\" 기대이익·성과급 등 계산서 제외…업계 이의신청·소송 가능성도 정부가 석유 최고가격제 시행에 따른 정유사들의 1차 손실보전금액으로 1조674억원을 산정했다. 정부가 그동안 강조해 온 '원가'를 기반으로 금액을 산정하면서 최고가격제 시행 초기부터 정산 기준을 놓고 이견을 보였던 업계가 이를 수용할지는 미지수다. 산업통상부는 1일 \"석유 최고가격제 대상 석유제품인 내수 판매 휘발유·경유·등유에 대한 올해 2분기(3월 13일∼6월 30일) 5개 석유 정제업자의 손실보전금액을 총 1조674억원으로 확정했다\"고 밝혔다. 손실보전을 받는 기업은 SK에너지와 GS칼텍스, 에쓰오일, HD현대오일뱅크, 한화토탈에너지스다. 기업별 원유도입 단가, 정제마진, 원가구조, 판매물량 등 영업비밀 역산과 유추 등 가능성을 우려해 각사별 정산액은 공개하지 않기로 했다. 산업부는 원가와 적정마진을 고려해 보전금액을 결정했다고 설명했다. 원유도입비용과 생산·판매비 등 기업들이 제출한 자료에 따라 정부가 계산한 원가는 총 13조1천815억원으로, 판매가격(12조4천938억원)을 제외한 손실금액은 6천877억원이다. 여기에 정유업계의 과거 10년간의 영업이익률(2.79%) 등을 활용해 적정마진 3천797억원을 도출했다. 업계는 싱가포르 국제 석유제품 가격(MOPS)을 기준으로 손실액을 산정해야 한다고 주장해 왔다. 국제 시세대로 수출할 수 있는 물량을 정부가 정한 최고가격에 맞춰 국내에 판매한 만큼 기회비용까지 보전받아야 한다는 논리다. 하지만 산업부는 이를 받아들이지 않았다. 산업부는 최고가격제가 한시적으로 시행된 비상조치임을 감안해 국제 제품가격 기준으로 얻을 수 있었던 기대이익을 정산에 반영하지 않았다고 설명했다. 아울러 성과급, 브랜드 사용료, 재산세·종합부동산세 등 최고가격제와 직접적으로 연관되지 않은 비용은 원가에서 제외했다. 다만 기업 활동 왜곡 유인을 최소화하기 위해 원유 다변화 노력, 내수 공급 안정 노력 등 기여도를 적정마진에 일부 반영했다. 산업부는 정유사가 제출한 자료에 대해 회계법인의 검증을 거치는 등 객관적 검증이 가능한 범위에서 금액을 산정했다고 부연했다. 또 최고가격제 시행으로 발생한 손실을 보전하는 재정 지원을 규정한 석유사업법 23조 3항에 대해서는 \"정부의 의무적 손실보상 규정이 아닌 재산권의 사회적 제약 과정에서 사업자의 경제적 부담 완화를 위한 수익적·재량적·정책적 차원의 재정지원 규정\"이라는 법률자문 결과를 얻었다고 전했다. 산업부는 각계 전문가와 관계부처가 참여하는 최고액 정산위원회를 구성해 손실보전의 원칙과 기준 등을 마련했으며 위원회의 심의 결과를 토대로 최종 금액을 결정했다. 정산을 위한 예비비 지출은 이날 국무회의에서 심의·의결됐다. 앞서 산업부는 올해 2, 3분기 정유사 손실보전을 위해 목적 예비비 4조2천억원을 편성한 바 있다. 산업부 관계자는 \"예비비를 다 쓰는 게 아니라 적정하게 예산을 편성해 맞는 만큼 사용하고 나머지는 불용 처리를 할 것\"이라고 말했다. 손실보전금액은 이번주 내로 각 정유사에 통지될 예정이며 정유사는 통지받은 날로부터 30일 이내에 이의신청할수 있다. 산업부는 3분기(7월 1일~9월30일)에 대한 손실보전도 연내 정산을 목표로 진행한다는 계획이다. 정부가 정산에 속도를 내지만 일각에서는 업계의 이의신청이나 행정소송이 이어질 거란 전망도 나온다. 대한석유협회는 올해 상반기까지 국제 시세 기준 정유사 손실이 3조6천억원에 달한다고 추산하는 등 업계와 정부의 이견은 여전히 큰 상황이다. 산업부 관계자는 \"이번 손실보전은 의무적 손실 보상이 아닌 수익적·재량적·정책적 지원이다. 세금으로 지원하는 특성에 맞춰 국민 눈높이에 맞는 원가로 계산했다\"면서 \"(정산액이) 적절한 수준의 절충점이라고 생각한다\"고 말했다. boin@yna.co.kr 관련 뉴스 \"최고가격제 없었으면 11월 휘발유 1천700원대…출구전략 필요\" 산업장관 \"석유 최고가격제 유종별 단계적 출구전략 고려\" \"석유 최고가격제, 가격인상 억제했지만 출구전략 고민해야\" 산업장관 \"최고가격제 정산, 모두가 불행한 답 나오지 않을 것\" 대한석유협회 \"최고가격제 손실 5조∼6조원…출구전략 찾아야\" 산업장관 \"석유 최고가격제 연장은 불가피한 선택\" 기 좋은 콘텐츠 Taboola 후원링크 광고 광고 광고 연합 마이뉴스 다양한 주제별 맞춤 추천 뉴스를 제공합니다. 북마크 공유 카카오톡 페이스북 X 페이스북 메신저 네이버 밴드 URL 복사 닫기 URL이 복사되었습니다. 댓글 글자크기 본문 글자 크기 조정 폰트 1단계 13px 폰트 2단계 16px 폰트 3단계 18px 폰트 4단계 20px 폰트 5단계 22px 닫기 프린트 제보",
+      "source_body_sha256": "9ca2819f4f8731d3fef4a72596b1b0c958136f94ed1fbe4255bf898db68e9de5"
+    },
+    {
+      "url": "https://www.yna.co.kr/view/AKR20261201076900003",
+      "input_url": "https://www.yna.co.kr/view/AKR20261201076900003",
+      "evidence": {
+        "title": "산업부 \"내년 1월까지 원유 80% 확보…나프타도 80% 이상\"",
+        "source": "연합뉴스",
+        "published_at": "2026-12-01T11:30:01+09:00",
+        "verified": false,
+        "published_at_basis": "original_article",
+        "time_evidence": "원문 published_time 2026-12-01T11:30:01+09:00",
+        "body_available": false
+      },
+      "body": "장보인 기자 구독 구독중 이전 다음 중동전쟁으로 인한 지정학적 리스크가 해소되지 않은 가운데 정부와 업계가 내년 초 원유와 나프타 도입 물량 확보에 집중하고 있다. 산업통상부는 \"12월과 내년 1월 원유 도입 물량을 전년 평균 대비 80% 수준으로 확보했으며 꾸준히 증가하고 있다\"고 1일 밝혔다. 이어 \"내년 1월 나프타는 현재 계약 중으로 수요 대비 80% 이상을 확보했다\"고 덧붙였다. 올해 12월 나프타 물량은 수요 대비 100% 이상을 확보한 상태다. 국제 유가는 중동의 정세 불안과 걸프 지역 원유 수출량 증가로 혼조세를 보였다. 브렌트유는 지난달 30일 기준 배럴당 95.66달러로 전일보다 0.2% 상승했고, 미국 서부텍사스산원유(WTI)와 두바이유는 각각 82.40달러, 88.10달러로 0.8~1.0% 하락했다. 국내 기름값은 석유 최고가격제의 영향으로 1천800원대를 유지하고 있다. 주유소 석유제품 가격은 이날 오전 8시 기준 리터(L)당 휘발유 1천853.58원으로 전일 대비 0.002%, 경유는 1천840.53원으로 전일 대비 0.022% 내렸다. boin@yna.co.kr 관련 뉴스 산업부 \"내년 1월 원유 75% 이상 확보…꾸준히 증가\" 산업장관 \"석유 최고가격제 유종별 단계적 출구전략 고려\" Taboola 후원링크 광고 광고 광고 연합 마이뉴스 다양한 주제별 맞춤 추천 뉴스를 제공합니다. 북마크 공유 카카오톡 페이스북 X 페이스북 메신저 네이버 밴드 URL 복사 닫기 URL이 복사되었습니다. 댓글 글자크기 본문 글자 크기 조정 폰트 1단계 13px 폰트 2단계 16px 폰트 3단계 18px 폰트 4단계 20px 폰트 5단계 22px 닫기 프린트 제보",
+      "source_body_sha256": "f0aa800331961815aa7d1af050a606a02a80eb0189d2d46a21f246709acd3dab"
+    },
+    {
+      "input_url": "https://cp.news.search.daum.net/p/185007781",
+      "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230224",
+      "evidence": {
+        "title": "SAF 공급의무제 도입 추진…송재봉 의원, 석대법 개정안 대표 발의",
+        "source": "에너지신문",
+        "published_at": "2026-12-01T10:54:19+09:00",
+        "verified": false,
+        "published_at_basis": "original_article",
+        "time_evidence": "원문 published_time 2026-12-01T10:54:19+09:00",
+        "body_available": false
+      },
+      "body": "페이스북(으)로 기사보내기 트위터(으)로 기사보내기 카카오톡(으)로 기사보내기 네이버밴드(으)로 기사보내기 네이버블로그(으)로 기사보내기 URL복사(으)로 기사보내기 이메일(으)로 기사보내기 다른 공유 찾기 기사스크랩하기 이 기사를 공유합니다 페이스북(으)로 기사보내기 트위터(으)로 기사보내기 카카오톡(으)로 기사보내기 네이버밴드(으)로 기사보내기 네이버블로그(으)로 기사보내기 URL복사(으)로 기사보내기 닫기 5년 단위 보급 기본계획 수립·국산 원료 공급망 지원 근거 마련 초과 이행분 거래·이월 허용하고 미달분 유예…업계 부담 완화 [에너지신문] 글로벌 항공부문에 대한 탄소 규제가 강화되는 가운데 국내 정유·항공업계의 대응 역량을 높이고 SAF 생산·공급 생태계를 육성하기 위한 법안 마련이 추진된다. 송재봉 의원(충북 청주청원)은 주요 수출국의 환경 규제에 대응할 수 있는 국내 SAF 생산·공급 기반 확보가 정유업계의 새로운 과제로 떠오르고 있어 국내 SAF 공급망 확충과 보급 촉진을 주요 내용으로 하는 ‘석유 및 석유대체연료 사업법 일부개정법률안을 대표 발의했다. 국제민간항공기구(ICAO)의 탄소 감축 체계가 강화되면서 EU는 지난 2025년부터 SAF 혼합 의무를 시행하는 등 글로벌 항공연료 시장의 탈탄소 전환이 빨라지고 있는 실정이다. 이에 송재봉 의원이 대표발의한 석대법 개정안은 석유정제업자 등에게 일정 비율 이상의 SAF가 혼합된 항공유를 공급하도록 하는 'SAF 공급의무제' 도입 근거를 마련하고 정부가 국내외 원료 수급 여건과 가격 수준 등을 종합 고려해 혼합의무비율을 산정하도록 했다. 업계의 초기 투자 부담과 원료 수급 불확실성을 고려한 이행 유연성을 개정안에 포함시켰다. 사업자가 의무비율을 초과 달성하면 해당 물량의 이월과 거래를 허용하고 불가피하게 의무량을 채우지 못한 경우 이행을 유예할 수 있도록 했다. SAF 생산시설 구축과 원료 확보에 필요한 시간을 고려해 제도 안착을 지원하기 위한 포석으로 풀이된다. 국내 원료 공급망과 산업 육성을 위한 지원 근거도 마련했다. 정부는 5년마다 '지속가능항공유 보급 촉진 기본계획'을 수립해야 하며 지방자치단체는 폐식용유 등 국산 원료의 재배·수거·가공에 필요한 비용을 지원할 수 있도록 했다. 또 SAF 관련 원료와 제품의 수입, 시범보급, 시험연구 과정에 규제 특례를 적용할 수 있도록 해 신규 석유대체연료의 상용화와 관련 기술 개발을 뒷받침하도록 했다. 이번 개정안은 SAF 공급의무 부과에 그치지 않고 국산 원료 확보부터 생산·보급, 거래에 이르는 산업 생태계 조성을 제도적으로 지원하는 것을 주요 골자로 하고 있다. 송재봉 의원은 \"SAF는 항공부문 탄소중립 달성을 넘어 국내 정유·항공산업의 미래 먹거리와 글로벌 경쟁력을 좌우할 핵심 전략 분야\"라며 \"이번 법안이 국제사회의 탈탄소 요구에 선제적으로 대응하고 우리 기업들이 글로벌 친환경 항공연료 시장을 선도하는 제도적 마중물이 되길 기대한다\"고 말했다. 조대인 기자 dicho@ienews.co.kr 다른기사 보기 저작권자 © 에너지신문 수를 합산하여 자동으로 노출됩니다. 닫기 더보기 댓글삭제 삭제한 댓글은 다시 복구할 수 없습니다. 그래도 삭제하시겠습니까? 비밀번호 삭제 닫기 댓글수정 댓글 수정은 작성 후 1분내에만 가능합니다. 본문 / 400 비밀번호 수정 닫기 내 댓글 모음 닫기",
+      "source_body_sha256": "3ac5c62b42671326f17b6c674ce956109264125524c62f1f81080469f1f0ac3e"
+    }
+  ],
+  "editorial_audit": {
+    "method": "manual-original-body-and-initial-time-review",
+    "source_urls": [
+      "https://www.yna.co.kr/view/AKR20261201110800003",
+      "https://www.yna.co.kr/view/AKR20261201076900003",
+      "https://www.energy-news.co.kr/news/articleView.html?idxno=230224"
+    ],
+    "decisions": [
+      "자동 생성본의 동일 손실보전 사안 3개를 손실보전·원유 확보·SAF 법안의 서로 다른 사안으로 교체",
+      "정부 인정액과 업계 추산액, 원유 전년평균 대비 비율과 나프타 수요대비 비율 구분",
+      "SAF 법안 발의와 시행·통과를 구분",
+      "Morning 뉴스·가격·국회 발간본·유가 Morning·전일 Night 보존"
+    ],
+    "reviewed_date": "2026-12-01"
+  }
+}

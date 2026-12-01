@@ -25,7 +25,7 @@
     },
     {
       "type": "news_trend_afternoon",
-      "text": "(Evening) △매일일보 = 김현우 기자 | 정부가 석유 최고가격제 시행에 따른 정유사의 첫 손실보전액을 1조674억원으로 확정 △정부가 중동전쟁발 유가 상승에 대응해 도입한 ‘석유 최고 가격제’의 첫 정유사 손실 보전액을 확정한 가운데, 김정관 산업통상부 장관이 프랑스 등 유럽의 시위 사태를 언급하며 “최고 가격제가 △김정관 산업통상부 장관은 1일 석유 최고가격제 첫 손실보전 정산과 관련해 \"국제 석유제품 가격을 기준으로 기회이익까지 보전해야 한다는 의견도 있다\"며 \"그렇게 되면 고통 분담의 취지가"
+      "text": "(Evening) △최고가격제 2분기 손실보전액 1조674억원 확정 및 업계 추산 3조6000억원과 격차 공개 △내년 1월 원유 전년 평균 대비 80%·나프타 수요 대비 80% 이상 확보 발표 △송재봉 의원의 SAF 공급의무제·5년 단위 보급계획 근거 석유사업법 개정안 발의"
     }
   ],
   "prices": {
@@ -1618,76 +1618,67 @@
     }
   },
   "news_trend_afternoon": {
-    "summary": "△매일일보 = 김현우 기자 | 정부가 석유 최고가격제 시행에 따른 정유사의 첫 손실보전액을 1조674억원으로 확정 △정부가 중동전쟁발 유가 상승에 대응해 도입한 ‘석유 최고 가격제’의 첫 정유사 손실 보전액을 확정한 가운데, 김정관 산업통상부 장관이 프랑스 등 유럽의 시위 사태를 언급하며 “최고 가격제가 △김정관 산업통상부 장관은 1일 석유 최고가격제 첫 손실보전 정산과 관련해 \"국제 석유제품 가격을 기준으로 기회이익까지 보전해야 한다는 의견도 있다\"며 \"그렇게 되면 고통 분담의 취지가",
+    "summary": "△최고가격제 2분기 손실보전액 1조674억원 확정 및 업계 추산 3조6000억원과 격차 공개 △내년 1월 원유 전년 평균 대비 80%·나프타 수요 대비 80% 이상 확보 발표 △송재봉 의원의 SAF 공급의무제·5년 단위 보급계획 근거 석유사업법 개정안 발의",
     "trend_paragraphs": [
-      "매일일보는 매일일보 = 김현우 기자 | 정부가 석유 최고가격제 시행에 따른 정유사의 첫 손실보전액을 1조674억원으로 확정했다.",
-      "조선일보는 정부가 중동전쟁발 유가 상승에 대응해 도입한 ‘석유 최고 가격제’의 첫 정유사 손실 보전액을 확정한 가운데, 김정관 산업통상부 장관이 프랑스 등 유럽의 시위 사태를 언급하며 “최고 가격제가 없었다면 서민 생활과.",
-      "뉴스1는 김정관 산업통상부 장관은 1일 석유 최고가격제 첫 손실보전 정산과 관련해 \"국제 석유제품 가격을 기준으로 기회이익까지 보전해야 한다는 의견도 있다\"며 \"그렇게 되면 고통 분담의 취지가 무색해진다\"고 말했다."
+      "최고가격제 2분기 손실보전액 1조674억원 확정 및 업계 추산 3조6000억원과 격차 공개",
+      "내년 1월 원유 전년 평균 대비 80%·나프타 수요 대비 80% 이상 확보 발표",
+      "송재봉 의원의 SAF 공급의무제·5년 단위 보급계획 근거 석유사업법 개정안 발의"
     ],
     "articles": [
       {
-        "title": "정부, 석유 최고가격제 손실보전액 1조674억원 확정",
-        "press": "매일일보",
+        "title": "석유 최고가격제 2분기 손실보전액 1조674억…업계 \"3조6천억\"",
+        "press": "연합뉴스",
+        "press_grade": "A",
+        "url": "https://www.yna.co.kr/view/AKR20261201110800003",
+        "summary": "최고가격제 2분기 손실보전액 1조674억원 확정 및 업계 추산 3조6000억원과 격차 공개",
+        "published_at_kst": "2026-12-01T15:00:01+09:00",
+        "summary_basis": "original_body_manual_review",
+        "article_content_chars": 2324,
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-01T15:00:01+09:00; 발행사 실질 본문 직접 확인"
+      },
+      {
+        "title": "산업부 \"내년 1월까지 원유 80% 확보…나프타도 80% 이상\"",
+        "press": "연합뉴스",
+        "press_grade": "A",
+        "url": "https://www.yna.co.kr/view/AKR20261201076900003",
+        "summary": "내년 1월 원유 전년 평균 대비 80%·나프타 수요 대비 80% 이상 확보 발표",
+        "published_at_kst": "2026-12-01T11:30:01+09:00",
+        "summary_basis": "original_body_manual_review",
+        "article_content_chars": 834,
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-01T11:30:01+09:00; 발행사 실질 본문 직접 확인"
+      },
+      {
+        "title": "SAF 공급의무제 도입 추진…송재봉 의원, 석대법 개정안 대표 발의",
+        "press": "에너지신문",
         "press_grade": "B",
-        "url": "https://cp.news.search.daum.net/p/185033101",
-        "summary": "매일일보 = 김현우 기자 | 정부가 석유 최고가격제 시행에 따른 정유사의 첫 손실보전액을 1조674억원으로 확정했다",
-        "snippet": "매일일보 12분 전 정부, 석유 최고가격제 손실보전액 1조674억원 확정 추산했다. 정유업계는 국내 석유제품 공급가격이 싱가포르 국제 석유제품가격(MOPS)에 연동돼 온 만큼 국제 시세와 실제 공급가격의 차액을 보전해야 한다고 주장해왔다. 반면 정부는 최고가격제가 유가 급등에 대응하기 위한 한시적 비상조치라는 점을 고려해 원가...",
-        "published_at_kst": "",
-        "industry_relevance": 4,
-        "score": 12,
-        "score_breakdown": {
-          "keyword": 5,
-          "title_importance": 4,
-          "press": 2,
-          "originality": 1,
-          "duplicate_or_low_quality": 0
-        },
-        "summary_basis": "article_body_extract",
-        "article_content_chars": 1411
-      },
-      {
-        "title": "김정관 “프랑스 사회불안 보라… 최고가격제 없었다면 민생근간 흔들렸을 것”",
-        "press": "조선일보",
-        "press_grade": "A",
-        "url": "https://v.daum.net/v/20261201164732598",
-        "summary": "정부가 중동전쟁발 유가 상승에 대응해 도입한 ‘석유 최고 가격제’의 첫 정유사 손실 보전액을 확정한 가운데, 김정관 산업통상부 장관이 프랑스 등 유럽의 시위 사태를 언급하며 “최고 가격제가 없었다면 서민 생활과",
-        "snippet": "조선일보 13분 전 다음뉴스 김정관 “프랑스 사회불안 보라… 최고가격제 없었다면 민생근간 흔들렸을 것” 크게 흔들렸을 것”이라고 했다. 실제 지난 9월 프랑스에서는 유가 상승에 항의하는 어민들이 유류 저장 시설을 봉쇄했고, 포르투갈...사회적 갈등을 마주했을 수도 있다”고 했다. 정유업계가 국제 석유 제품 가격(MOPS)을 기준으로 손실을 정산해 달라고 요구해...",
-        "published_at_kst": "",
-        "industry_relevance": 4,
-        "score": 13,
-        "score_breakdown": {
-          "keyword": 5,
-          "title_importance": 4,
-          "press": 3,
-          "originality": 1,
-          "duplicate_or_low_quality": 0
-        },
-        "summary_basis": "article_body_extract",
-        "article_content_chars": 1474
-      },
-      {
-        "title": "최고가격제 첫 정산에 김정관 \"기회이익 보전하면 '고통 분담' 취지 무색\"",
-        "press": "뉴스1",
-        "press_grade": "A",
-        "url": "https://v.daum.net/v/20261201164250380",
-        "summary": "김정관 산업통상부 장관은 1일 석유 최고가격제 첫 손실보전 정산과 관련해 \"국제 석유제품 가격을 기준으로 기회이익까지 보전해야 한다는 의견도 있다\"며 \"그렇게 되면 고통 분담의 취지가 무색해진다\"고 말했다",
-        "snippet": "뉴스1 18분 전 다음뉴스 최고가격제 첫 정산에 김정관 \"기회이익 보전하면 '고통 분담' 취지 무색\" 떠올립니다'라는 제목의 글을 올려 이같은 입장을 밝혔다. 정부는 이날 지난 3월 13일부터 6월 30일까지 최고가격제 시행에 따른 정유사 5곳의 손실보전액을 1조 674억 원으로 확정했다. 원가 기준 손실액 6877억 원에 적정 마진 3797억 원을 더한 금액이다. 앞서...",
-        "published_at_kst": "",
-        "industry_relevance": 4,
-        "score": 13,
-        "score_breakdown": {
-          "keyword": 5,
-          "title_importance": 4,
-          "press": 3,
-          "originality": 1,
-          "duplicate_or_low_quality": 0
-        },
-        "summary_basis": "article_body_extract",
-        "article_content_chars": 1224
+        "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230224",
+        "summary": "송재봉 의원의 SAF 공급의무제·5년 단위 보급계획 근거 석유사업법 개정안 발의",
+        "published_at_kst": "2026-12-01T10:54:19+09:00",
+        "summary_basis": "original_body_manual_review",
+        "article_content_chars": 1643,
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-01T10:54:19+09:00; 발행사 실질 본문 직접 확인"
       }
     ],
     "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
-    "needs_review": true,
-    "report_slot": "evening"
+    "needs_review": false,
+    "report_slot": "evening",
+    "editorial_audit": {
+      "method": "manual-original-body-and-initial-time-review",
+      "source_urls": [
+        "https://www.yna.co.kr/view/AKR20261201110800003",
+        "https://www.yna.co.kr/view/AKR20261201076900003",
+        "https://www.energy-news.co.kr/news/articleView.html?idxno=230224"
+      ],
+      "decisions": [
+        "자동 생성본의 동일 손실보전 사안 3개를 손실보전·원유 확보·SAF 법안의 서로 다른 사안으로 교체",
+        "정부 인정액과 업계 추산액, 원유 전년평균 대비 비율과 나프타 수요대비 비율 구분",
+        "SAF 법안 발의와 시행·통과를 구분",
+        "Morning 뉴스·가격·국회 발간본·유가 Morning·전일 Night 보존"
+      ],
+      "reviewed_date": "2026-12-01"
+    }
   }
 }
