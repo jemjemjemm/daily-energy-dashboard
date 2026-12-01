@@ -1,0 +1,303 @@
+{
+  "schema_version": "2.6",
+  "date": "2026-12-02",
+  "report_slot": "morning",
+  "collected_at": "2026-12-02 08:37:48 KST",
+  "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS",
+  "queries": [
+    "국제유가 OR 유가 OR 원유 OR 브렌트유 OR WTI OR 두바이유",
+    "정유 OR 정유사 OR 석유제품 OR 주유소 OR 유류세 OR 휘발유 OR 경유",
+    "석유화학 OR 나프타 OR 에틸렌 OR 프로필렌 OR 화학제품",
+    "LNG OR 천연가스 OR 가스공사 OR 도시가스",
+    "최고가격제 OR 가격상한 OR 유류세 OR 석탄및석유제품",
+    "호르무즈 OR 원유 수급 OR 석유 공급망 OR OPEC",
+    "산업부 석유 OR 공정위 석유 OR 국회 유류세",
+    "생산자물가 석유제품 OR 소비자물가 유류세 OR 수입물가 원유",
+    "전력 LNG OR 에너지 국제유가 OR 물가 석유제품",
+    "경제 유가 OR 산업 에너지",
+    "정부 유류세 OR 전력 LNG",
+    "산업부 에너지 OR 기재부 물가 석유",
+    "국제유가",
+    "유가",
+    "원유",
+    "석유제품",
+    "정유",
+    "정유사",
+    "주유소",
+    "유류세",
+    "휘발유",
+    "경유",
+    "석유화학",
+    "나프타",
+    "LNG",
+    "천연가스",
+    "최고가격제",
+    "호르무즈",
+    "전력 LNG",
+    "에너지 국제유가",
+    "물가 석유제품",
+    "생산자물가 석유제품"
+  ],
+  "time_window": "2026-12-01 17:00~2026-12-02 08:00 KST",
+  "summary": "△석유 최고가격제·유류세 등 가격 안정 정책 △중동 정세와 원유·LNG 수급 리스크 △정유·석유화학 업계 실적·원가·제품 가격 △물가 지표와 에너지 비용 부담",
+  "topics": [
+    "석유 최고가격제·유류세 등 가격 안정 정책",
+    "중동 정세와 원유·LNG 수급 리스크",
+    "정유·석유화학 업계 실적·원가·제품 가격",
+    "물가 지표와 에너지 비용 부담"
+  ],
+  "articles": [
+    {
+      "title": "국제유가, 중동 불안·수요 회복 기대에 상승…브렌트유 4.81% ↑",
+      "press": "뉴시스",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261202065635959",
+      "published_date": "2026-12-02",
+      "published_at_kst": "",
+      "snippet": "뉴시스 1시간 전 다음뉴스 국제유가, 중동 불안·수요 회복 기대에 상승…브렌트유 4.81% ↑ 을 유발하고 있다\"고 말했다. 원유 수요 회복 조짐도 보이고 있다. 미국 에너지정보청(EIA) 자료에 따르면 9월 미국의 원유 및 석유 제품 수요가 증가했다. 다만 원유 생산량도 사상 최고치에 근접한 수준으로 늘어났다. 중국 국영 석유 대기업인 중국해양 석유 총공사...",
+      "score": 13,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 4,
+        "press": 3,
+        "originality": 1,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 5,
+      "source_query": "석유제품",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "'석유 최고가격제' 첫 보전금 발표…정유사 주장 4분의 1만 인정",
+      "press": "SBS",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261202074208750",
+      "published_date": "2026-12-02",
+      "published_at_kst": "",
+      "snippet": "SBS 55분 전 다음뉴스 동영상 '석유 최고가격제' 첫 보전금 발표…정유사 주장 4분의 1만 인정 수출할 수 있는 물량을 국내에 판 만큼 국제 시세에 맞춰서 보상해 줘야 한다는 주장을 받아들이지 않았습니다. 대신 실제 원유 를 수입해서 휘발유 등으로 만든 원가 13조 1천800여억 원에서 실제 판매액을 뺀 6천800여억 원만 손실로 봤습니다. 여기에 과거 10년간...",
+      "score": 12,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 4,
+        "press": 2,
+        "originality": 1,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 5,
+      "source_query": "원유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "“3.6조 손실” 외쳤지만 1조 보전…정유사들 셈법 갈렸다[Pick코노미]",
+      "press": "서울경제",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261202063214679",
+      "published_date": "2026-12-02",
+      "published_at_kst": "",
+      "snippet": "서울경제 2시간 전 다음뉴스 2 “3.6조 손실” 외쳤지만 1조 보전…정유사들 셈법 갈렸다[Pick코노미] 손실보전액을 1조 674억 원으로 확정했다. 지급 대상은 SK에너지·GS칼텍스·에쓰오일·HD현대오일뱅크·한화토탈에너지스 등 정유 5사다. 사상 처음 시행된 최고가격제의 손실보전 기준을 마련하기까지 정부와 정유 업계는 다섯 달간 치열한 줄다리기를 벌였다. 무엇...",
+      "score": 11,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 2,
+        "press": 3,
+        "originality": 1,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 5,
+      "source_query": "정유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "[사설]석유 최고가격제 첫 '계산서',예견된 갈등",
+      "press": "머니투데이",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261202040236781",
+      "published_date": "2026-12-02",
+      "published_at_kst": "",
+      "snippet": "머니투데이 4시간 전 다음뉴스 [사설]석유 최고가격제 첫 '계산서',예견된 갈등 기회를 놓쳤다는 아쉬움도 나온다. 재정은 눈에 보이는 부담이다. 정유사 손실보전을 위한 올해 추가경정예산만 4조2000억원이다. 유류세 인하 연장에 따른 세수감소도 적잖다. 자가용 많이 타는 계층에 더 이로운 '혜택의 역진성' 문제까지 제기된다. 가격통제...",
+      "score": 12,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 4,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 4,
+      "source_query": "유류세",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "최고가격 손실보전액은 1조 원…이의신청·소송 가능성도",
+      "press": "KBS",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261202065127900",
+      "published_date": "2026-12-02",
+      "published_at_kst": "",
+      "snippet": "KBS 1시간 전 다음뉴스 동영상 최고가격 손실보전액은 1조 원…이의신청·소송 가능성도 석유 최고가격제를 시행했죠. 그동안 원가 상승으로 손실을 본 정유사에 정부가 1조 원가량을 보전하기로 했습니다. 하지만 정유 업계 추산 손실액과는 큰 차이가 있어 논란이 예상됩니다. 송락규 기자가 보도합니다. [리포트] 최고가격제로 기름값을 통제한 대가로...",
+      "score": 10,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 2,
+        "press": 2,
+        "originality": 1,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 3,
+      "source_query": "정유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "매경이 전하는 세상의 지식 (매-세-지, 12월 2일)",
+      "press": "매일경제",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261202070305146",
+      "published_date": "2026-12-02",
+      "published_at_kst": "",
+      "snippet": "매일경제 1시간 전 다음뉴스 매경이 전하는 세상의 지식 (매-세-지, 12월 2일) 주요 20개국(G20) 정상회의를 앞둔 시점에 이뤄지면서 그 배경에 관심이 쏠리고 있습니다. 3. 정부가 석유 최고가격제 시행에 따른 정유 업계의 1차 손실보전액을 약 1조원으로 확정했습니다. 최고가격제로 3조원대 손실을 입었다고 주장해온 정유 업계가 향후 이의...",
+      "score": 9,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 0,
+        "press": 3,
+        "originality": 1,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 2,
+      "source_query": "정유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "[인사이드 스토리]축포보다는 청구서?…감축 칼바람 속 9조 '샤힌' 셈법",
+      "press": "비즈워치",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261202065132902",
+      "published_date": "2026-12-02",
+      "published_at_kst": "",
+      "snippet": "비즈워치 1시간 전 다음뉴스 3 [인사이드 스토리]축포보다는 청구서?…감축 칼바람 속 9조 '샤힌' 셈법 한파가 부는 한복판에서 S-OIL(에쓰오일)이 9조원 넘는 자금을 투입한 초대형 신공장의 닻을 올렸습니다. 에쓰오일은 원유와 정유 부산물을 화학 원료로 직접 전환하는 신기술과 울산 전용 배관망을 앞세워 원가 경쟁력으로 정면 돌파하겠다는 구상입니다. 하지만...",
+      "score": 4,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 0,
+        "press": 2,
+        "originality": 0,
+        "duplicate_or_low_quality": -3
+      },
+      "industry_relevance": 2,
+      "source_query": "정유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "네이버, 멤버십 개편…오프라인 혜택 넓힌다",
+      "press": "서울경제",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261202053204700",
+      "published_date": "2026-12-02",
+      "published_at_kst": "",
+      "snippet": "서울경제 3시간 전 다음뉴스 네이버, 멤버십 개편…오프라인 혜택 넓힌다 확장하고 서비스 전반을 연결하겠다는 뜻이다. 회사는 그간 넷플릭스·스포티파이·컬리 등 온라인 중심 서비스에서 편의점과 주유소 , 영화관 등 오프라인으로 제휴 혜택을 넓혀왔다. 20대 초반 이용자를 겨냥한 ‘스무살클럽’도 내놓았다. 2003~2007년생을 대상...",
+      "score": 5,
+      "score_breakdown": {
+        "keyword": 2,
+        "title_importance": 0,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 1,
+      "source_query": "주유소",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "신한카드·신협 제휴카드 뜯어보니…소비자 혜택은 '제자리'",
+      "press": "신아일보",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261202070002993",
+      "published_date": "2026-12-02",
+      "published_at_kst": "",
+      "snippet": "신아일보 1시간 전 다음뉴스 신한카드·신협 제휴카드 뜯어보니…소비자 혜택은 '제자리' 백화점·마트·온라인쇼핑 등 쇼핑 영역과 커피전문점·잡화·온라인서점 등 생활 영역에서 10% 할인 혜택을 제공한다. 4대 주유소 할인과 해외 이용금액 캐시백 등 주요 혜택은 물론 할인 한도도 기존 상품과 동일하다. 차이는 전월 실적 인정 범위에서 나타났다...",
+      "score": 4,
+      "score_breakdown": {
+        "keyword": 2,
+        "title_importance": 0,
+        "press": 2,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 1,
+      "source_query": "주유소",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "[글로벌 마켓시황] 3대 지수 모두 상승 마감…연준 추가 긴축 부담 커져",
+      "press": "SBS",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261202075404978",
+      "published_date": "2026-12-02",
+      "published_at_kst": "",
+      "snippet": "SBS 43분 전 다음뉴스 동영상 [글로벌 마켓시황] 3대 지수 모두 상승 마감…연준 추가 긴축 부담 커져 2년 반 만에 최고치를 기록했고, 11월 공급관리협회 제조업 구매관리자지수도 55.4로 시장 예상치를 웃돌았습니다. 여기에 국제 유가 급등까지 맞물리면서 미국 10년물 국채금리는 5%선을 재돌파했습니다. 연준의 기준금리 인상 가능성에 무게가 실리는 가운데 시장은...",
+      "score": 5,
+      "score_breakdown": {
+        "keyword": 2,
+        "title_importance": 1,
+        "press": 2,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": -1,
+      "source_query": "국제유가",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "국제유가, 호르무즈해협 유조선 잇단 기뢰 피격 등 영향 상승-WTI 5%대 올라 배럴당 86달러대⋯국제금값, 달러강세 등에 하락세 지속",
+      "press": "이코노뉴스",
+      "press_grade": "C",
+      "url": "https://cp.news.search.daum.net/p/185053775",
+      "published_date": "2026-12-02",
+      "published_at_kst": "",
+      "snippet": "이코노뉴스 1시간 전 국제유가, 호르무즈해협 유조선 잇단 기뢰 피격 등 영향 상승-WTI 5%대 올라 배럴당 86달러대⋯국제금값, 달러강세 등에 하락세 지속 사우디 동부의 가스시설 등을 공격했다고 주장했다. 호주뉴질랜드은행의 대니얼 하인스 분석가는 “재고와 석유 제품 공급 사정이 다소 개선됐지만 석유 시장은 여전히 심각한 압박을 받고 있다”고 말했다. 투자 플랫폼 무무의 타파스 스트릭랜드 시장전략가는 중동...",
+      "score": 12,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 4,
+        "press": 1,
+        "originality": 2,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 5,
+      "source_query": "석유제품",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "중동발 공급 불안에 원유시장 출렁…브렌트유 93달러 돌파",
+      "press": "제민일보",
+      "press_grade": "C",
+      "url": "https://cp.news.search.daum.net/p/185052822",
+      "published_date": "2026-12-02",
+      "published_at_kst": "",
+      "snippet": "제민일보 3시간 전 중동발 공급 불안에 원유시장 출렁…브렌트유 93달러 돌파 있다. 해상 운송의 불확실성은 유조선 운임과 보험료 등 부대 비용에도 영향을 미친다. 이러한 비용이 증가하면 원유를 수입하는 정유 업체의 조달 부담이 커질 수 있다. 다만 국제유가의 중장기 방향을 결정하는 요인은 공급망 위험에 한정되지 않는다. 주요 산유국...",
+      "score": 10,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 4,
+        "press": 1,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 5,
+      "source_query": "정유",
+      "collector": "daum_news_search"
+    }
+  ],
+  "errors": [
+    "naver 국제유가: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.01&de=2026.12.02&nso=so%3Ar%2Cp%3Afrom20261201to20261202%2Ca%3Aall&query=%EA%B5%AD%EC%A0%9C%EC%9C%A0%EA%B0%80",
+    "naver 유가: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.01&de=2026.12.02&nso=so%3Ar%2Cp%3Afrom20261201to20261202%2Ca%3Aall&query=%EC%9C%A0%EA%B0%80",
+    "naver 원유: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.01&de=2026.12.02&nso=so%3Ar%2Cp%3Afrom20261201to20261202%2Ca%3Aall&query=%EC%9B%90%EC%9C%A0",
+    "naver 석유제품: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.01&de=2026.12.02&nso=so%3Ar%2Cp%3Afrom20261201to20261202%2Ca%3Aall&query=%EC%84%9D%EC%9C%A0%EC%A0%9C%ED%92%88",
+    "naver 정유: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.01&de=2026.12.02&nso=so%3Ar%2Cp%3Afrom20261201to20261202%2Ca%3Aall&query=%EC%A0%95%EC%9C%A0",
+    "naver 정유사: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.01&de=2026.12.02&nso=so%3Ar%2Cp%3Afrom20261201to20261202%2Ca%3Aall&query=%EC%A0%95%EC%9C%A0%EC%82%AC",
+    "naver 주유소: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.01&de=2026.12.02&nso=so%3Ar%2Cp%3Afrom20261201to20261202%2Ca%3Aall&query=%EC%A3%BC%EC%9C%A0%EC%86%8C",
+    "naver 유류세: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.01&de=2026.12.02&nso=so%3Ar%2Cp%3Afrom20261201to20261202%2Ca%3Aall&query=%EC%9C%A0%EB%A5%98%EC%84%B8"
+  ],
+  "success": true,
+  "used_tier": "naver_html+daum_html"
+}

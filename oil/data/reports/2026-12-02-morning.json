@@ -1,0 +1,804 @@
+{
+  "title": "F-Issue Report",
+  "subtitle": "뉴스 모니터링",
+  "base_date": "2026-12-02",
+  "slot": "morning",
+  "period_start": "2026-12-02T00:00:00+09:00",
+  "period_end": "2026-12-02T08:00:00+09:00",
+  "period_label": "2026-12-02 00:00 ~ 2026-12-02 08:00",
+  "generated_at": "2026-12-02T08:40:03.682829+09:00",
+  "keywords": [
+    "유가담합",
+    "유가 담합",
+    "정유사 담합",
+    "기름값 담합",
+    "석유 담합",
+    "휘발유 담합",
+    "경유 담합",
+    "주유소 담합",
+    "정유업계 담합",
+    "석유제품 담합",
+    "유류가격 담합",
+    "공정위 유가 담합",
+    "공정거래위원회 정유사 담합"
+  ],
+  "total_raw_count": 258,
+  "total_enriched_input_count": 52,
+  "total_in_period_unique_count": 9,
+  "total_unknown_time_count": 0,
+  "total_outside_period_count": 28,
+  "total_deduped_count": 6,
+  "total_ok_count": 2,
+  "total_review_count": 4,
+  "total_excluded_count": 3,
+  "grade_counts": {
+    "A": 1,
+    "B": 0,
+    "C": 5
+  },
+  "portal_counts": {
+    "naver": 131,
+    "daum": 86,
+    "google": 41
+  },
+  "query_counts": {
+    "SK에너지 담합": 3,
+    "경유 담합": 2,
+    "공정거래위원회 정유사 담합": 2,
+    "공정위 유가 담합": 1,
+    "기름값 담합": 2,
+    "석유 담합": 5,
+    "석유제품 담합": 3,
+    "유가 담합": 4,
+    "유가담합": 4,
+    "정유 44조": 1,
+    "정유사 담합": 5,
+    "정유업계 담합": 4,
+    "주유소 담합": 4,
+    "현대오일뱅크 담합": 3,
+    "휘발유 담합": 3
+  },
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "전체 검색",
+      "message": "public search coverage limit",
+      "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+      "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+      "created_at": "2026-12-02T08:37:59.298974+09:00"
+    }
+  ],
+  "telegram_alert_log": [],
+  "source_review": [
+    {
+      "title": "[단독] SK하이닉스 美 IPO 겨냥 증권집단소송 본격화 - 더투데이",
+      "url": "https://www.the-today.com/news/articleView.html?idxno=94426",
+      "published_at": "2026-12-02T07:12:34+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-02T07:12:34+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "[데스크 칼럼] 원가·마진 다 챙겨줬는데 ‘기대이익’까지 혈세로… 정유사의 염치없는 청구서 - 내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028275",
+      "published_at": "2026-12-02T06:30:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-02T06:30:00+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "\"석윳값 찍어 누르더니 고작 1조?\"…업계-정부, 소송전 벌이나",
+      "url": "https://www.jasm.co.kr/news/view/327063/?sc=Naver",
+      "published_at": "2026-12-02T05:38:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026.12.02 05:38",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "3.6조 손실봤단 정유사, 정부는 “1조만 보전” | 중앙일보",
+      "url": "https://www.joongang.co.kr/article/25483747",
+      "published_at": "2026-12-02T00:17:57+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-02T00:17:57+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "유진투자증권, 다올투자증권 3002억에 인수…'자기자본 2조' 증권사 탄생 예고 - ㅍㅍㅅㅅ PPSS",
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=324221",
+      "published_at": "2026-12-01T23:53:38+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-01T23:53:38+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "정부, 정유사 손실 보전 ‘짠돌이 정산’",
+      "url": "https://www.khan.co.kr/article/202612012027035",
+      "published_at": "2026-12-01T20:27:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-01T20:27:00+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "“회계상 제조원가도 인정 못받아”…정유업계 소송전 불가피할 듯",
+      "url": "https://www.sedaily.com/article/20121463?ref=naver",
+      "published_at": "2026-12-01T18:29:03+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-01T18:29:03+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "3.6조원 손실에 1조원만 보전해준다는 정부…행정소송 법정 싸움 간다 - 파이낸셜포스트",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304378",
+      "published_at": "2026-12-01T17:56:47+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-01T17:56:47+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "최고가격제 정유업계 손실 3조6천억 주장했는데 정부 보전금은 1조 원 : 산정 기준 놓고 법적 공방 가능성",
+      "url": "https://www.huffingtonpost.kr/article/262575",
+      "published_at": "2026-12-01T17:53:47+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-01T17:53:47+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "‘석유 최고가격제’ 정유사에 1조 보전…그래도 반발하는 이유는 - 매일경제",
+      "url": "https://www.mk.co.kr/article/12223062",
+      "published_at": "2026-12-01T17:40:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 최초 등록·입력 2026.12.01 17:40",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "석유가격 통제하더니…결국 손실은 기업이 떠안았다 [사설]",
+      "url": "http://v.daum.net/v/20261201171202865",
+      "published_at": "2026-12-01T17:12:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 1. 17:12",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "제로데이 임박했나, 모든 암호가 풀릴 수도 있다: 슬로우레터 12월2일. - 슬로우뉴스.",
+      "url": "https://slownews.kr/170538",
+      "published_at": "2026-12-02T07:40:29+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-02T07:40:29+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "석유 손실보전금에 실망한 정유업계…'벙어리 냉가슴'",
+      "url": "https://www.nocutnews.co.kr/news/6615467?utm_source=naver&utm_medium=article&utm_campaign=20261202050034",
+      "published_at": "2026-12-02T05:00:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-02T05:00:00.0000000",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "\"수출했으면 더 벌었다\" 불만…법적 대응 고심",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872750&plink=ORI&cooper=NAVER",
+      "published_at": "2026-12-01T21:19:26+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-01T21:19:26+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "'석유 최고가격제' 첫 보전액 1조 … 정유사 반발 - 매일경제",
+      "url": "https://www.mk.co.kr/article/12223092",
+      "published_at": "2026-12-01T17:43:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 최초 등록·입력 2026.12.01 17:43",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "정유사 담합 의혹 심의 내년으로…HD현대오일뱅크 기한 연장 요청",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rYVc0ZHlKaG5BQ3U4LUFQMUFyX0JXcFV5NzZjanNRbVp1aUlUbWotQVhrRUpQVVdqU0RsQzI5ak1rdGcxazI5VG45TF9rRE5MazhocnhhUU1CdXhPRFp5Z0tjQ0R2R0Y4RW53?oc=5",
+      "published_at": "2026-12-01T17:44:20+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "무신사 뷰티, 홍대·성수 매장 외국인 거래액 3배 ↑",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzWlFGTHdTSWRNMG1WbnhYZ0RzYnFjQzY3ZklIYWpUTElYakFocndYUnNxcGF2a2VUem9tOWpOM0RWRng2ZDRJQmN1Z04wVlU4QVNxQmtzdHdDcmZK?oc=5",
+      "published_at": "2026-12-02T07:45:00+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "정부 \"지방 공공요금 인상폭 줄이고 시기 나눠야\"…연말 물가 고삐",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FNl9fTWZyY3hPUjViNzdlbzl1Q21QMm5KcE5zSlV5bjljUWFLMDVXb1NvMWlFR0dNbHlGeXZIRjhCSk9BaDY4QUZBSWJRRndXVjFoNVZ0UTBramgx?oc=5",
+      "published_at": "2026-12-02T08:13:00+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "유럽증시, 유로존 인플레이션 둔화 소식에 일제히 상승… 4거래일 연속 올라",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pTV9TU2xJVGhRZWg4RE1xa1M5UmtSOVNuS04zNTFuYmpEWW0zQldsbHZwenExOGdhNHhVZnlyeldvTXNNejlCeU9rdnVSYkJ6ajNwY1Z6M3pmNVpG?oc=5",
+      "published_at": "2026-12-02T03:08:00+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "KB자산운용 '초단기채 펀드'에 1조 몰려…자금 유입 1위",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TSkdvaW9JRFpEbFp3alVsMzc3SHd6bEM4QWM1WmpGQ2twelhENXFYY2J0MHk4WGpaR1JpVkJ6Y1VuX1pQeWxFM1REUFZienNsVkZSREdBWnhJZkFC?oc=5",
+      "published_at": "2026-12-01T17:40:00+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "강동수 SK이노베이션 사장, 귀환…수익성·사업 재편에 집중할 듯",
+      "url": "http://www.srtimes.kr/news/articleView.html?idxno=219047",
+      "published_at": "2026-12-01T16:52:28+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-01T16:52:28+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "' 1조원' 대 '3조원'…석유 최고가격제 보전금 소송 가나 - 코리아리포트",
+      "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55400",
+      "published_at": "2026-12-01T16:08:59+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-01T16:08:59+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "정유업계는 3조6000억원 손실 봤다는데…정부는 “1조원만 보전” | 중앙일보",
+      "url": "https://www.joongang.co.kr/article/25483590",
+      "published_at": "2026-12-01T15:44:28+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-01T15:44:28+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "1조 석유 손실보전 두고 정부·업계 시각차…결국 법정 가나",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872265&plink=ORI&cooper=NAVER",
+      "published_at": "2026-12-01T15:21:53+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-01T15:21:53+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "1조 석유 손실보전 두고 정부·업계 시각차…결국 법정 가나",
+      "url": "https://www.yna.co.kr/view/AKR20261201106600003?input=1195m",
+      "published_at": "2026-12-01T15:00:13+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-01T15:00:13+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "석유 최고가격제 2분기 손실보전액 1조674억…업계 “재산권 침해” 반발",
+      "url": "https://www.khan.co.kr/article/202612011626001",
+      "published_at": "2026-12-01T16:26:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-01T16:26:00+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[정유사 손실보전 쇼크] 당근 대신 채찍 든 정부…'최소액' 확정에 소송전 가능성 고조 | 아주경제",
+      "url": "https://www.ajunews.com/view/20261201142238194",
+      "published_at": "2026-12-01T15:42:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 최초 등록·입력 2026-12-01 15:42",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "‘1조원 정산서’ 받아든 정유업계…이의신청 놓고 복잡한 속내 | 중앙일보",
+      "url": "https://www.joongang.co.kr/article/25483584",
+      "published_at": "2026-12-01T15:30:30+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-01T15:30:30+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "석유 손실보전 1조674억원…정유업계 이의신청 검토",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKcU5XNTZSdFYtSjYwOFlwRzhwQ3dldC1mSjQ1TlJfVkxwT2wtdVM3b0xYREQ2VzlQSGNsQ2lyOG5rZjlNSUFMWnp1UGVxdjV2Y0NZ?oc=5",
+      "published_at": "2026-12-01T21:14:59+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "석유가격 통제하더니…결국 손실은 기업이 떠안았다 [사설] - 매일경제",
+      "url": "https://www.mk.co.kr/article/12222969",
+      "published_at": "2026-12-01T17:09:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026.12.01 17:09",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[M이코노미뉴스] 석유 최고가격제 손실보전금 1조674억 원...정유업계 반발·법적 공방 가능성",
+      "url": "https://www.m-economynews.com/news/article.html?no=73824",
+      "published_at": "2026-12-01T15:19:21+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026.12.01 15:19:21",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[단독] 정유사 44조원 담합 심의, 내년으로 미뤄져…HD현대오일뱅크 기한 연장 요청",
+      "url": "https://www.newspim.com/news/view/20261130000781",
+      "published_at": "2026-12-01T09:34:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-01T09:34:00+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "3.6조원 손실에 1조원만 보전해준다는 정부…행정소송 법정 싸움 간다 By FinancialPost",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82NXFYTmFRcjdIUk5Na2Z1WHE3TWloZXI0dG9pbXpvZTVWdm9DWTc1WjBIekRrZjNXMnQxQi1UNWdMOWFUWk1JN1duVWh2c1RVNU45a3d4NmVHWlVjc3NydWRJRWRtZ0JWbUQyY3g3REs?oc=5",
+      "published_at": "2026-12-01T18:41:00+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "최고가격제 정유업계 손실 3조6천억 주장했는데 정부 보전금은 1조 원 : 산정 기준 놓고 법적 공방 가능성",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1tYWIyRFVsZFN4Yk5heUQ0VzhCb3ZzNUNsY0FkX0pVenlmWGVVckkzM1FxTzJiQ1R5Zm1r?oc=5",
+      "published_at": "2026-12-01T17:53:47+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "中 전기차 맞설 생산세액공제…현대차·기아 가격 인하 카드 꺼내나",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqUHMxb2ZYd0JKaERJUHMtWDlZOXVkZ0ZvWTdMSGZWVkV3TXZ3dVhpU2xzcWVZOXduVXl5TFBvRnkzR2Q0Q3Y0dW5udktISk5oWDU2RkVQOUZwZTU3?oc=5",
+      "published_at": "2026-12-02T06:00:00+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...엔비디아 4%대 상승·세레브라스 18%대 급등, AI주 반등 지속",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qbFktdG9PZVF6a3FlNEpaRUN6ejg3YmxmdnpYeDU0d1B1WEtHd1RtUldlaGtOcVZLWlJRbXZXcjR1QVg3dm9lNWRqWUVFWG5QMTNfdkxSZ2pDQnFm?oc=5",
+      "published_at": "2026-12-01T23:15:00+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "정유 5사에 1조 674억…최고가격제 첫 정산",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oQjVwR2VGdnNjNEp4bGNKcFBJSmhZWVBYVTVqUkFxbGRFT3BXYUc1b2laWDVPLW5RUF9WNWpMOUtYYWhDWDBhVjg4aFVXTTdwVjY40gFTQVVfeXFMTWhCNXBHZUZ2c2M0SnhsY0pwUElKaFlZUFhVNWpSQXFsZEVPcFdhRzVvaVpYNU8tblFQX1Y1akw5S1hhaENYMGFWODhoVVdNN3BWNjg?oc=5",
+      "published_at": "2026-12-01T17:44:50+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    }
+  ],
+  "articles": [
+    {
+      "title": "3.6조 손실봤단 정유사, 정부는 “1조만 보전” | 중앙일보",
+      "url": "https://www.joongang.co.kr/article/25483747",
+      "source": "중앙일보",
+      "published_at": "2026-12-02T00:17:57+09:00",
+      "snippet": "지원 대상은 SK에너지·GS칼텍스·에쓰 오일 ·HD 현대오일뱅크 ·한화토탈에너지스다. 3월 중동 사태로 국제유가가 급등하자 정부는 정유사가 주유소 등에... 일부 업체는 담합 의혹에 연루돼 있어 적극적인 대응이 부담될 수 있다. 대주주가 누구냐에 따라서도 판단이 다를 수 있다. GS칼텍스와 에쓰 오일 은...",
+      "collected_at": "2026-12-02T08:38:00.474972+09:00",
+      "normalized_title": "3.6조 손실봤단 정유사, 정부는 “1조만 보전” | 중앙일보",
+      "source_normalized": "중앙일보",
+      "duplicate_key": "중앙일보::3.6조 손실봤단 정유사, 정부는 “1조만 보전” | 중앙일보",
+      "portals": [
+        "naver",
+        "daum",
+        "google"
+      ],
+      "queries": [
+        "SK에너지 담합",
+        "경유 담합",
+        "석유 담합",
+        "석유제품 담합",
+        "유가 담합",
+        "유가담합",
+        "정유사 담합",
+        "정유업계 담합",
+        "주유소 담합",
+        "현대오일뱅크 담합",
+        "휘발유 담합"
+      ],
+      "duplicate_count": 2,
+      "canonical_url": "https://www.joongang.co.kr/article/25483747",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 published_time 2026-12-02T00:17:57+09:00",
+      "verified": false,
+      "verification_reason": "원문 본문 또는 최초시각 미확인",
+      "id": "e41c96151fbb828c",
+      "grade": "A",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "유가",
+        "정유사",
+        "주유소",
+        "담합"
+      ],
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[데스크 칼럼] 원가·마진 다 챙겨줬는데 ‘기대이익’까지 혈세로… 정유사의 염치없는 청구서 - 내외경제TV",
+      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028275",
+      "source": "내외경제tv",
+      "published_at": "2026-12-02T06:30:00+09:00",
+      "snippet": "이른바 '주유 난민'이 쏟아져 나오며 소상공인과 화물 운송 종사자, 출퇴근 직장인들의 비명이 커지자 정부가 1997년 유가 자유화 이후 약 30년 만에 꺼내... ■ 44조 원대 담합 혐의·유통 갑질… 국민 눈높이와 동떨어진 청구서 정유업계의 반발이 공감을 얻지 못하는 이유는 또 있다. 정유 4사는 현재 가격 담합 ...",
+      "collected_at": "2026-12-02T08:38:00.474036+09:00",
+      "normalized_title": "[데스크 칼럼] 원가·마진 다 챙겨줬는데 ‘기대이익’까지 혈세로… 정유사의 염치없는 청구서 - 내외경제TV",
+      "source_normalized": "내외경제tv",
+      "duplicate_key": "내외경제tv::[데스크 칼럼] 원가·마진 다 챙겨줬는데 ‘기대이익’까지 혈세로… 정유사의 염치없는 청구서 - 내외경제tv",
+      "portals": [
+        "naver"
+      ],
+      "queries": [
+        "공정거래위원회 정유사 담합",
+        "기름값 담합",
+        "석유 담합",
+        "석유제품 담합",
+        "유가 담합",
+        "유가담합",
+        "정유 44조",
+        "정유사 담합",
+        "정유업계 담합",
+        "주유소 담합",
+        "휘발유 담합"
+      ],
+      "duplicate_count": 1,
+      "canonical_url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028275",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 published_time 2026-12-02T06:30:00+09:00",
+      "verified": true,
+      "verification_reason": "발행사 본문·최초시각 확인",
+      "id": "ff907e110105f7fa",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "유가",
+        "정유사",
+        "정유업계",
+        "담합"
+      ],
+      "quality_status": "ok",
+      "status_label": "정상",
+      "status_reason": "유가담합 관련 맥락 확인"
+    },
+    {
+      "title": "석유 손실보전금에 실망한 정유업계…'벙어리 냉가슴'",
+      "url": "https://www.nocutnews.co.kr/news/6615467?utm_source=naver&utm_medium=article&utm_campaign=20261202050034",
+      "source": "노컷뉴스",
+      "published_at": "2026-12-02T05:00:00+09:00",
+      "snippet": "휘발유· 경유 ·등유다. 산업통상부는 원유 도입비와 생산·판매비 등 인정 원가 13조 1815억원에서 판매액 12조 4938억원을 뺀 6877억원을 손실로 계산하고... 검찰은 지난 7월 가격 담합 혐의로 HD현대오일뱅크를, 전량구매 강제 혐의 등으로 4대 정유사를 모두 기소해 재판이 진행 중이다. 한 정유사 관계자는 \"아직...",
+      "collected_at": "2026-12-02T08:38:09.896167+09:00",
+      "normalized_title": "석유 손실보전금에 실망한 정유업계…'벙어리 냉가슴'",
+      "source_normalized": "노컷뉴스",
+      "duplicate_key": "노컷뉴스::석유 손실보전금에 실망한 정유업계…'벙어리 냉가슴'",
+      "portals": [
+        "naver",
+        "daum",
+        "google"
+      ],
+      "queries": [
+        "SK에너지 담합",
+        "경유 담합",
+        "석유 담합",
+        "석유제품 담합",
+        "정유사 담합",
+        "정유업계 담합",
+        "주유소 담합",
+        "현대오일뱅크 담합",
+        "휘발유 담합"
+      ],
+      "duplicate_count": 1,
+      "canonical_url": "https://www.nocutnews.co.kr/news/6615467?utm_source=naver&utm_medium=article&utm_campaign=20261202050034",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 published_time 2026-12-02T05:00:00.0000000",
+      "verified": false,
+      "verification_reason": "원문 본문 또는 최초시각 미확인",
+      "id": "cd1990e0520f888a",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "석유",
+        "정유사",
+        "정유업계",
+        "휘발유",
+        "경유",
+        "담합"
+      ],
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[단독] SK하이닉스 美 IPO 겨냥 증권집단소송 본격화 - 더투데이",
+      "url": "https://www.the-today.com/news/articleView.html?idxno=94426",
+      "source": "더투데이",
+      "published_at": "2026-12-02T07:12:34+09:00",
+      "snippet": "메모리 반도체 시장이 공모 서류 설명처럼 치열한 경쟁 환경에서 작동하지 않았다는 점, 2025~2026년 급등한 영업이익률과 순이익률이 담합 적... 18달러를 기록했고, 같은 날 한국 유가 증권시장 보통주 주가 역시 7.89% 하락했다. 7월 투자설명서엔 소송 날짜·법원 이미 적시…\"사전 공시\" vs \"설명...",
+      "collected_at": "2026-12-02T08:38:00.473526+09:00",
+      "normalized_title": "SK하이닉스 美 IPO 겨냥 증권집단소송 본격화 - 더투데이",
+      "source_normalized": "더투데이",
+      "duplicate_key": "더투데이::sk하이닉스 美 ipo 겨냥 증권집단소송 본격화 - 더투데이",
+      "portals": [
+        "naver",
+        "daum"
+      ],
+      "queries": [
+        "유가 담합",
+        "유가담합"
+      ],
+      "duplicate_count": 0,
+      "canonical_url": "https://www.the-today.com/news/articleView.html?idxno=94426",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 published_time 2026-12-02T07:12:34+09:00",
+      "verified": true,
+      "verification_reason": "발행사 본문·최초시각 확인",
+      "id": "a932b00bab97cc32",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "유가",
+        "담합"
+      ],
+      "quality_status": "ok",
+      "status_label": "정상",
+      "status_reason": "유가담합 관련 맥락 확인"
+    },
+    {
+      "title": "제로데이 임박했나, 모든 암호가 풀릴 수도 있다: 슬로우레터 12월2일. - 슬로우뉴스.",
+      "url": "https://slownews.kr/170538",
+      "source": "슬로우뉴스",
+      "published_at": "2026-12-02T07:40:29+09:00",
+      "snippet": "산업통상부가 5개 정유사 에 1차 손실 보전금 1조674억 원을 지급하기로 했다. 110일 동안 하루 97억 원꼴이다. 대한석유협회는 3.6조 원을 받아야 한다고... 가격 담합 혐의로 재판 중이라 소송까지 가지 않을 거라는 분석도 나온다. 김정관(산업통상부 장관)은 “최고가격제가 없었다면 얻을 수 있었던 이익까지...",
+      "collected_at": "2026-12-02T08:38:09.894777+09:00",
+      "normalized_title": "제로데이 임박했나, 모든 암호가 풀릴 수도 있다: 슬로우레터 12월2일. - 슬로우뉴스.",
+      "source_normalized": "슬로우뉴스",
+      "duplicate_key": "슬로우뉴스::제로데이 임박했나, 모든 암호가 풀릴 수도 있다: 슬로우레터 12월2일. - 슬로우뉴스.",
+      "portals": [
+        "naver"
+      ],
+      "queries": [
+        "석유 담합",
+        "정유사 담합"
+      ],
+      "duplicate_count": 0,
+      "canonical_url": "https://slownews.kr/170538",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 published_time 2026-12-02T07:40:29+09:00",
+      "verified": false,
+      "verification_reason": "원문 본문 또는 최초시각 미확인",
+      "id": "f7336d35f312b514",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "석유",
+        "정유사",
+        "담합"
+      ],
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "\"석윳값 찍어 누르더니 고작 1조?\"…업계-정부, 소송전 벌이나",
+      "url": "https://www.jasm.co.kr/news/view/327063/?sc=Naver",
+      "source": "중앙신문",
+      "published_at": "2026-12-02T05:38:00+09:00",
+      "snippet": "김종화 SK 에너지 대표(오른쪽 첫 번째부터), 송명준 HD 현대오일뱅크 대표, 김창수 GS칼텍스 부사장, 이건명 S-OIL 부사장이 국회 정무위원회 국정감사에... 업계로선 중동 전쟁과 국제유가 급등 영향으로 막대한 이익을 거둔 상황에서 주요 기업들이 담합 혐의로 재판에 넘겨지고 공정거래위원회 제재에 직면한 데...",
+      "collected_at": "2026-12-02T08:38:00.474463+09:00",
+      "normalized_title": "\"석윳값 찍어 누르더니 고작 1조?\"…업계-정부, 소송전 벌이나",
+      "source_normalized": "중앙신문",
+      "duplicate_key": "중앙신문::\"석윳값 찍어 누르더니 고작 1조?\"…업계-정부, 소송전 벌이나",
+      "portals": [
+        "naver",
+        "daum"
+      ],
+      "queries": [
+        "SK에너지 담합",
+        "공정거래위원회 정유사 담합",
+        "공정위 유가 담합",
+        "기름값 담합",
+        "석유 담합",
+        "유가 담합",
+        "유가담합",
+        "정유사 담합",
+        "정유업계 담합",
+        "주유소 담합",
+        "현대오일뱅크 담합"
+      ],
+      "duplicate_count": 1,
+      "canonical_url": "https://www.jasm.co.kr/news/view/327063/?sc=Naver",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 최초 등록·입력 2026.12.02 05:38",
+      "verified": false,
+      "verification_reason": "원문 본문 또는 최초시각 미확인",
+      "id": "0091638aaea7f851",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "유가",
+        "공정거래위원회",
+        "담합",
+        "제재"
+      ],
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "원문 본문 또는 최초시각 미확인"
+    }
+  ],
+  "summary": "수집 기사 6건, 발행사 본문·최초시각 확인 2건, 미확인 4건 구분",
+  "editorial_audit": {
+    "method": "automated-source-audit",
+    "raw_result_count": 258,
+    "exclusions": [
+      {
+        "url": "https://www.ppss.kr/news/articleView.html?idxno=324221",
+        "title": "유진투자증권, 다올투자증권 3002억에 인수…'자기자본 2조' 증권사 탄생 예고 - ㅍㅍㅅㅅ PPSS",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.khan.co.kr/article/202612012027035",
+        "title": "정부, 정유사 손실 보전 ‘짠돌이 정산’",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.sedaily.com/article/20121463?ref=naver",
+        "title": "“회계상 제조원가도 인정 못받아”…정유업계 소송전 불가피할 듯",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304378",
+        "title": "3.6조원 손실에 1조원만 보전해준다는 정부…행정소송 법정 싸움 간다 - 파이낸셜포스트",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.huffingtonpost.kr/article/262575",
+        "title": "최고가격제 정유업계 손실 3조6천억 주장했는데 정부 보전금은 1조 원 : 산정 기준 놓고 법적 공방 가능성",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.mk.co.kr/article/12223062",
+        "title": "‘석유 최고가격제’ 정유사에 1조 보전…그래도 반발하는 이유는 - 매일경제",
+        "reason": "outside_period"
+      },
+      {
+        "url": "http://v.daum.net/v/20261201171202865",
+        "title": "석유가격 통제하더니…결국 손실은 기업이 떠안았다 [사설]",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872750&plink=ORI&cooper=NAVER",
+        "title": "\"수출했으면 더 벌었다\" 불만…법적 대응 고심",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.mk.co.kr/article/12223092",
+        "title": "'석유 최고가격제' 첫 보전액 1조 … 정유사 반발 - 매일경제",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rYVc0ZHlKaG5BQ3U4LUFQMUFyX0JXcFV5NzZjanNRbVp1aUlUbWotQVhrRUpQVVdqU0RsQzI5ak1rdGcxazI5VG45TF9rRE5MazhocnhhUU1CdXhPRFp5Z0tjQ0R2R0Y4RW53?oc=5",
+        "title": "정유사 담합 의혹 심의 내년으로…HD현대오일뱅크 기한 연장 요청",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzWlFGTHdTSWRNMG1WbnhYZ0RzYnFjQzY3ZklIYWpUTElYakFocndYUnNxcGF2a2VUem9tOWpOM0RWRng2ZDRJQmN1Z04wVlU4QVNxQmtzdHdDcmZK?oc=5",
+        "title": "무신사 뷰티, 홍대·성수 매장 외국인 거래액 3배 ↑",
+        "reason": "duplicate_or_quality_exclusion"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FNl9fTWZyY3hPUjViNzdlbzl1Q21QMm5KcE5zSlV5bjljUWFLMDVXb1NvMWlFR0dNbHlGeXZIRjhCSk9BaDY4QUZBSWJRRndXVjFoNVZ0UTBramgx?oc=5",
+        "title": "정부 \"지방 공공요금 인상폭 줄이고 시기 나눠야\"…연말 물가 고삐",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pTV9TU2xJVGhRZWg4RE1xa1M5UmtSOVNuS04zNTFuYmpEWW0zQldsbHZwenExOGdhNHhVZnlyeldvTXNNejlCeU9rdnVSYkJ6ajNwY1Z6M3pmNVpG?oc=5",
+        "title": "유럽증시, 유로존 인플레이션 둔화 소식에 일제히 상승… 4거래일 연속 올라",
+        "reason": "duplicate_or_quality_exclusion"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TSkdvaW9JRFpEbFp3alVsMzc3SHd6bEM4QWM1WmpGQ2twelhENXFYY2J0MHk4WGpaR1JpVkJ6Y1VuX1pQeWxFM1REUFZienNsVkZSREdBWnhJZkFC?oc=5",
+        "title": "KB자산운용 '초단기채 펀드'에 1조 몰려…자금 유입 1위",
+        "reason": "outside_period"
+      },
+      {
+        "url": "http://www.srtimes.kr/news/articleView.html?idxno=219047",
+        "title": "강동수 SK이노베이션 사장, 귀환…수익성·사업 재편에 집중할 듯",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55400",
+        "title": "' 1조원' 대 '3조원'…석유 최고가격제 보전금 소송 가나 - 코리아리포트",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.joongang.co.kr/article/25483590",
+        "title": "정유업계는 3조6000억원 손실 봤다는데…정부는 “1조원만 보전” | 중앙일보",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872265&plink=ORI&cooper=NAVER",
+        "title": "1조 석유 손실보전 두고 정부·업계 시각차…결국 법정 가나",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.yna.co.kr/view/AKR20261201106600003?input=1195m",
+        "title": "1조 석유 손실보전 두고 정부·업계 시각차…결국 법정 가나",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.khan.co.kr/article/202612011626001",
+        "title": "석유 최고가격제 2분기 손실보전액 1조674억…업계 “재산권 침해” 반발",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.ajunews.com/view/20261201142238194",
+        "title": "[정유사 손실보전 쇼크] 당근 대신 채찍 든 정부…'최소액' 확정에 소송전 가능성 고조 | 아주경제",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.joongang.co.kr/article/25483584",
+        "title": "‘1조원 정산서’ 받아든 정유업계…이의신청 놓고 복잡한 속내 | 중앙일보",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKcU5XNTZSdFYtSjYwOFlwRzhwQ3dldC1mSjQ1TlJfVkxwT2wtdVM3b0xYREQ2VzlQSGNsQ2lyOG5rZjlNSUFMWnp1UGVxdjV2Y0NZ?oc=5",
+        "title": "석유 손실보전 1조674억원…정유업계 이의신청 검토",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.mk.co.kr/article/12222969",
+        "title": "석유가격 통제하더니…결국 손실은 기업이 떠안았다 [사설] - 매일경제",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.m-economynews.com/news/article.html?no=73824",
+        "title": "[M이코노미뉴스] 석유 최고가격제 손실보전금 1조674억 원...정유업계 반발·법적 공방 가능성",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.newspim.com/news/view/20261130000781",
+        "title": "[단독] 정유사 44조원 담합 심의, 내년으로 미뤄져…HD현대오일뱅크 기한 연장 요청",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82NXFYTmFRcjdIUk5Na2Z1WHE3TWloZXI0dG9pbXpvZTVWdm9DWTc1WjBIekRrZjNXMnQxQi1UNWdMOWFUWk1JN1duVWh2c1RVNU45a3d4NmVHWlVjc3NydWRJRWRtZ0JWbUQyY3g3REs?oc=5",
+        "title": "3.6조원 손실에 1조원만 보전해준다는 정부…행정소송 법정 싸움 간다 By FinancialPost",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1tYWIyRFVsZFN4Yk5heUQ0VzhCb3ZzNUNsY0FkX0pVenlmWGVVckkzM1FxTzJiQ1R5Zm1r?oc=5",
+        "title": "최고가격제 정유업계 손실 3조6천억 주장했는데 정부 보전금은 1조 원 : 산정 기준 놓고 법적 공방 가능성",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqUHMxb2ZYd0JKaERJUHMtWDlZOXVkZ0ZvWTdMSGZWVkV3TXZ3dVhpU2xzcWVZOXduVXl5TFBvRnkzR2Q0Q3Y0dW5udktISk5oWDU2RkVQOUZwZTU3?oc=5",
+        "title": "中 전기차 맞설 생산세액공제…현대차·기아 가격 인하 카드 꺼내나",
+        "reason": "duplicate_or_quality_exclusion"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qbFktdG9PZVF6a3FlNEpaRUN6ejg3YmxmdnpYeDU0d1B1WEtHd1RtUldlaGtOcVZLWlJRbXZXcjR1QVg3dm9lNWRqWUVFWG5QMTNfdkxSZ2pDQnFm?oc=5",
+        "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...엔비디아 4%대 상승·세레브라스 18%대 급등, AI주 반등 지속",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oQjVwR2VGdnNjNEp4bGNKcFBJSmhZWVBYVTVqUkFxbGRFT3BXYUc1b2laWDVPLW5RUF9WNWpMOUtYYWhDWDBhVjg4aFVXTTdwVjY40gFTQVVfeXFMTWhCNXBHZUZ2c2M0SnhsY0pwUElKaFlZUFhVNWpSQXFsZEVPcFdhRzVvaVpYNU8tblFQX1Y1akw5S1hhaENYMGFWODhoVVdNN3BWNjg?oc=5",
+        "title": "정유 5사에 1조 674억…최고가격제 첫 정산",
+        "reason": "outside_period"
+      }
+    ],
+    "collection_warnings": [
+      {
+        "level": "warning",
+        "portal": "naver",
+        "query": "전체 검색",
+        "message": "public search coverage limit",
+        "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+        "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+        "created_at": "2026-12-02T08:37:59.298974+09:00"
+      }
+    ],
+    "limitations": [
+      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+    ]
+  }
+}
