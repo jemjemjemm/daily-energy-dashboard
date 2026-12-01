@@ -5,7 +5,7 @@
     "display_date": "2026년 12월 1일 (화)",
     "previous_day_label": "11/30",
     "today_label": "12/1",
-    "generated_at": "2026-12-01 08:39 KST",
+    "generated_at": "2026-12-01 17:01 KST",
     "review_status": "초안",
     "report_version": "draft-from-safetimes-v2.0",
     "header_title": "Daily Issue Report",
@@ -22,6 +22,10 @@
     {
       "type": "news_trend",
       "text": "(Morning) △러시아 정유시설 피격에 따른 연료난 지속 및 이집트산 휘발유 수입 확대 △등유 판매가격 전년 대비 18% 상승 속 산업부의 유종별 최고가격 조정 검토 △중동 원유 수출 지속 속 WTI 0.82% 하락 및 11월 국제유가 월간 하락 전환"
+    },
+    {
+      "type": "news_trend_afternoon",
+      "text": "(Evening) △매일일보 = 김현우 기자 | 정부가 석유 최고가격제 시행에 따른 정유사의 첫 손실보전액을 1조674억원으로 확정 △정부가 중동전쟁발 유가 상승에 대응해 도입한 ‘석유 최고 가격제’의 첫 정유사 손실 보전액을 확정한 가운데, 김정관 산업통상부 장관이 프랑스 등 유럽의 시위 사태를 언급하며 “최고 가격제가 △김정관 산업통상부 장관은 1일 석유 최고가격제 첫 손실보전 정산과 관련해 \"국제 석유제품 가격을 기준으로 기회이익까지 보전해야 한다는 의견도 있다\"며 \"그렇게 되면 고통 분담의 취지가"
     }
   ],
   "prices": {
@@ -1481,7 +1485,8 @@
       "일정은 자동 추출 결과이므로 시간·기관·일정명 확인 필요.",
       "가격 추이 그래프는 기준일 전일 기준 과거 2개월(9/30~11/30)만 표시하며, 전체 장기 데이터는 history.json에 보유합니다.",
       "값이 0인 가격은 그래프 이력에서 제외했습니다.",
-      "과거 날짜에 일별 가격 JSON이 없더라도 history.json에서 가격 카드와 그래프를 생성합니다."
+      "과거 날짜에 일별 가격 JSON이 없더라도 history.json에서 가격 카드와 그래프를 생성합니다.",
+      "일정은 자동 추출 결과이므로 시간·기관·일정명 확인 필요."
     ],
     "sources": [
       {
@@ -1573,7 +1578,7 @@
       "previous_source_url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248020",
       "previous_source_schedule_candidate_count": 104,
       "previous_parsed_schedule_count": 6,
-      "parser_version": "build_report_draft_from_schedule.py v2.3-merged-schedule-attendees",
+      "parser_version": "build_report_draft_from_schedule.py v2.4-schedule-repair",
       "needs_review": true
     },
     "news": {
@@ -1602,6 +1607,87 @@
       "merged_at": "2026-12-01 08:42:14 KST",
       "merge_script": "merge_prices_into_report.py v1.4",
       "needs_review": true
+    },
+    "news_afternoon": {
+      "source_file": "data/news/2026-12-01.evening.json",
+      "article_count": 3,
+      "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
+      "status": "updated",
+      "needs_review": true,
+      "report_slot": "evening"
     }
+  },
+  "news_trend_afternoon": {
+    "summary": "△매일일보 = 김현우 기자 | 정부가 석유 최고가격제 시행에 따른 정유사의 첫 손실보전액을 1조674억원으로 확정 △정부가 중동전쟁발 유가 상승에 대응해 도입한 ‘석유 최고 가격제’의 첫 정유사 손실 보전액을 확정한 가운데, 김정관 산업통상부 장관이 프랑스 등 유럽의 시위 사태를 언급하며 “최고 가격제가 △김정관 산업통상부 장관은 1일 석유 최고가격제 첫 손실보전 정산과 관련해 \"국제 석유제품 가격을 기준으로 기회이익까지 보전해야 한다는 의견도 있다\"며 \"그렇게 되면 고통 분담의 취지가",
+    "trend_paragraphs": [
+      "매일일보는 매일일보 = 김현우 기자 | 정부가 석유 최고가격제 시행에 따른 정유사의 첫 손실보전액을 1조674억원으로 확정했다.",
+      "조선일보는 정부가 중동전쟁발 유가 상승에 대응해 도입한 ‘석유 최고 가격제’의 첫 정유사 손실 보전액을 확정한 가운데, 김정관 산업통상부 장관이 프랑스 등 유럽의 시위 사태를 언급하며 “최고 가격제가 없었다면 서민 생활과.",
+      "뉴스1는 김정관 산업통상부 장관은 1일 석유 최고가격제 첫 손실보전 정산과 관련해 \"국제 석유제품 가격을 기준으로 기회이익까지 보전해야 한다는 의견도 있다\"며 \"그렇게 되면 고통 분담의 취지가 무색해진다\"고 말했다."
+    ],
+    "articles": [
+      {
+        "title": "정부, 석유 최고가격제 손실보전액 1조674억원 확정",
+        "press": "매일일보",
+        "press_grade": "B",
+        "url": "https://cp.news.search.daum.net/p/185033101",
+        "summary": "매일일보 = 김현우 기자 | 정부가 석유 최고가격제 시행에 따른 정유사의 첫 손실보전액을 1조674억원으로 확정했다",
+        "snippet": "매일일보 12분 전 정부, 석유 최고가격제 손실보전액 1조674억원 확정 추산했다. 정유업계는 국내 석유제품 공급가격이 싱가포르 국제 석유제품가격(MOPS)에 연동돼 온 만큼 국제 시세와 실제 공급가격의 차액을 보전해야 한다고 주장해왔다. 반면 정부는 최고가격제가 유가 급등에 대응하기 위한 한시적 비상조치라는 점을 고려해 원가...",
+        "published_at_kst": "",
+        "industry_relevance": 4,
+        "score": 12,
+        "score_breakdown": {
+          "keyword": 5,
+          "title_importance": 4,
+          "press": 2,
+          "originality": 1,
+          "duplicate_or_low_quality": 0
+        },
+        "summary_basis": "article_body_extract",
+        "article_content_chars": 1411
+      },
+      {
+        "title": "김정관 “프랑스 사회불안 보라… 최고가격제 없었다면 민생근간 흔들렸을 것”",
+        "press": "조선일보",
+        "press_grade": "A",
+        "url": "https://v.daum.net/v/20261201164732598",
+        "summary": "정부가 중동전쟁발 유가 상승에 대응해 도입한 ‘석유 최고 가격제’의 첫 정유사 손실 보전액을 확정한 가운데, 김정관 산업통상부 장관이 프랑스 등 유럽의 시위 사태를 언급하며 “최고 가격제가 없었다면 서민 생활과",
+        "snippet": "조선일보 13분 전 다음뉴스 김정관 “프랑스 사회불안 보라… 최고가격제 없었다면 민생근간 흔들렸을 것” 크게 흔들렸을 것”이라고 했다. 실제 지난 9월 프랑스에서는 유가 상승에 항의하는 어민들이 유류 저장 시설을 봉쇄했고, 포르투갈...사회적 갈등을 마주했을 수도 있다”고 했다. 정유업계가 국제 석유 제품 가격(MOPS)을 기준으로 손실을 정산해 달라고 요구해...",
+        "published_at_kst": "",
+        "industry_relevance": 4,
+        "score": 13,
+        "score_breakdown": {
+          "keyword": 5,
+          "title_importance": 4,
+          "press": 3,
+          "originality": 1,
+          "duplicate_or_low_quality": 0
+        },
+        "summary_basis": "article_body_extract",
+        "article_content_chars": 1474
+      },
+      {
+        "title": "최고가격제 첫 정산에 김정관 \"기회이익 보전하면 '고통 분담' 취지 무색\"",
+        "press": "뉴스1",
+        "press_grade": "A",
+        "url": "https://v.daum.net/v/20261201164250380",
+        "summary": "김정관 산업통상부 장관은 1일 석유 최고가격제 첫 손실보전 정산과 관련해 \"국제 석유제품 가격을 기준으로 기회이익까지 보전해야 한다는 의견도 있다\"며 \"그렇게 되면 고통 분담의 취지가 무색해진다\"고 말했다",
+        "snippet": "뉴스1 18분 전 다음뉴스 최고가격제 첫 정산에 김정관 \"기회이익 보전하면 '고통 분담' 취지 무색\" 떠올립니다'라는 제목의 글을 올려 이같은 입장을 밝혔다. 정부는 이날 지난 3월 13일부터 6월 30일까지 최고가격제 시행에 따른 정유사 5곳의 손실보전액을 1조 674억 원으로 확정했다. 원가 기준 손실액 6877억 원에 적정 마진 3797억 원을 더한 금액이다. 앞서...",
+        "published_at_kst": "",
+        "industry_relevance": 4,
+        "score": 13,
+        "score_breakdown": {
+          "keyword": 5,
+          "title_importance": 4,
+          "press": 3,
+          "originality": 1,
+          "duplicate_or_low_quality": 0
+        },
+        "summary_basis": "article_body_extract",
+        "article_content_chars": 1224
+      }
+    ],
+    "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
+    "needs_review": true,
+    "report_slot": "evening"
   }
 }
