@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3",
-  "updated_at": "2026-12-02 08:37:58 KST",
+  "updated_at": "2026-12-03 08:37:35 KST",
   "unit": "$/Bbl",
   "period": {
     "start": "2026-01-01",
@@ -1160,6 +1160,11 @@
       "Dubai": 88.1,
       "Brent": 95.66,
       "WTI": 82.4
+    },
+    "2026-12-01": {
+      "Dubai": 85.41,
+      "Brent": 94.79,
+      "WTI": 86.41
     }
   },
   "products": {
@@ -2277,6 +2282,11 @@
       "Gasoline_92RON": 92.19,
       "Diesel_0.001": 136.41,
       "Naphtha": 88.89
+    },
+    "2026-12-01": {
+      "Gasoline_92RON": 93.28,
+      "Diesel_0.001": 138.12,
+      "Naphtha": 88.39
     }
   }
 }

@@ -1,0 +1,158 @@
+{
+  "title": "F-Issue Report",
+  "subtitle": "뉴스 모니터링",
+  "base_date": "2026-12-03",
+  "slot": "morning",
+  "period_start": "2026-12-03T00:00:00+09:00",
+  "period_end": "2026-12-03T08:00:00+09:00",
+  "period_label": "2026-12-03 00:00 ~ 2026-12-03 08:00",
+  "generated_at": "2026-12-03T08:38:17.092208+09:00",
+  "keywords": [
+    "유가담합",
+    "유가 담합",
+    "정유사 담합",
+    "기름값 담합",
+    "석유 담합",
+    "휘발유 담합",
+    "경유 담합",
+    "주유소 담합",
+    "정유업계 담합",
+    "석유제품 담합",
+    "유류가격 담합",
+    "공정위 유가 담합",
+    "공정거래위원회 정유사 담합"
+  ],
+  "total_raw_count": 26,
+  "total_enriched_input_count": 3,
+  "total_in_period_unique_count": 1,
+  "total_unknown_time_count": 0,
+  "total_outside_period_count": 2,
+  "total_deduped_count": 0,
+  "total_ok_count": 0,
+  "total_review_count": 0,
+  "total_excluded_count": 1,
+  "grade_counts": {
+    "A": 0,
+    "B": 0,
+    "C": 0
+  },
+  "portal_counts": {
+    "naver": 0,
+    "daum": 15,
+    "google": 11
+  },
+  "query_counts": {},
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "전체 검색",
+      "message": "naver blocked",
+      "user_message": "네이버 검색이 수집 서버에서 차단(HTTP 403)되어 검색어 17개 중 17개를 네이버에서 수집하지 못했습니다. Daum·구글 검색 결과로 보완했습니다.",
+      "technical_detail": "HTTPError: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EA%B0%80%EB%8B%B4%ED%95%A9&sort=1&pd=3&ds=2026.12.02&de=2026.12.03",
+      "created_at": "2026-12-03T08:38:13.905202+09:00",
+      "skipped_queries": [
+        "유가담합",
+        "유가 담합",
+        "정유사 담합",
+        "기름값 담합",
+        "석유 담합",
+        "휘발유 담합",
+        "경유 담합",
+        "주유소 담합",
+        "정유업계 담합",
+        "석유제품 담합",
+        "유류가격 담합",
+        "공정위 유가 담합",
+        "공정거래위원회 정유사 담합",
+        "SK에너지 담합",
+        "현대오일뱅크 담합",
+        "정유 44조",
+        "유가 짬짜미"
+      ]
+    }
+  ],
+  "telegram_alert_log": [],
+  "source_review": [
+    {
+      "title": "[담합망국] SK에너지① 최태원의 슬기로운 리니언시 활용법?",
+      "url": "https://cp.news.search.daum.net/p/185095760",
+      "published_at": "2026-12-02T17:48:29+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-02T17:48:29+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "기대 밑돈 최고가 보상 … 정유사들, 회계처리 방식 '쉬쉬'",
+      "url": "http://v.daum.net/v/20261202173613068",
+      "published_at": "2026-12-02T17:36:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 2. 17:36",
+      "verification_reason": "포털 본문·시각 확인, 발행사 원문 미확인"
+    },
+    {
+      "title": "[산업 직썰] 기름값은 묶이고 투자 여력은 줄고…정유·석화업계, 미래 경쟁력 ‘비상’",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42dmpEZ3k2NndGdHYtd2N2TW1Oc25PbXNJMFVoZDMxYk05NmNKZko2cVdlbmJEc205MzBybWZQdUtYQzNwN3ZpY3pXTkhqc2ZMN0xDYmUyV2VDZ0tncEtOU1pvOXF1QUgz0gFsQVVfeXFMTVpTVmgyRDFZVFhSaXBmVlVuYlpYQzZWNE9TUWx5Qm5CeDN1RU1pNjZ2WTlOUTJ0RnY1YzlPZkZNM2phRWdKTi01TU9WVXZwNkRBUUFJMmNMUmVubEtNeURCWjVqcnJ2S2g0b1BO?oc=5",
+      "published_at": "2026-12-03T00:00:00+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    }
+  ],
+  "articles": [],
+  "summary": "수집 기사 0건, 발행사 본문·최초시각 확인 0건, 미확인 0건 구분",
+  "editorial_audit": {
+    "method": "automated-source-audit",
+    "raw_result_count": 26,
+    "exclusions": [
+      {
+        "url": "https://cp.news.search.daum.net/p/185095760",
+        "title": "[담합망국] SK에너지① 최태원의 슬기로운 리니언시 활용법?",
+        "reason": "outside_period"
+      },
+      {
+        "url": "http://v.daum.net/v/20261202173613068",
+        "title": "기대 밑돈 최고가 보상 … 정유사들, 회계처리 방식 '쉬쉬'",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42dmpEZ3k2NndGdHYtd2N2TW1Oc25PbXNJMFVoZDMxYk05NmNKZko2cVdlbmJEc205MzBybWZQdUtYQzNwN3ZpY3pXTkhqc2ZMN0xDYmUyV2VDZ0tncEtOU1pvOXF1QUgz0gFsQVVfeXFMTVpTVmgyRDFZVFhSaXBmVlVuYlpYQzZWNE9TUWx5Qm5CeDN1RU1pNjZ2WTlOUTJ0RnY1YzlPZkZNM2phRWdKTi01TU9WVXZwNkRBUUFJMmNMUmVubEtNeURCWjVqcnJ2S2g0b1BO?oc=5",
+        "title": "[산업 직썰] 기름값은 묶이고 투자 여력은 줄고…정유·석화업계, 미래 경쟁력 ‘비상’",
+        "reason": "duplicate_or_quality_exclusion"
+      }
+    ],
+    "collection_warnings": [
+      {
+        "level": "warning",
+        "portal": "naver",
+        "query": "전체 검색",
+        "message": "naver blocked",
+        "user_message": "네이버 검색이 수집 서버에서 차단(HTTP 403)되어 검색어 17개 중 17개를 네이버에서 수집하지 못했습니다. Daum·구글 검색 결과로 보완했습니다.",
+        "technical_detail": "HTTPError: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EA%B0%80%EB%8B%B4%ED%95%A9&sort=1&pd=3&ds=2026.12.02&de=2026.12.03",
+        "created_at": "2026-12-03T08:38:13.905202+09:00",
+        "skipped_queries": [
+          "유가담합",
+          "유가 담합",
+          "정유사 담합",
+          "기름값 담합",
+          "석유 담합",
+          "휘발유 담합",
+          "경유 담합",
+          "주유소 담합",
+          "정유업계 담합",
+          "석유제품 담합",
+          "유류가격 담합",
+          "공정위 유가 담합",
+          "공정거래위원회 정유사 담합",
+          "SK에너지 담합",
+          "현대오일뱅크 담합",
+          "정유 44조",
+          "유가 짬짜미"
+        ]
+      }
+    ],
+    "limitations": [
+      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+    ]
+  }
+}

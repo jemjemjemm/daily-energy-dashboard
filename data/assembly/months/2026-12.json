@@ -3,9 +3,9 @@
   "source": "열린국회정보",
   "api": "ALLSCHEDULE",
   "month": "2026-12",
-  "collectedAt": "2026-12-02T08:37:33+09:00",
-  "count": 137,
-  "apiTotalCount": 137,
+  "collectedAt": "2026-12-03T08:37:06+09:00",
+  "count": 153,
+  "apiTotalCount": 153,
   "fields": [
     "SCH_KIND",
     "SCH_CN",
@@ -525,6 +525,30 @@
     },
     {
       "SCH_KIND": "위원회",
+      "SCH_CN": "제439회국회(정기회) 제5차 법안심사제1소위원회",
+      "SCH_DT": "2026-12-03",
+      "SCH_TM": "10:00",
+      "CONF_DIV": "법안심사제1소위원회",
+      "CMIT_NM": "행정안전위원회",
+      "CONF_SESS": "제439회국회(정기회)",
+      "CONF_DGR": "제5차",
+      "EV_INST_NM": null,
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "위원회",
+      "SCH_CN": "제439회국회(정기회) 제6차 전체회의",
+      "SCH_DT": "2026-12-03",
+      "SCH_TM": "10:00",
+      "CONF_DIV": "전체회의",
+      "CMIT_NM": "외교통일위원회",
+      "CONF_SESS": "제439회국회(정기회)",
+      "CONF_DGR": "제6차",
+      "EV_INST_NM": null,
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "위원회",
       "SCH_CN": "제439회국회(정기회) 제6차 전체회의",
       "SCH_DT": "2026-12-02",
       "SCH_TM": "10:00",
@@ -728,18 +752,6 @@
       "EV_PLC": "국회도서관 소강당"
     },
     {
-      "SCH_KIND": "위원회",
-      "SCH_CN": "제439회국회(정기회) 제13차 전체회의",
-      "SCH_DT": "2026-12-02",
-      "SCH_TM": "10:30",
-      "CONF_DIV": "전체회의",
-      "CMIT_NM": "과학기술정보방송통신위원회",
-      "CONF_SESS": "제439회국회(정기회)",
-      "CONF_DGR": "제13차",
-      "EV_INST_NM": null,
-      "EV_PLC": null
-    },
-    {
       "SCH_KIND": "국회행사",
       "SCH_CN": "'스마트교통안전 증진방안' 추진 세미나",
       "SCH_DT": "2026-12-01",
@@ -765,6 +777,18 @@
     },
     {
       "SCH_KIND": "기자회견",
+      "SCH_CN": "세계여성폭력추방주간 기념 ILO 제190호 협약 비준 촉구 양대노총 공동 기자회견",
+      "SCH_DT": "2026-12-02",
+      "SCH_TM": "10:39",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "박홍배 의원(더불어민주당), 정춘생 의원(조국혁신당), 이수진 의원(더불어민주당), 전종덕 의원(진보당) 외",
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "기자회견",
       "SCH_CN": "이재명 대통령 종교법인 해산 추진 정책 반대 기자회견",
       "SCH_DT": "2026-12-01",
       "SCH_TM": "10:44",
@@ -773,6 +797,18 @@
       "CONF_SESS": null,
       "CONF_DGR": null,
       "EV_INST_NM": "주진우 의원(국민의힘) 외",
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "위원회",
+      "SCH_CN": "제439회국회(정기회) 제13차 전체회의",
+      "SCH_DT": "2026-12-02",
+      "SCH_TM": "10:50",
+      "CONF_DIV": "전체회의",
+      "CMIT_NM": "과학기술정보방송통신위원회",
+      "CONF_SESS": "제439회국회(정기회)",
+      "CONF_DGR": "제13차",
+      "EV_INST_NM": null,
       "EV_PLC": null
     },
     {
@@ -800,18 +836,6 @@
       "EV_PLC": null
     },
     {
-      "SCH_KIND": "의장단(국회의장)",
-      "SCH_CN": "헌법개정자문위원회 공동위원장 초청 간담회 / 의장집무실",
-      "SCH_DT": "2026-12-03",
-      "SCH_TM": "11:00",
-      "CONF_DIV": null,
-      "CMIT_NM": null,
-      "CONF_SESS": null,
-      "CONF_DGR": null,
-      "EV_INST_NM": null,
-      "EV_PLC": null
-    },
-    {
       "SCH_KIND": "기자회견",
       "SCH_CN": "동해사건처벌방지법 발의 기자회견",
       "SCH_DT": "2026-12-01",
@@ -821,6 +845,18 @@
       "CONF_SESS": null,
       "CONF_DGR": null,
       "EV_INST_NM": "이기헌 의원(더불어민주당), 신정훈 의원(더불어민주당), 윤건영 의원(더불어민주당), 윤종군 의원(더불어민주당)",
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "기자회견",
+      "SCH_CN": "국회 행정안전위원회 현안 관련 기자회견",
+      "SCH_DT": "2026-12-02",
+      "SCH_TM": "11:22",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "박주민 의원(더불어민주당), 김영진 의원(더불어민주당), 이해식 의원(더불어민주당), 박정현 의원(더불어민주당), 임호선 의원(더불어민주당), 이광희 의원(더불어민주당)",
       "EV_PLC": null
     },
     {
@@ -837,6 +873,18 @@
     },
     {
       "SCH_KIND": "기자회견",
+      "SCH_CN": "국회 과학기술정보방송통신위원회 현안 관련 기자회견",
+      "SCH_DT": "2026-12-02",
+      "SCH_TM": "11:30",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "최형두 의원(국민의힘), 김장겸 의원(국민의힘), 이진숙 의원(국민의힘), 서천호 의원(국민의힘)",
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "기자회견",
       "SCH_CN": "더불어민주당 이주희 의원(원내대변인) 브리핑",
       "SCH_DT": "2026-12-01",
       "SCH_TM": "11:39",
@@ -845,6 +893,18 @@
       "CONF_SESS": null,
       "CONF_DGR": null,
       "EV_INST_NM": "이주희 의원(더불어민주당)",
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "기자회견",
+      "SCH_CN": "콩 피해 관련 기자회견",
+      "SCH_DT": "2026-12-02",
+      "SCH_TM": "11:40",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "박지원 의원(더불어민주당) 외",
       "EV_PLC": null
     },
     {
@@ -884,6 +944,18 @@
       "EV_PLC": "의원회관 제2소회의실"
     },
     {
+      "SCH_KIND": "기자회견",
+      "SCH_CN": "대구카톨릭대의료원 원하청 공동파업 기자회견",
+      "SCH_DT": "2026-12-02",
+      "SCH_TM": "13:00",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "전종덕 의원(진보당) 외",
+      "EV_PLC": null
+    },
+    {
       "SCH_KIND": "국회행사",
       "SCH_CN": "한국마사회 본사 영천유치 전략 국회 포럼",
       "SCH_DT": "2026-12-03",
@@ -917,6 +989,18 @@
       "CONF_SESS": null,
       "CONF_DGR": null,
       "EV_INST_NM": "최혁진 의원(무소속) 외",
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "기자회견",
+      "SCH_CN": "공무원 정년연장 촉구 관련 기자회견",
+      "SCH_DT": "2026-12-02",
+      "SCH_TM": "13:23",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "정춘생 의원(조국혁신당) 외",
       "EV_PLC": null
     },
     {
@@ -1001,6 +1085,18 @@
       "CONF_SESS": null,
       "CONF_DGR": null,
       "EV_INST_NM": "김준형 의원(조국혁신당) 외",
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "기자회견",
+      "SCH_CN": "현안 관련 기자회견",
+      "SCH_DT": "2026-12-02",
+      "SCH_TM": "13:43",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "윤건영 의원(더불어민주당), 김태선 의원(더불어민주당), 김남국 의원(더불어민주당), 백승아 의원(더불어민주당)",
       "EV_PLC": null
     },
     {
@@ -1149,18 +1245,6 @@
     },
     {
       "SCH_KIND": "국회행사",
-      "SCH_CN": "법적 근거 없는 대출 총량규제, 이대로 둘 수 없다",
-      "SCH_DT": "2026-12-03",
-      "SCH_TM": "14:00",
-      "CONF_DIV": null,
-      "CMIT_NM": null,
-      "CONF_SESS": null,
-      "CONF_DGR": null,
-      "EV_INST_NM": "조정훈 의원실, 국민의힘 정무위원회·정책위원회",
-      "EV_PLC": "의원회관 제5간담회의실(208호)"
-    },
-    {
-      "SCH_KIND": "국회행사",
       "SCH_CN": "북한의 불법 자금줄이 된 사이버 탈취",
       "SCH_DT": "2026-12-04",
       "SCH_TM": "14:00",
@@ -1206,18 +1290,6 @@
       "CONF_DGR": null,
       "EV_INST_NM": "서천호 의원실",
       "EV_PLC": "의원회관 제1소회의실"
-    },
-    {
-      "SCH_KIND": "국회행사",
-      "SCH_CN": "시기에 매몰된 전작권 전환, 안보를 넘어 경제 위기로",
-      "SCH_DT": "2026-12-10",
-      "SCH_TM": "14:00",
-      "CONF_DIV": null,
-      "CMIT_NM": null,
-      "CONF_SESS": null,
-      "CONF_DGR": null,
-      "EV_INST_NM": "안상훈·한동훈 의원실",
-      "EV_PLC": "의원회관 제2소회의실"
     },
     {
       "SCH_KIND": "국회행사",
@@ -1292,15 +1364,15 @@
       "EV_PLC": "의원회관 제1소회의실"
     },
     {
-      "SCH_KIND": "본회의",
-      "SCH_CN": "제439-14차(의사일정)",
+      "SCH_KIND": "기자회견",
+      "SCH_CN": "G1방송 사유화 문제해결을 위한 연대 기자회견",
       "SCH_DT": "2026-12-02",
       "SCH_TM": "14:00",
-      "CONF_DIV": "본회의",
+      "CONF_DIV": null,
       "CMIT_NM": null,
-      "CONF_SESS": "제439회국회(정기회)",
-      "CONF_DGR": "제14차 ",
-      "EV_INST_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "최혁진 의원(무소속) 외",
       "EV_PLC": null
     },
     {
@@ -1319,6 +1391,18 @@
       "SCH_KIND": "의장단(국회의장)",
       "SCH_CN": "국회본회의 / 본회의장",
       "SCH_DT": "2026-12-02",
+      "SCH_TM": "14:00",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": null,
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "의장단(국회의장)",
+      "SCH_CN": "김종철 신임 경찰청장 예방 / 의장집무실",
+      "SCH_DT": "2026-12-03",
       "SCH_TM": "14:00",
       "CONF_DIV": null,
       "CMIT_NM": null,
@@ -1436,6 +1520,18 @@
       "EV_PLC": "의원회관 제1소회의실"
     },
     {
+      "SCH_KIND": "기자회견",
+      "SCH_CN": "국민의힘 박충권 의원(수석대변인) 브리핑",
+      "SCH_DT": "2026-12-02",
+      "SCH_TM": "14:22",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "박충권 의원(국민의힘)",
+      "EV_PLC": null
+    },
+    {
       "SCH_KIND": "국회행사",
       "SCH_CN": "최저임금 업종별 차등 적용 이제 법대로 좀 합시다!",
       "SCH_DT": "2026-12-08",
@@ -1497,6 +1593,18 @@
     },
     {
       "SCH_KIND": "기자회견",
+      "SCH_CN": "더불어민주당 손명수 의원(대변인) 브리핑",
+      "SCH_DT": "2026-12-02",
+      "SCH_TM": "14:31",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "손명수 의원(더불어민주당)",
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "기자회견",
       "SCH_CN": "국민의힘 최수진 의원(원내수석대변인) 브리핑",
       "SCH_DT": "2026-12-01",
       "SCH_TM": "14:38",
@@ -1505,6 +1613,18 @@
       "CONF_SESS": null,
       "CONF_DGR": null,
       "EV_INST_NM": "최수진 의원(국민의힘)",
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "기자회견",
+      "SCH_CN": "전남대병원 목포병원 설립 관련 입장 발표 기자회견",
+      "SCH_DT": "2026-12-02",
+      "SCH_TM": "14:58",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "김원이 의원(더불어민주당)",
       "EV_PLC": null
     },
     {
@@ -1569,6 +1689,18 @@
     },
     {
       "SCH_KIND": "기자회견",
+      "SCH_CN": "더불어민주당 이용우 의원(대변인) 브리핑",
+      "SCH_DT": "2026-12-02",
+      "SCH_TM": "15:09",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "이용우 의원(더불어민주당)",
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "기자회견",
       "SCH_CN": "더불어민주당 이주희 의원(원내대변인) 브리핑",
       "SCH_DT": "2026-12-01",
       "SCH_TM": "15:15",
@@ -1604,6 +1736,18 @@
       "EV_PLC": null
     },
     {
+      "SCH_KIND": "의장단(국회의장)",
+      "SCH_CN": "이인영 의원 &lsquo;통일걷기&rsquo;북콘서트 축사 / 의원회관 대회의실",
+      "SCH_DT": "2026-12-03",
+      "SCH_TM": "16:00",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": null,
+      "EV_PLC": null
+    },
+    {
       "SCH_KIND": "기자회견",
       "SCH_CN": "더불어민주당 조계원 의원(대변인) 브리핑",
       "SCH_DT": "2026-12-01",
@@ -1613,6 +1757,42 @@
       "CONF_SESS": null,
       "CONF_DGR": null,
       "EV_INST_NM": "조계원 의원(더불어민주당)",
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "위원회",
+      "SCH_CN": "제439회국회(정기회) 제5차 2025회계연도 결산심사소위원회",
+      "SCH_DT": "2026-12-02",
+      "SCH_TM": "16:30",
+      "CONF_DIV": "2025회계연도 결산심사소위원회",
+      "CMIT_NM": "예산결산특별위원회",
+      "CONF_SESS": "제439회국회(정기회)",
+      "CONF_DGR": "제5차",
+      "EV_INST_NM": null,
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "위원회",
+      "SCH_CN": "제439회국회(정기회) 제11차 전체회의",
+      "SCH_DT": "2026-12-02",
+      "SCH_TM": "17:00",
+      "CONF_DIV": "전체회의",
+      "CMIT_NM": "예산결산특별위원회",
+      "CONF_SESS": "제439회국회(정기회)",
+      "CONF_DGR": "제11차",
+      "EV_INST_NM": null,
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "기자회견",
+      "SCH_CN": "정치 현안 관련 기자회견",
+      "SCH_DT": "2026-12-02",
+      "SCH_TM": "17:04",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "김용민 의원(더불어민주당), 김문수 의원(더불어민주당), 강준현 의원(더불어민주당), 황운하 의원(조국혁신당), 한민수 의원(더불어민주당), 부승찬 의원(더불어민주당)",
       "EV_PLC": null
     },
     {
@@ -1638,6 +1818,18 @@
       "CONF_DGR": null,
       "EV_INST_NM": "송영길 의원실, 신안군, 울릉군, 옹진군",
       "EV_PLC": "의원회관 제1소회의실"
+    },
+    {
+      "SCH_KIND": "본회의",
+      "SCH_CN": "제439-14차(의사일정)",
+      "SCH_DT": "2026-12-02",
+      "SCH_TM": "19:00",
+      "CONF_DIV": "본회의",
+      "CMIT_NM": null,
+      "CONF_SESS": "제439회국회(정기회)",
+      "CONF_DGR": "제14차 ",
+      "EV_INST_NM": null,
+      "EV_PLC": null
     },
     {
       "SCH_KIND": "의장단(국회의장)",
