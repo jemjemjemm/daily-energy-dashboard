@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-03",
+  "slot": "morning",
+  "status": "published",
+  "period": "수집 기간: 2026-12-02 17:00 ~ 2026-12-03 08:00 (KST)",
+  "published_at": "2026-12-03T08:43:49+09:00",
+  "committees": [
+    {
+      "id": "industry",
+      "priority": [
+        {
+          "title": "산업부 내년 예산 13.4조 '역대 최대'…제조 AI·반도체·지역성장에 집중 투자",
+          "url": "https://www.electimes.com/news/articleView.html?idxno=375618",
+          "press": "전기신문",
+          "published_at": "2026-12-03T07:51:00+09:00",
+          "time_evidence": "원문 최초 등록·입력 2026.12.03 07:51; 발행사 본문 직접 확인",
+          "source_body_sha256": "4ad2fc06bc77f8acafec8832488c614b4e02d558adf7373b65193b0f4079f5c4",
+          "summary": "산업부 2027년 예산 13조4281억원 확정 및 석유가격안정화지원 1조4497억원 신규 편성",
+          "event_id": "industry-budget",
+          "committees": [
+            "industry"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "categories": [
+            "정유·유가/담합"
+          ],
+          "committee_reason": "산업부 소관 예산 확정·자원안보와 석유비축 정책. 개별 정유사 피해 인정액과 별도 정책 예산으로 구분",
+          "category_reason": "석유가격안정화·정유사 손실보전·석유비축 예산 직접 관련. 자원안보 일반 언급만으로 E&P 태그 부여하지 않음",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "3조 손실, 보전금 1조만 주겠다는 정부…정유사 “정당한 보상 해 달라” 속앓이",
+          "url": "https://www.ceoscoredaily.com/page/view/2026120213581049811",
+          "press": "CEO스코어데일리",
+          "published_at": "2026-12-02T17:57:33+09:00",
+          "time_evidence": "원문 최초 등록·입력 2026-12-02 17:57:33",
+          "source_body_sha256": "35b0e7b2a0c0cbf52ebf98471227d9a155a4d4191e36b3968c15baa4f77b16c3",
+          "summary": "최고가격제 손실보전 인정액 1조674억원과 업계 추산 3조6000억원의 산정기준 이견 및 이의신청 검토",
+          "event_id": "price-cap-compensation",
+          "committees": [
+            "industry"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "categories": [
+            "정유·유가/담합"
+          ],
+          "committee_reason": "원가·적정마진·기대이익 제외 등 산업부 손실보상 정산 방식이 중심. 추산액과 인정액 구분, 소송 확정으로 표현하지 않음",
+          "category_reason": "본문의 석유비축·자원안보·가격안정화 또는 태양광·풍력·이차전지 지원제도 직접 관련",
+          "importance": {
+            "legislation": 0,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        }
+      ],
+      "all": [
+        {
+          "title": "중기부 내년 예산 18조3천억원…국가 프로젝트 中企 참여 강화",
+          "url": "https://www.yna.co.kr/view/AKR20261203001400030",
+          "press": "연합뉴스",
+          "published_at": "2026-12-03T07:18:27+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T07:18:27+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "d8aa2416be190948327cb7a74c9765ff7de5e76a1e6f8a8087afbc58ef221730",
+          "summary": "중기부 2027년 예산 18조2869억원 확정 및 소상공인 융자·중소기업 프로젝트 지원 확대",
+          "event_id": "sme-budget",
+          "committees": [
+            "industry"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "categories": [],
+          "committee_reason": "중기부 예산·기금운용계획의 본회의 의결 및 소관 중소기업 지원 정책",
+          "category_reason": "",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "산업부 내년 예산 13.4조 '역대 최대'…제조 AI·반도체·지역성장에 집중 투자",
+          "url": "https://www.electimes.com/news/articleView.html?idxno=375618",
+          "press": "전기신문",
+          "published_at": "2026-12-03T07:51:00+09:00",
+          "time_evidence": "원문 최초 등록·입력 2026.12.03 07:51; 발행사 본문 직접 확인",
+          "source_body_sha256": "4ad2fc06bc77f8acafec8832488c614b4e02d558adf7373b65193b0f4079f5c4",
+          "summary": "산업부 2027년 예산 13조4281억원 확정 및 석유가격안정화지원 1조4497억원 신규 편성",
+          "event_id": "industry-budget",
+          "committees": [
+            "industry"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "categories": [
+            "정유·유가/담합"
+          ],
+          "committee_reason": "산업부 소관 예산 확정·자원안보와 석유비축 정책. 개별 정유사 피해 인정액과 별도 정책 예산으로 구분",
+          "category_reason": "석유가격안정화·정유사 손실보전·석유비축 예산 직접 관련. 자원안보 일반 언급만으로 E&P 태그 부여하지 않음",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "세계 3대 AI·로봇 강국 시동… 미래 제조업 주도권 잡는다 [2026 미래 로봇 리더스 포럼]",
+          "url": "https://www.fnnews.com/news/202612021822282821",
+          "press": "파이낸셜뉴스",
+          "published_at": "2026-12-02T18:21:51+09:00",
+          "time_evidence": "원문 published_time 2026-12-02T18:21:51+09:00",
+          "source_body_sha256": "d39f853a3b65e00840b45ade6e0a7f8376fa89b6b577fa902aa79acbe75dbdea",
+          "summary": "산업부의 로봇 보급·핵심부품 투자 및 지능형로봇법 전면 개정 추진",
+          "event_id": "robot-policy",
+          "committees": [
+            "industry"
+          ],
+          "members": [
+            "임문영"
+          ],
+          "speaker_role": "member",
+          "categories": [],
+          "committee_reason": "산업부 정책 및 본문 산중위 임문영 의원 발언·roster 소속 대조. 과방위 의원 발언을 산중위 소속으로 치환하지 않음",
+          "category_reason": "",
+          "importance": {
+            "legislation": 2,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "홈플러스 망해가는데...대형마트 규제 완화법 10개월째 '감감무소식'",
+          "url": "https://www.mt.co.kr/living/2026/12/03/2026120215235191646",
+          "press": "머니투데이",
+          "published_at": "2026-12-03T07:00:00+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T07:00:00+09:00",
+          "source_body_sha256": "85777d65b04f73af3120c7f50597bafc2dae518cf367bb6bdfca67eee6b89a99",
+          "summary": "대형마트 새벽배송·영업규제 완화 유통산업발전법 개정안 5건 산중위 계류",
+          "event_id": "retail-regulation",
+          "committees": [
+            "industry"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "categories": [],
+          "committee_reason": "산중위 계류 법안 5건과 상생기금 등 심사 쟁점이 본문에 명시",
+          "category_reason": "",
+          "importance": {
+            "legislation": 2,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "3조 손실, 보전금 1조만 주겠다는 정부…정유사 “정당한 보상 해 달라” 속앓이",
+          "url": "https://www.ceoscoredaily.com/page/view/2026120213581049811",
+          "press": "CEO스코어데일리",
+          "published_at": "2026-12-02T17:57:33+09:00",
+          "time_evidence": "원문 최초 등록·입력 2026-12-02 17:57:33",
+          "source_body_sha256": "35b0e7b2a0c0cbf52ebf98471227d9a155a4d4191e36b3968c15baa4f77b16c3",
+          "summary": "최고가격제 손실보전 인정액 1조674억원과 업계 추산 3조6000억원의 산정기준 이견 및 이의신청 검토",
+          "event_id": "price-cap-compensation",
+          "committees": [
+            "industry"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "categories": [
+            "정유·유가/담합"
+          ],
+          "committee_reason": "원가·적정마진·기대이익 제외 등 산업부 손실보상 정산 방식이 중심. 추산액과 인정액 구분, 소송 확정으로 표현하지 않음",
+          "category_reason": "본문의 석유비축·자원안보·가격안정화 또는 태양광·풍력·이차전지 지원제도 직접 관련",
+          "importance": {
+            "legislation": 0,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "국제공동연구로 성장엔진 뒷받침…산업부, 기술협력 심포지엄",
+          "url": "https://www.yna.co.kr/view/AKR20261202175200003",
+          "press": "연합뉴스",
+          "published_at": "2026-12-03T06:00:05+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T06:00:05+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "a4a116a0cfbf4785af38b90bf14f62bb4ed2316368aeda064db3bd22cfba0250",
+          "summary": "산업부의 지역기업·해외 연구진 연계 글로벌 기술협력 심포지엄 개최 계획",
+          "event_id": "global-tech",
+          "committees": [
+            "industry"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "categories": [],
+          "committee_reason": "산업부 산업기술 협력·공동연구 지원 정책. 미래 전력시스템의 단순 언급에 산업 태그 부여하지 않음",
+          "category_reason": "",
+          "importance": {
+            "legislation": 0,
+            "impact": 2,
+            "speaker": 2
+          },
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "climate_labor",
+      "priority": [],
+      "all": [
+        {
+          "title": "‘규범적 판단’ 명문화 판결, 기아 노동자 피부근염 “산재”",
+          "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238051",
+          "press": "매일노동뉴스",
+          "published_at": "2026-12-03T06:30:03+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T06:30:03+09:00",
+          "source_body_sha256": "62a13d5992c49b85a5dd91aeec7df078a7db140acef1edb4f4700eb6653b75dd",
+          "summary": "기아 노동자 피부근염 산재 인정 판결 확정 및 상당인과관계 규범적 판단 법안 상임위 의결",
+          "event_id": "industrial-injury",
+          "committees": [
+            "climate_labor"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "categories": [],
+          "committee_reason": "본문 기후노동위 산재보험법 개정안 의결 및 업무상 재해 인정 기준 직접 관련",
+          "category_reason": "",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "노사 반발속 연내 국회 처리 난망⋯ 입법돼도 혜택 쏠림 우려",
+          "url": "https://www.kmib.co.kr/article/20261202502323",
+          "press": "국민일보",
+          "published_at": "2026-12-03T02:08:00+09:00",
+          "time_evidence": "원문 최초 등록·입력 2026-12-03 02:08",
+          "source_body_sha256": "3eded14f29568f55eeafdfc46a856a4f85dbbcdbef8929ee0b2c6add6c27d7ff",
+          "summary": "단계적 65세 정년연장안 발의 예고 및 노사 이견·연내 처리 쟁점",
+          "event_id": "retirement",
+          "committees": [
+            "climate_labor"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "categories": [],
+          "committee_reason": "기후노동위 소관 고령자 고용 입법 심사 맥락. 익명 의원의 이름·소속 추정 없음. 발의 예고를 법안 통과로 표현하지 않음",
+          "category_reason": "",
+          "importance": {
+            "legislation": 2,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "[전남광주소식] 고용노동청, 안전조치 위반 업체 불시 재점검",
+          "url": "https://www.yna.co.kr/view/AKR20261202164600054",
+          "press": "연합뉴스",
+          "published_at": "2026-12-02T17:23:38+09:00",
+          "time_evidence": "원문 published_time 2026-12-02T17:23:38+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "58f66f71ac29bd33075f01e7e45ebac8d5c782e2f43e7832c27b22df2451c7f4",
+          "summary": "고용노동청의 안전조치 위반 제조업체 불시 재점검 및 개선 계고",
+          "event_id": "safety-inspection",
+          "committees": [
+            "climate_labor"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "categories": [],
+          "committee_reason": "고용노동청 산업안전 감독·위반 개선 조치 직접 관련",
+          "category_reason": "",
+          "importance": {
+            "legislation": 0,
+            "impact": 2,
+            "speaker": 2
+          },
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "priority": [
+        {
+          "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261202184651001",
+          "press": "연합뉴스",
+          "published_at": "2026-12-02T23:17:55+09:00",
+          "time_evidence": "원문 published_time 2026-12-02T23:17:55+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "0310f4966fd6731d9ff2a1b0bd77f9597eaed6250fb2023849c95a9f1818ea23",
+          "summary": "미래대응기금법·종부세·소득세 등 예산부수법안 본회의 통과 및 국내생산세액공제 도입",
+          "event_id": "budget-tax-bills",
+          "committees": [
+            "finance"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "categories": [
+            "배터리",
+            "재생에너지·수소"
+          ],
+          "committee_reason": "재경위 세제·재정 법안 본회의 처리 맥락. 태양광·풍력·이차전지 국내생산 세액공제 대상이 본문에 명시",
+          "category_reason": "본문의 석유비축·자원안보·가격안정화 또는 태양광·풍력·이차전지 지원제도 직접 관련",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "태양광·배터리 직접 지원 가능해지나…국회발로 논의 착수",
+          "url": "https://www.yna.co.kr/view/AKR20261202156200003",
+          "press": "연합뉴스",
+          "published_at": "2026-12-02T17:00:34+09:00",
+          "time_evidence": "원문 published_time 2026-12-02T17:00:34+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "b24dceafa4e4d8c392e55160ba8cd079a0039eaa79597eea11708a1b6293b467",
+          "summary": "적자 태양광·배터리 기업의 생산세액공제 직접환급·양도·보조금 보완방안 연구 검토",
+          "event_id": "tax-refund-study",
+          "committees": [
+            "finance"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "categories": [
+            "배터리",
+            "재생에너지·수소"
+          ],
+          "committee_reason": "재경위 조특법 부대의견 연구용역 지시가 주된 사안. 본회의 통과 종합보도와 별도 쟁점이며 직접지원 확정·집행으로 표현하지 않음",
+          "category_reason": "본문의 석유비축·자원안보·가격안정화 또는 태양광·풍력·이차전지 지원제도 직접 관련",
+          "importance": {
+            "legislation": 2,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        }
+      ],
+      "all": [
+        {
+          "title": "'사상 최대' 825조원 내년도 예산안, 본회의 통과…5년만에 순증(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261202182351001",
+          "press": "연합뉴스",
+          "published_at": "2026-12-02T23:48:53+09:00",
+          "time_evidence": "원문 published_time 2026-12-02T23:48:53+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "619a842ed53a02692f1b4ac80cc6735f6899a92036260c41a3e55951c5bd3945",
+          "summary": "2027년도 예산안 825조260억원 본회의 통과 및 정부안 대비 4조1308억원 순증",
+          "event_id": "national-budget",
+          "committees": [
+            "finance"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "categories": [],
+          "committee_reason": "국가재정·총지출·국채 재원 및 예산안 본회의 의결 중심으로 배정",
+          "category_reason": "",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261202184651001",
+          "press": "연합뉴스",
+          "published_at": "2026-12-02T23:17:55+09:00",
+          "time_evidence": "원문 published_time 2026-12-02T23:17:55+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "0310f4966fd6731d9ff2a1b0bd77f9597eaed6250fb2023849c95a9f1818ea23",
+          "summary": "미래대응기금법·종부세·소득세 등 예산부수법안 본회의 통과 및 국내생산세액공제 도입",
+          "event_id": "budget-tax-bills",
+          "committees": [
+            "finance"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "categories": [
+            "배터리",
+            "재생에너지·수소"
+          ],
+          "committee_reason": "재경위 세제·재정 법안 본회의 처리 맥락. 태양광·풍력·이차전지 국내생산 세액공제 대상이 본문에 명시",
+          "category_reason": "본문의 석유비축·자원안보·가격안정화 또는 태양광·풍력·이차전지 지원제도 직접 관련",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "태양광·배터리 직접 지원 가능해지나…국회발로 논의 착수",
+          "url": "https://www.yna.co.kr/view/AKR20261202156200003",
+          "press": "연합뉴스",
+          "published_at": "2026-12-02T17:00:34+09:00",
+          "time_evidence": "원문 published_time 2026-12-02T17:00:34+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "b24dceafa4e4d8c392e55160ba8cd079a0039eaa79597eea11708a1b6293b467",
+          "summary": "적자 태양광·배터리 기업의 생산세액공제 직접환급·양도·보조금 보완방안 연구 검토",
+          "event_id": "tax-refund-study",
+          "committees": [
+            "finance"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "categories": [
+            "배터리",
+            "재생에너지·수소"
+          ],
+          "committee_reason": "재경위 조특법 부대의견 연구용역 지시가 주된 사안. 본회의 통과 종합보도와 별도 쟁점이며 직접지원 확정·집행으로 표현하지 않음",
+          "category_reason": "본문의 석유비축·자원안보·가격안정화 또는 태양광·풍력·이차전지 지원제도 직접 관련",
+          "importance": {
+            "legislation": 2,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "review_method": "original-source-and-manual-editorial-review",
+  "limitations": [
+    "일부 검색원·발행사 접근 제한과 공개검색 노출 한계; 원문·최초시각 미확인 제외는 뉴스 부재를 의미하지 않음",
+    "정유 4사 증인 신청·채택, 화관법 개선 투자비, E&S CISO, 대왕고래 권유, 카드 부가세 회신 및 산업부·정유사 공문 원문은 해당 시간대 확인 불가; 내용 추정 없음",
+    "산중위·기노위·재경위의 목표 수량을 맞추기 위한 중복·시간대 밖 기사 추가 없음"
+  ]
+}
