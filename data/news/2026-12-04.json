@@ -1,0 +1,303 @@
+{
+  "schema_version": "2.6",
+  "date": "2026-12-04",
+  "report_slot": "morning",
+  "collected_at": "2026-12-04 08:34:53 KST",
+  "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS",
+  "queries": [
+    "국제유가 OR 유가 OR 원유 OR 브렌트유 OR WTI OR 두바이유",
+    "정유 OR 정유사 OR 석유제품 OR 주유소 OR 유류세 OR 휘발유 OR 경유",
+    "석유화학 OR 나프타 OR 에틸렌 OR 프로필렌 OR 화학제품",
+    "LNG OR 천연가스 OR 가스공사 OR 도시가스",
+    "최고가격제 OR 가격상한 OR 유류세 OR 석탄및석유제품",
+    "호르무즈 OR 원유 수급 OR 석유 공급망 OR OPEC",
+    "산업부 석유 OR 공정위 석유 OR 국회 유류세",
+    "생산자물가 석유제품 OR 소비자물가 유류세 OR 수입물가 원유",
+    "전력 LNG OR 에너지 국제유가 OR 물가 석유제품",
+    "경제 유가 OR 산업 에너지",
+    "정부 유류세 OR 전력 LNG",
+    "산업부 에너지 OR 기재부 물가 석유",
+    "국제유가",
+    "유가",
+    "원유",
+    "석유제품",
+    "정유",
+    "정유사",
+    "주유소",
+    "유류세",
+    "휘발유",
+    "경유",
+    "석유화학",
+    "나프타",
+    "LNG",
+    "천연가스",
+    "최고가격제",
+    "호르무즈",
+    "전력 LNG",
+    "에너지 국제유가",
+    "물가 석유제품",
+    "생산자물가 석유제품"
+  ],
+  "time_window": "2026-12-03 17:00~2026-12-04 08:00 KST",
+  "summary": "△석유 최고가격제·유류세 등 가격 안정 정책 △중동 정세와 원유·LNG 수급 리스크 △정유·석유화학 업계 실적·원가·제품 가격 △물가 지표와 에너지 비용 부담",
+  "topics": [
+    "석유 최고가격제·유류세 등 가격 안정 정책",
+    "중동 정세와 원유·LNG 수급 리스크",
+    "정유·석유화학 업계 실적·원가·제품 가격",
+    "물가 지표와 에너지 비용 부담"
+  ],
+  "articles": [
+    {
+      "title": "휘발유부터 최고가격제 풀리나",
+      "press": "조선일보",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261204003338335",
+      "published_date": "2026-12-04",
+      "published_at_kst": "",
+      "snippet": "조선일보 8시간 전 다음뉴스 휘발유부터 최고가격제 풀리나 최고가격제로 3~10월 소비자물가 상승률이 월평균 약 0.6%포인트 낮아진 것으로 추정했다. 그러나 시장 가격 개입이 길어질수록 정유사 손실과 정부의 보전 부담은 커질 수밖에 없다. 산업부는 지난 1일 정유사 5곳에 지급할 1차(3월 13일~6월 30일) 손실 보전금을...",
+      "score": 13,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 4,
+        "press": 3,
+        "originality": 1,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 5,
+      "source_query": "정유사",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "국제유가, 공급 과잉 우려에 하락⋯WTI 3%↓[상보]",
+      "press": "이투데이",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261204071403921",
+      "published_date": "2026-12-04",
+      "published_at_kst": "",
+      "snippet": "이투데이 1시간 전 다음뉴스 국제유가, 공급 과잉 우려에 하락⋯WTI 3%↓[상보] 지난 이틀간 상승했으나 이날은 글로벌 원유 공급 과잉 우려가 다시 부각되며 아래로 방향을 틀었다. 미국 에너지정보청(EIA)은 정유 시설 가동이 증가하면서 원유와 정제유 재고가 모두 증가했다고 밝혔다. 또 EIA 자료에 따르면 미국 원유 생산량은 6주 연속 사상...",
+      "score": 12,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 4,
+        "press": 2,
+        "originality": 1,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 5,
+      "source_query": "정유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "[노트북 너머] 국민 물가 지킨 정유사 협조, 모른척 말아야",
+      "press": "이투데이",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261204060102691",
+      "published_date": "2026-12-04",
+      "published_at_kst": "",
+      "snippet": "이투데이 2시간 전 다음뉴스 [노트북 너머] 국민 물가 지킨 정유사 협조, 모른척 말아야 지난 3월 정부가 석유제품 최고가격제를 시행한 것은 국제유가 급등에 따른 국민 부담을 줄이기 위해서였다. 정유사 들도 정부 정책에 협조했다. 국제가격이 치솟는 상황에서도 국내 공급가격을 제한하며 소비자들의 유류비 부담을 낮추는 데 동참했다. 정유사 들이...",
+      "score": 10,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 2,
+        "press": 2,
+        "originality": 1,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 5,
+      "source_query": "정유사",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "[밀착취재] 불나면 손님이 꺼라?…셀프 주유소 , 야간엔 안전도 '셀프'",
+      "press": "MBN",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261203193808875",
+      "published_date": "2026-12-04",
+      "published_at_kst": "",
+      "snippet": "MBN PICK 12시간 전 다음뉴스 동영상 [밀착취재] 불나면 손님이 꺼라?…셀프 주유소 , 야간엔 안전도 '셀프' 【 앵커 】 손님이 자동차에 직접 기름을 넣는 셀프 주유소 비중이 60%를 넘어섰습니다. 그런데 셀프 주유소 상당수가 야간에는 아예 직원을 배치하지 않고, 안전관리를 손님에게 떠넘기고 있습니다. 안전까지 셀프는 아닌데 말이죠. 밀착취재, 강세훈 기자입니다...",
+      "score": 4,
+      "score_breakdown": {
+        "keyword": 2,
+        "title_importance": 0,
+        "press": 2,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 4,
+      "source_query": "주유소",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "뉴욕증시, '젠슨 황 청문회·보안주 급등' 혼조 마감...나스닥 0.34% 상승",
+      "press": "조세일보",
+      "press_grade": "B",
+      "url": "https://cp.news.search.daum.net/p/185165583",
+      "published_date": "2026-12-04",
+      "published_at_kst": "",
+      "snippet": "조세일보 49분 전 뉴욕증시, '젠슨 황 청문회·보안주 급등' 혼조 마감...나스닥 0.34% 상승 가운데 0.8% 하락했다. AMD와 마이크론은 각각 7.2%, 5.8% 올랐고 필라델피아 반도체지수는 3.9% 상승했다. 한편, 국제유가는 미국 원유 재고 증가에 따른 공급 부담으로 하락했다. 서부텍사스산 원유 (WTI)는 3.0% 내린 배럴당 84.36달러에 마감했다. 조세일보...",
+      "score": 9,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 2,
+        "press": 2,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 3,
+      "source_query": "원유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "“아직도 싸다”…코스피 추가 상승 가를 변수는 따로 있다",
+      "press": "이데일리",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261204075238494",
+      "published_date": "2026-12-04",
+      "published_at_kst": "",
+      "snippet": "이데일리 42분 전 다음뉴스 “아직도 싸다”…코스피 추가 상승 가를 변수는 따로 있다 동반 상승하고 있다는 점도 경계 요인이다. 지난달 말 4.9%를 밑돌았던 미국 국채 10년물 금리는 다시 5%를 넘어섰고 서부텍사스산 원유 (WTI) 선물 가격도 배럴당 87달러 수준까지 반등했다. 이 연구원은 “국제유가 상승이 인플레이션 우려를 자극하며 추가 긴축...",
+      "score": 9,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 1,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 3,
+      "source_query": "원유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "파이낸셜뉴스",
+      "press": "파이낸셜뉴스",
+      "press_grade": "A",
+      "url": "https://v.daum.net/channel/139/home",
+      "published_date": "2026-12-04",
+      "published_at_kst": "",
+      "snippet": "파이낸셜뉴스 51분 전 다음뉴스 美 반도체주 주춤한 날 코스피 5500 회복…증권가 \"낙폭과대 매력 유효\" 국제유가의 재상승은 반등의 변수로 꼽혔다. 11월 말 4.9%를 밑돌았던 미국 10년물 국채 금리는 다시 5%를 넘어섰고 서부텍사스산 원유 (WTI) 선물 가격은 배럴당 87달러 수준까지 올랐다. 국내외 변동성 지표인 코스피200 변동성지수(VKOSPI)와 미국 변동성지수(VIX...",
+      "score": 6,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 0,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": -2
+      },
+      "industry_relevance": 3,
+      "source_query": "원유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "美 반도체주 주춤한 날 코스피 5500 회복…증권가 \"낙폭과대 매력 유효\"",
+      "press": "파이낸셜뉴스",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261204074251333",
+      "published_date": "2026-12-04",
+      "published_at_kst": "",
+      "snippet": "파이낸셜뉴스 51분 전 다음뉴스 美 반도체주 주춤한 날 코스피 5500 회복…증권가 \"낙폭과대 매력 유효\" 국제유가의 재상승은 반등의 변수로 꼽혔다. 11월 말 4.9%를 밑돌았던 미국 10년물 국채 금리는 다시 5%를 넘어섰고 서부텍사스산 원유 (WTI) 선물 가격은 배럴당 87달러 수준까지 올랐다. 국내외 변동성 지표인 코스피200 변동성지수(VKOSPI)와 미국 변동성지수(VIX...",
+      "score": 8,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 0,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 3,
+      "source_query": "원유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "HD현대중공업, 신규수주 목표 달성률 97.4%…목표가 54만원 유지-대신",
+      "press": "이데일리",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261204075932597",
+      "published_date": "2026-12-04",
+      "published_at_kst": "",
+      "snippet": "이데일리 35분 전 다음뉴스 HD현대중공업, 신규수주 목표 달성률 97.4%…목표가 54만원 유지-대신 이어지고 있다. 현대미포조선을 합산한 선종별 수주 실적은 액화천연가스운반선(LNGC) 13척, LPGC 36척, 컨테이너선 32척, 석유 화학 제품 운반선(PC선) 51척, 탱커선 4척, 기타 7척 등 총 143척이다. 특히 LPGC 수주 확대에 주목했다. 8만 8000~9만 1000㎥급 LPGC...",
+      "score": 9,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 1,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 2,
+      "source_query": "석유제품",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "대신證, “HD현대중공업, 수주 목표 초과 달성⋯美 함정 사업 성장↑”",
+      "press": "이투데이",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261204074902433",
+      "published_date": "2026-12-04",
+      "published_at_kst": "",
+      "snippet": "이투데이 45분 전 다음뉴스 대신證, “HD현대중공업, 수주 목표 초과 달성⋯美 함정 사업 성장↑” 목표 달성률은 7.1%에 불과했다. HD현대중공업은 호주 에너지기업 우드사이드가 추진하는 브라우즈 가스전 개발 사업의 부유식 원유 생산·저장·하역설비(FPSO) 입찰에 참여하고 있다. 해당 사업은 총 352억 달러 규모로, 연간 1140만 톤(t)의 LNG 생산을 목표로...",
+      "score": 7,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 0,
+        "press": 2,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 2,
+      "source_query": "원유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "[글로벌 마켓시황] 3대 지수 엇갈린 채 마감…고용시장 여전히 견조",
+      "press": "SBS",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261204075404512",
+      "published_date": "2026-12-04",
+      "published_at_kst": "",
+      "snippet": "SBS 40분 전 다음뉴스 동영상 [글로벌 마켓시황] 3대 지수 엇갈린 채 마감…고용시장 여전히 견조 예상치를 밑돌면서 연준이 긴축 기조를 이어갈 수 있다는 전망에 무게가 실리고 있습니다. 원자재 선물시장도 살펴보겠습니다. 원유 선물은 배럴당 84달러 선에서 거래됐습니다. 미국의 원유 재고가 늘어난 데다 원유 생산량도 6주 연속 사상 최고치를 경신하면서...",
+      "score": 7,
+      "score_breakdown": {
+        "keyword": 3,
+        "title_importance": 0,
+        "press": 2,
+        "originality": 2,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 1,
+      "source_query": "원유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "트럼프, '인프라 인허가 단축법' 서명…\"키스톤 송유관도 완수\"",
+      "press": "연합뉴스",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261204075127470",
+      "published_date": "2026-12-04",
+      "published_at_kst": "",
+      "snippet": "연합뉴스 43분 전 다음뉴스 2 트럼프, '인프라 인허가 단축법' 서명…\"키스톤 송유관도 완수\" 앨버타주에서 미국 네브래스카주를 잇는 총 1천931㎞ 길이의 송유관 건설 사업이다. 완공되면 앨버타주에서 매일 83만배럴의 원유 를 공급할 수 있다. 이 프로젝트는 2008년 조지 W. 부시 행정부에서 승인됐으나 2015년 버락 오바마 행정부에서 취소됐고, 2017...",
+      "score": 8,
+      "score_breakdown": {
+        "keyword": 4,
+        "title_importance": 0,
+        "press": 3,
+        "originality": 1,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 1,
+      "source_query": "원유",
+      "collector": "daum_news_search"
+    }
+  ],
+  "errors": [
+    "naver 국제유가: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.03&de=2026.12.04&nso=so%3Ar%2Cp%3Afrom20261203to20261204%2Ca%3Aall&query=%EA%B5%AD%EC%A0%9C%EC%9C%A0%EA%B0%80",
+    "naver 유가: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.03&de=2026.12.04&nso=so%3Ar%2Cp%3Afrom20261203to20261204%2Ca%3Aall&query=%EC%9C%A0%EA%B0%80",
+    "naver 원유: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.03&de=2026.12.04&nso=so%3Ar%2Cp%3Afrom20261203to20261204%2Ca%3Aall&query=%EC%9B%90%EC%9C%A0",
+    "naver 석유제품: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.03&de=2026.12.04&nso=so%3Ar%2Cp%3Afrom20261203to20261204%2Ca%3Aall&query=%EC%84%9D%EC%9C%A0%EC%A0%9C%ED%92%88",
+    "naver 정유: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.03&de=2026.12.04&nso=so%3Ar%2Cp%3Afrom20261203to20261204%2Ca%3Aall&query=%EC%A0%95%EC%9C%A0",
+    "naver 정유사: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.03&de=2026.12.04&nso=so%3Ar%2Cp%3Afrom20261203to20261204%2Ca%3Aall&query=%EC%A0%95%EC%9C%A0%EC%82%AC",
+    "naver 주유소: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.03&de=2026.12.04&nso=so%3Ar%2Cp%3Afrom20261203to20261204%2Ca%3Aall&query=%EC%A3%BC%EC%9C%A0%EC%86%8C",
+    "naver 유류세: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.03&de=2026.12.04&nso=so%3Ar%2Cp%3Afrom20261203to20261204%2Ca%3Aall&query=%EC%9C%A0%EB%A5%98%EC%84%B8"
+  ],
+  "success": true,
+  "used_tier": "naver_html+daum_html"
+}

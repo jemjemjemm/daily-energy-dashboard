@@ -1,0 +1,223 @@
+{
+  "title": "F-Issue Report",
+  "subtitle": "뉴스 모니터링",
+  "base_date": "2026-12-04",
+  "slot": "morning",
+  "period_start": "2026-12-04T00:00:00+09:00",
+  "period_end": "2026-12-04T08:00:00+09:00",
+  "period_label": "2026-12-04 00:00 ~ 2026-12-04 08:00",
+  "generated_at": "2026-12-04T08:35:56.656120+09:00",
+  "keywords": [
+    "유가담합",
+    "유가 담합",
+    "정유사 담합",
+    "기름값 담합",
+    "석유 담합",
+    "휘발유 담합",
+    "경유 담합",
+    "주유소 담합",
+    "정유업계 담합",
+    "석유제품 담합",
+    "유류가격 담합",
+    "공정위 유가 담합",
+    "공정거래위원회 정유사 담합"
+  ],
+  "total_raw_count": 51,
+  "total_enriched_input_count": 9,
+  "total_in_period_unique_count": 1,
+  "total_unknown_time_count": 0,
+  "total_outside_period_count": 6,
+  "total_deduped_count": 1,
+  "total_ok_count": 0,
+  "total_review_count": 1,
+  "total_excluded_count": 0,
+  "grade_counts": {
+    "A": 0,
+    "B": 1,
+    "C": 0
+  },
+  "portal_counts": {
+    "naver": 22,
+    "daum": 16,
+    "google": 13
+  },
+  "query_counts": {
+    "공정거래위원회 정유사 담합": 1,
+    "공정위 유가 담합": 1,
+    "석유 담합": 1,
+    "석유제품 담합": 1,
+    "유가 담합": 1,
+    "유가담합": 1,
+    "유류가격 담합": 1,
+    "정유사 담합": 1,
+    "정유업계 담합": 1
+  },
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "전체 검색",
+      "message": "public search coverage limit",
+      "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+      "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+      "created_at": "2026-12-04T08:35:03.474525+09:00"
+    }
+  ],
+  "telegram_alert_log": [],
+  "source_review": [
+    {
+      "title": "[노트북 너머] 국민 물가 지킨 정유사 협조, 모른척 말아야",
+      "url": "https://www.etoday.co.kr/news/view/2656443",
+      "published_at": "2026-12-04T06:00:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026-12-04 06:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "증권사 4분기 실적 '먹구름'… 톱픽은 삼성증권",
+      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=363688",
+      "published_at": "2026-12-03T13:48:16+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-03T13:48:16+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[직설] 저PBR 상장사, '인위적인 주가 누르기'일까?",
+      "url": "https://biz.sbs.co.kr/article_hub/20000350530?division=NAVER",
+      "published_at": "2026-12-03T09:49:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-03T09:49:00+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "쿠팡 개인정보 유출 공동소송…‘피해자 특정’ 쟁점",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MTDBpWkViTjIxcjJhYVRDX2dZUFZ4NEhiLVNGNzdWcmVIeEg0NVQ4WE9IbHlfU2NYS3FlY1VaUnV1RkFoTWF4aUN2WV85S2dCVUdJcWJnOVJYa2I3dDJNRFQ5TFZJRUE5dlFuUDc3eHRtZw?oc=5",
+      "published_at": "2026-12-03T18:22:05+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "손실보전금 놓고 '낀' 정유업계…주주 소송·정부 눈치에 고심",
+      "url": "https://www.newstopkorea.com/ko-kr/articles/49474",
+      "published_at": "2026-12-03T17:04:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026.12.03 17:04",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[전국 주요 신문 사설](3일 조간)",
+      "url": "https://www.yna.co.kr/view/AKR20261203019200011?input=1195m",
+      "published_at": "2026-12-03T08:00:04+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-03T08:00:04+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "OCI 반도체 소재 공급계약 잇단 확대, 김유신 사업재편 성과를 수익성 ...",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453641",
+      "published_at": "2026-12-03T16:35:17.495258+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "원문 확인 실패: HTTPError"
+    }
+  ],
+  "articles": [
+    {
+      "title": "[노트북 너머] 국민 물가 지킨 정유사 협조, 모른척 말아야",
+      "url": "https://www.etoday.co.kr/news/view/2656443",
+      "source": "이투데이",
+      "published_at": "2026-12-04T06:00:00+09:00",
+      "snippet": "국제 석유 제품 가격(MOPS)을 기준으로 같은 기간 손실을 약 3조5000억원대로 추산했다. 정부 인정액과 2조원 넘게 차이가 난다. 정부는 국제가격 상승에 따른 기대이익까지 보전할 수는 없다는 입장이다. 정유업계의 허탈감은 손실보전액에만 있는 게 아니다. 최고가격제에 협조하는 동안 담합 의혹까지 불거져...",
+      "collected_at": "2026-12-04T08:35:04.445213+09:00",
+      "normalized_title": "[노트북 너머] 국민 물가 지킨 정유사 협조, 모른척 말아야",
+      "source_normalized": "이투데이",
+      "duplicate_key": "이투데이::[노트북 너머] 국민 물가 지킨 정유사 협조, 모른척 말아야",
+      "portals": [
+        "naver",
+        "daum",
+        "google"
+      ],
+      "queries": [
+        "공정거래위원회 정유사 담합",
+        "공정위 유가 담합",
+        "석유 담합",
+        "석유제품 담합",
+        "유가 담합",
+        "유가담합",
+        "유류가격 담합",
+        "정유사 담합",
+        "정유업계 담합"
+      ],
+      "duplicate_count": 1,
+      "canonical_url": "https://www.etoday.co.kr/news/view/2656443",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 최초 등록·입력 2026-12-04 06:00",
+      "verified": false,
+      "verification_reason": "원문 본문 또는 최초시각 미확인",
+      "id": "1b6ada2b46d6fba4",
+      "grade": "B",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "석유",
+        "정유사",
+        "정유업계",
+        "담합"
+      ],
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "원문 본문 또는 최초시각 미확인"
+    }
+  ],
+  "summary": "수집 기사 1건, 발행사 본문·최초시각 확인 0건, 미확인 1건 구분",
+  "editorial_audit": {
+    "method": "automated-source-audit",
+    "raw_result_count": 51,
+    "exclusions": [
+      {
+        "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=363688",
+        "title": "증권사 4분기 실적 '먹구름'… 톱픽은 삼성증권",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://biz.sbs.co.kr/article_hub/20000350530?division=NAVER",
+        "title": "[직설] 저PBR 상장사, '인위적인 주가 누르기'일까?",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MTDBpWkViTjIxcjJhYVRDX2dZUFZ4NEhiLVNGNzdWcmVIeEg0NVQ4WE9IbHlfU2NYS3FlY1VaUnV1RkFoTWF4aUN2WV85S2dCVUdJcWJnOVJYa2I3dDJNRFQ5TFZJRUE5dlFuUDc3eHRtZw?oc=5",
+        "title": "쿠팡 개인정보 유출 공동소송…‘피해자 특정’ 쟁점",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.newstopkorea.com/ko-kr/articles/49474",
+        "title": "손실보전금 놓고 '낀' 정유업계…주주 소송·정부 눈치에 고심",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.yna.co.kr/view/AKR20261203019200011?input=1195m",
+        "title": "[전국 주요 신문 사설](3일 조간)",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453641",
+        "title": "OCI 반도체 소재 공급계약 잇단 확대, 김유신 사업재편 성과를 수익성 ...",
+        "reason": "outside_period"
+      }
+    ],
+    "collection_warnings": [
+      {
+        "level": "warning",
+        "portal": "naver",
+        "query": "전체 검색",
+        "message": "public search coverage limit",
+        "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+        "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+        "created_at": "2026-12-04T08:35:03.474525+09:00"
+      }
+    ],
+    "limitations": [
+      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+    ]
+  }
+}
