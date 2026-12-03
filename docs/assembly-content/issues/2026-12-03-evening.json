@@ -1,0 +1,622 @@
+{
+  "date": "2026-12-03",
+  "slot": "evening",
+  "status": "published",
+  "period": "수집 기간: 2026-12-03 08:00 ~ 2026-12-03 17:00 (KST)",
+  "published_at": "2026-12-03T17:15:47+09:00",
+  "committees": [
+    {
+      "id": "industry",
+      "priority": [
+        {
+          "title": "\"실질 예산 14조 넘었다\"…반도체·AI·석유에 돈 쓰는 산업부",
+          "url": "https://www.hankyung.com/article/202612037452i",
+          "press": "한국경제",
+          "published_at": "2026-12-03T14:39:00+09:00",
+          "time_evidence": "원문 최초 등록·입력 2026.12.03 14:39; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "5d2ef4f386fc9271aca43ee587d1592a775354f3fc72f0a5caa3d6d196d56530",
+          "summary": "산업부 2027년 예산 13조4281억원 확정 및 석유가격안정화지원 1조4497억원 신규 편성",
+          "event_id": "industry-budget",
+          "committees": [
+            "industry"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "산업부 소관 사업 예산으로 산중위 단일 배정. 미래기금 합산 14조2585억원과 본예산 구분, 편성과 집행 구분",
+          "categories": [
+            "정유·유가/담합",
+            "배터리"
+          ],
+          "category_reason": "본문 직접 확인: 정유·유가/담합, 배터리",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "[분석] 한·에콰도르 SECA 비준…중남미 에너지·핵심광물 공급망 확보 교두보 마련 - 에너지데일리",
+          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205793",
+          "press": "에너지데일리",
+          "published_at": "2026-12-03T16:31:24+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T16:31:24+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "ac7007b6739c4713944a23fcb8abde58cddc76b7c91bb0c523e02e3ff3591555",
+          "summary": "한·에콰도르 SECA 비준동의안 본회의 통과 및 연내 발효 협의 추진",
+          "event_id": "seca",
+          "committees": [
+            "industry"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "산업통상부 통상협정·자원협력 소관. 비준동의와 발효 구분, 개별 개발권·원유 공급물량·계약 확보로 확대 금지",
+          "categories": [
+            "E&P·해외자원개발"
+          ],
+          "category_reason": "본문 직접 확인: E&P·해외자원개발",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "“보상액도 선례도 부담”···정유사, 최고가격제 이의신청 ‘고심’",
+          "url": "https://www.enewstoday.co.kr/news/articleView.html?idxno=2500361",
+          "press": "이뉴스투데이",
+          "published_at": "2026-12-03T15:21:18+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T15:21:18+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "eef63c5c03e33cddad364e76b45c7f5bfcfcc6de06f9cfcb37cdeea7937fd0de",
+          "summary": "최고가격제 손실보전 산정기준 이견 및 정유사 이의신청 검토·산업부 공식 접수 부재 확인",
+          "event_id": "price-cap-settlement",
+          "committees": [
+            "industry"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "보상·정산 방식과 산업부 절차가 주된 맥락. 1조674억원은 인정액, 수출 기회비용 포함은 업계 주장. 이의신청 검토와 실제 접수·행정소송 구분",
+          "categories": [
+            "정유·유가/담합"
+          ],
+          "category_reason": "본문 직접 확인: 정유·유가/담합",
+          "importance": {
+            "legislation": 0,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        }
+      ],
+      "all": [
+        {
+          "title": "중기부, 내년 예산 상생배달앱 육성·온누리상품권 확대에 집중",
+          "url": "https://www.yna.co.kr/view/AKR20261203106000030",
+          "press": "연합뉴스",
+          "published_at": "2026-12-03T13:43:55+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T13:43:55+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "f98b122a7a1d46d51b99ca55e1b2d823ee835e9f4060734139dea720b60b288e",
+          "summary": "중기부 18조2869억원 예산 확정 및 상생배달앱 1240억원·온누리상품권 5조원 발행계획 설명",
+          "event_id": "sme-budget",
+          "committees": [
+            "industry"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "중기부 예산 설명과 소상공인 지원정책. 동일 예산 뉴스토마토 분석보다 연합뉴스 대표 선정",
+          "categories": [],
+          "category_reason": "",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "\"실질 예산 14조 넘었다\"…반도체·AI·석유에 돈 쓰는 산업부",
+          "url": "https://www.hankyung.com/article/202612037452i",
+          "press": "한국경제",
+          "published_at": "2026-12-03T14:39:00+09:00",
+          "time_evidence": "원문 최초 등록·입력 2026.12.03 14:39; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "5d2ef4f386fc9271aca43ee587d1592a775354f3fc72f0a5caa3d6d196d56530",
+          "summary": "산업부 2027년 예산 13조4281억원 확정 및 석유가격안정화지원 1조4497억원 신규 편성",
+          "event_id": "industry-budget",
+          "committees": [
+            "industry"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "산업부 소관 사업 예산으로 산중위 단일 배정. 미래기금 합산 14조2585억원과 본예산 구분, 편성과 집행 구분",
+          "categories": [
+            "정유·유가/담합",
+            "배터리"
+          ],
+          "category_reason": "본문 직접 확인: 정유·유가/담합, 배터리",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "[분석] 한·에콰도르 SECA 비준…중남미 에너지·핵심광물 공급망 확보 교두보 마련 - 에너지데일리",
+          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205793",
+          "press": "에너지데일리",
+          "published_at": "2026-12-03T16:31:24+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T16:31:24+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "ac7007b6739c4713944a23fcb8abde58cddc76b7c91bb0c523e02e3ff3591555",
+          "summary": "한·에콰도르 SECA 비준동의안 본회의 통과 및 연내 발효 협의 추진",
+          "event_id": "seca",
+          "committees": [
+            "industry"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "산업통상부 통상협정·자원협력 소관. 비준동의와 발효 구분, 개별 개발권·원유 공급물량·계약 확보로 확대 금지",
+          "categories": [
+            "E&P·해외자원개발"
+          ],
+          "category_reason": "본문 직접 확인: E&P·해외자원개발",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "배달수수료 상한제·상생협력법에 전문가 우려…수수료 전가·중복규제 부작용",
+          "url": "https://www.etnews.com/20261203000287",
+          "press": "전자신문",
+          "published_at": "2026-12-03T15:00:00+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T15:00:00+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "d9505c7d3ef4d8cd3b5327d6e12208ae6787c0ff802aacd82901b13de0a71b1d",
+          "summary": "배달수수료 상한제·상생협력법 개정안의 비용전가·자료제출 규정 우려 및 중기부 인센티브 설계 방침 제시",
+          "event_id": "platform-cooperation",
+          "committees": [
+            "industry"
+          ],
+          "members": [
+            "송재봉"
+          ],
+          "speaker_role": "policy",
+          "committee_reason": "중기부 답변 및 산중위 송재봉 대표발의 상생협력법 심사 맥락. 공정위 일반 감독 기사와 구분. roster의 송재봉 산중위 소속 대조",
+          "categories": [],
+          "category_reason": "",
+          "importance": {
+            "legislation": 2,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "이소영 중기장관 \"노후 국가산단의 中企 경쟁력 강화 방안 필요\"",
+          "url": "https://www.yna.co.kr/view/AKR20261203092700030",
+          "press": "연합뉴스",
+          "published_at": "2026-12-03T11:36:55+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T11:36:55+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "4339179d400e9fad5da80c15066aafc2199734314e90ee23a1cd2803295c1c1f",
+          "summary": "중기장관의 노후 국가산단 중소기업 경쟁력 강화 필요성 제시 및 제조현장 애로 청취",
+          "event_id": "industrial-complex",
+          "committees": [
+            "industry"
+          ],
+          "members": [],
+          "speaker_role": "minister",
+          "committee_reason": "중기부 장관 자격의 부평 국가산단 간담회. 의원 소속으로 분류하지 않음",
+          "categories": [],
+          "category_reason": "",
+          "importance": {
+            "legislation": 0,
+            "impact": 3,
+            "speaker": 3
+          },
+          "verified": true
+        },
+        {
+          "title": "중기부, 내일 '규제자유특구 기업설명회' 개최…투자상담 지원",
+          "url": "https://www.yna.co.kr/view/AKR20261203000700030",
+          "press": "연합뉴스",
+          "published_at": "2026-12-03T12:00:05+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T12:00:05+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "988fb97a6326b35a20f8ce11d9c4bf1d7a35ce4bd8fa8e4917fa01b039c85240",
+          "summary": "중기부 규제자유특구 9개 기업 투자설명회 및 일대일 투자상담 개최 예고",
+          "event_id": "special-zone-ir",
+          "committees": [
+            "industry"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "중기부 규제특례·투자유치 지원정책. 12/4 행사 예고와 개최 결과·투자확정 구분",
+          "categories": [],
+          "category_reason": "",
+          "importance": {
+            "legislation": 0,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "경제단체 \"AI로봇 공공보급 예산 환영…첫 구매자로 나서줘\"",
+          "url": "https://www.yna.co.kr/view/AKR20261203170300003",
+          "press": "연합뉴스",
+          "published_at": "2026-12-03T16:58:21+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T16:58:21+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "47efcaabc3596bfc213d3bbb93621dfdc77f2c03ade9b7a2c2c5088264d49d53",
+          "summary": "경제단체의 AI로봇 공공보급 3100억원 예산 확정 환영 및 안전·부품 공급망 강화 약속",
+          "event_id": "ai-robot",
+          "committees": [
+            "industry"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "공공보급을 통한 AI로봇 산업 육성·중소중견 부품 생태계 정책. 일반 기업 실적과 구분",
+          "categories": [],
+          "category_reason": "",
+          "importance": {
+            "legislation": 0,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "“보상액도 선례도 부담”···정유사, 최고가격제 이의신청 ‘고심’",
+          "url": "https://www.enewstoday.co.kr/news/articleView.html?idxno=2500361",
+          "press": "이뉴스투데이",
+          "published_at": "2026-12-03T15:21:18+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T15:21:18+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "eef63c5c03e33cddad364e76b45c7f5bfcfcc6de06f9cfcb37cdeea7937fd0de",
+          "summary": "최고가격제 손실보전 산정기준 이견 및 정유사 이의신청 검토·산업부 공식 접수 부재 확인",
+          "event_id": "price-cap-settlement",
+          "committees": [
+            "industry"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "보상·정산 방식과 산업부 절차가 주된 맥락. 1조674억원은 인정액, 수출 기회비용 포함은 업계 주장. 이의신청 검토와 실제 접수·행정소송 구분",
+          "categories": [
+            "정유·유가/담합"
+          ],
+          "category_reason": "본문 직접 확인: 정유·유가/담합",
+          "importance": {
+            "legislation": 0,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "climate_labor",
+      "priority": [
+        {
+          "title": "기후부 내년 예산 25조2천억원…전기차 보조금 지원 30만→43만대",
+          "url": "https://www.yna.co.kr/view/AKR20261203043500530",
+          "press": "연합뉴스",
+          "published_at": "2026-12-03T09:43:54+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T09:43:54+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "e826566fb51b0e919f0377761d0aca6d4d0e4f3bf8917e9fdf595213fe5694f8",
+          "summary": "기후부 2027년 예산 25조1986억원 확정 및 전기차 보조금 43만대·한전 신규출자 5000억원 편성",
+          "event_id": "climate-budget",
+          "committees": [
+            "climate_labor"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "기후부 전력망·전기차·재생에너지 예산. 지원 대수는 계획, 예산 편성과 실제 집행 구분",
+          "categories": [
+            "배터리",
+            "LNG·전력",
+            "재생에너지·수소"
+          ],
+          "category_reason": "본문 직접 확인: 배터리, LNG·전력, 재생에너지·수소",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        }
+      ],
+      "all": [
+        {
+          "title": "기후부 내년 예산 25조2천억원…전기차 보조금 지원 30만→43만대",
+          "url": "https://www.yna.co.kr/view/AKR20261203043500530",
+          "press": "연합뉴스",
+          "published_at": "2026-12-03T09:43:54+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T09:43:54+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "e826566fb51b0e919f0377761d0aca6d4d0e4f3bf8917e9fdf595213fe5694f8",
+          "summary": "기후부 2027년 예산 25조1986억원 확정 및 전기차 보조금 43만대·한전 신규출자 5000억원 편성",
+          "event_id": "climate-budget",
+          "committees": [
+            "climate_labor"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "기후부 전력망·전기차·재생에너지 예산. 지원 대수는 계획, 예산 편성과 실제 집행 구분",
+          "categories": [
+            "배터리",
+            "LNG·전력",
+            "재생에너지·수소"
+          ],
+          "category_reason": "본문 직접 확인: 배터리, LNG·전력, 재생에너지·수소",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "수요일 4시 퇴근에도 매출 30%↑…‘워라밸+4.5’ 참여기업 347곳",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001425",
+          "press": "아시아투데이",
+          "published_at": "2026-12-03T13:42:34+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T13:42:34+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "22feff5a0d465db3c812d032b659ec748b708b421627fe2bf475c3439a48ed9d",
+          "summary": "워라밸+4.5 참여기업 347곳 성과 점검 및 계류 노동시간 단축 법안 입법 촉구",
+          "event_id": "work-hours",
+          "committees": [
+            "climate_labor"
+          ],
+          "members": [],
+          "speaker_role": "minister",
+          "committee_reason": "고용노동부 이행점검단·장관 답변과 노동시간 제도 소관. 뉴스1 후보는 실질 본문 추출 부족으로 제외",
+          "categories": [],
+          "category_reason": "",
+          "importance": {
+            "legislation": 2,
+            "impact": 3,
+            "speaker": 3
+          },
+          "verified": true
+        },
+        {
+          "title": "IBK기업·신한·우리은행, 기후부 R&D 자금관리 전담은행 선정",
+          "url": "https://www.yna.co.kr/view/AKR20261203130900002",
+          "press": "연합뉴스",
+          "published_at": "2026-12-03T14:41:12+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T14:41:12+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "c5a2dec45ab057835b30c0768e93fcdaad2b8486675e9e4989af77d495e0c7d8",
+          "summary": "기후부 R&D 자금 전담은행 3곳 선정 및 연간 1조7000억원 관리·연구 사업화 금융지원 추진",
+          "event_id": "climate-rd",
+          "committees": [
+            "climate_labor"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "기후부 R&D 관리협약이 주된 정책. 동일 CEED 행사 전문지·데일리안보다 연합뉴스 대표 선정. 일반 금융감독과 구분",
+          "categories": [],
+          "category_reason": "",
+          "importance": {
+            "legislation": 0,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "기후부, 에너지 효율혁신 협약 대상 확대…51개 사업장 신규 참여",
+          "url": "https://www.electimes.com/news/articleView.html?idxno=375640",
+          "press": "전기신문",
+          "published_at": "2026-12-03T12:00:00+09:00",
+          "time_evidence": "원문 최초 등록·입력 2026.12.03 12:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "eb54253a834a7431fc10a8e8201860a79e8f706297e2c2c6b5e1601a4722d44a",
+          "summary": "KEEP 협약 51개 사업장 신규 참여 및 2029년 200개 이상 확대 계획 발표",
+          "event_id": "keep",
+          "committees": [
+            "climate_labor"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "기후부 산업 에너지효율 정책. 12/4 협약 예정과 체결 완료 구분. 4000억원은 2025년 투자, 절감효과는 예상치. 특정 정유석화 직접성 불충분으로 태그 미부여",
+          "categories": [],
+          "category_reason": "",
+          "importance": {
+            "legislation": 0,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "priority": [
+        {
+          "title": "車업계 \"전기차 세액공제 국회 통과 환영…경쟁력 강화 기대\"",
+          "url": "https://www.yna.co.kr/view/AKR20261203029300003",
+          "press": "연합뉴스",
+          "published_at": "2026-12-03T08:46:27+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T08:46:27+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "67c69196ccb0a01e8e77f2fdfc9f9f28f9d4a58d91c7a5db875085e240ae3fc0",
+          "summary": "전기차 국내생산세액공제 조특법 본회의 통과 및 자동차업계 환영",
+          "event_id": "production-tax",
+          "committees": [
+            "finance"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "재경위 세제 심사·조특법 개정 중심. 태양광·풍력·이차전지 본문 명시. 총리 생산목표·소비자 가격 논평과 같은 지원패키지로 대표 선정",
+          "categories": [
+            "배터리",
+            "재생에너지·수소"
+          ],
+          "category_reason": "본문 직접 확인: 배터리, 재생에너지·수소",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "중소기업 졸업해도 세제혜택 3년 더…게임 제작비 10% 세액공제",
+          "url": "https://www.yna.co.kr/view/AKR20261203132400002",
+          "press": "연합뉴스",
+          "published_at": "2026-12-03T14:47:10+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T14:47:10+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "2c77f60d983749a5d845174e4d1b0c92df10a0753c41b7d78e418d17cfb611d4",
+          "summary": "중소기업 졸업 후 세제혜택 3년 추가·게임 제작비 10% 공제·택시 LPG 유류세 감면 연장",
+          "event_id": "small-business-tax",
+          "committees": [
+            "finance"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "재경부의 국회 의결 세법 설명. 택시 LPG부탄 감면을 주유소 카드할인 경정청구 회신과 구분. 소공연 우대연장 환영은 같은 세법 사안으로 병합",
+          "categories": [
+            "정유·유가/담합"
+          ],
+          "category_reason": "본문 직접 확인: 정유·유가/담합",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        }
+      ],
+      "all": [
+        {
+          "title": "車업계 \"전기차 세액공제 국회 통과 환영…경쟁력 강화 기대\"",
+          "url": "https://www.yna.co.kr/view/AKR20261203029300003",
+          "press": "연합뉴스",
+          "published_at": "2026-12-03T08:46:27+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T08:46:27+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "67c69196ccb0a01e8e77f2fdfc9f9f28f9d4a58d91c7a5db875085e240ae3fc0",
+          "summary": "전기차 국내생산세액공제 조특법 본회의 통과 및 자동차업계 환영",
+          "event_id": "production-tax",
+          "committees": [
+            "finance"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "재경위 세제 심사·조특법 개정 중심. 태양광·풍력·이차전지 본문 명시. 총리 생산목표·소비자 가격 논평과 같은 지원패키지로 대표 선정",
+          "categories": [
+            "배터리",
+            "재생에너지·수소"
+          ],
+          "category_reason": "본문 직접 확인: 배터리, 재생에너지·수소",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "미래기금, 초과세수 39조원 투입…201조원 규모 출범 전망",
+          "url": "https://www.yna.co.kr/view/AKR20261203068600002",
+          "press": "연합뉴스",
+          "published_at": "2026-12-03T10:31:22+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T10:31:22+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "9bf6bb5aa5f73d3962ee5aba5c313fb5215c64c4a650f65b9890bf498995aa8d",
+          "summary": "미래대응기금 초과세수 39조2000억원 전입 및 총 201조5000억원 규모 출범 전망",
+          "event_id": "future-fund",
+          "committees": [
+            "finance"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "국가재정·기금 설치법 국회 통과 후 재원계획. 전망치와 실제 전입 구분. 지방교부세 추가배분 기사는 동일 재원배분 사안으로 대표 선정",
+          "categories": [],
+          "category_reason": "",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "중소기업 졸업해도 세제혜택 3년 더…게임 제작비 10% 세액공제",
+          "url": "https://www.yna.co.kr/view/AKR20261203132400002",
+          "press": "연합뉴스",
+          "published_at": "2026-12-03T14:47:10+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T14:47:10+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "2c77f60d983749a5d845174e4d1b0c92df10a0753c41b7d78e418d17cfb611d4",
+          "summary": "중소기업 졸업 후 세제혜택 3년 추가·게임 제작비 10% 공제·택시 LPG 유류세 감면 연장",
+          "event_id": "small-business-tax",
+          "committees": [
+            "finance"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "재경부의 국회 의결 세법 설명. 택시 LPG부탄 감면을 주유소 카드할인 경정청구 회신과 구분. 소공연 우대연장 환영은 같은 세법 사안으로 병합",
+          "categories": [
+            "정유·유가/담합"
+          ],
+          "category_reason": "본문 직접 확인: 정유·유가/담합",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "\"대출 조여도 집값 왜 올랐나\"…국토연, 부동산통합DB 구축 제안",
+          "url": "https://www.news1.kr/realestate/general/6375397",
+          "press": "뉴스1",
+          "published_at": "2026-12-03T16:50:05+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T16:50:05+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "5d01b52a26370e81ddfafee7d1308cbe9ec8075791660bf450fe8054094020e9",
+          "summary": "부동산통합DB 구축 제안 및 국가데이터기본법 재경위 계류 확인",
+          "event_id": "national-data",
+          "committees": [
+            "finance"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "본문에 국가데이터기본법 재경위 계류 명시. 주택통계·대출자료 연계의 제도적 근거 중심, 일반 부동산 시황과 구분",
+          "categories": [],
+          "category_reason": "",
+          "importance": {
+            "legislation": 2,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "관세청, 유망기업 3천곳 수출 지원…내수기업·소상공인 해외로",
+          "url": "https://www.yna.co.kr/view/AKR20261203129500002",
+          "press": "연합뉴스",
+          "published_at": "2026-12-03T14:34:57+09:00",
+          "time_evidence": "원문 published_time 2026-12-03T14:34:57+09:00; 발행사 실질 본문 직접 확인",
+          "source_body_sha256": "8eb8e53c22324042260f4db714fa8b37dc8925a70d5fcc88a65500e8c720b4e8",
+          "summary": "관세청 유망기업 3000곳 맞춤형 수출성장 지원 및 통관·원산지 증명 간소화 추진",
+          "event_id": "customs-export",
+          "committees": [
+            "finance"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "관세청 통관·원산지·환급 행정 소관으로 재경위 단일 배정",
+          "categories": [],
+          "category_reason": "",
+          "importance": {
+            "legislation": 0,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "review_method": "manual-original-source-and-editorial-review",
+  "limitations": [
+    "공개검색 노출 한계 및 일부 발행사·검색원 접근 제한. 원문·최초시각 미확인 후보 제외는 뉴스 부재를 의미하지 않음",
+    "정유4사 증인 신청/채택, 화관법 개선 계획·투자비, E&S CISO, 대왕고래 지분투자 정부권유, 카드할인 부가세 경정청구 회신 및 정유사-산업부 공문 원문은 해당 시간대 확인 불가. 공개되지 않은 내용 추정 없음",
+    "정년연장 후보는 소병훈 의원 현재 소속 근거를 추가 확보하지 못해 의원 발언 수록 제외. 정무위 명단 치환 없음"
+  ]
+}
