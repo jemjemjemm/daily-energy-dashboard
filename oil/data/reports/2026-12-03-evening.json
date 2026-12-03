@@ -23,18 +23,18 @@
     "공정거래위원회 정유사 담합"
   ],
   "total_raw_count": 656,
-  "total_enriched_input_count": 523,
-  "total_in_period_unique_count": 463,
+  "total_enriched_input_count": 520,
+  "total_in_period_unique_count": 460,
   "total_unknown_time_count": 39,
   "total_outside_period_count": 21,
-  "total_deduped_count": 51,
+  "total_deduped_count": 48,
   "total_ok_count": 25,
-  "total_review_count": 26,
+  "total_review_count": 23,
   "total_excluded_count": 472,
   "grade_counts": {
     "A": 15,
     "B": 8,
-    "C": 28
+    "C": 25
   },
   "portal_counts": {
     "daum": 571,
@@ -3833,12 +3833,12 @@
       "reason": "unrelated_to_oil_price_or_refining_policy"
     },
     {
-      "title": "[시사뉴스] 국제유가, 호르무즈 유조선 피격 우려에 상승세 이어가…WTI 0.7% 상승",
-      "url": "https://cp.news.search.daum.net/p/185116888",
-      "source": "매체 미상",
+      "title": "국제유가, 호르무즈 유조선 피격 우려에 상승세 이어가…WTI 0.7% 상승",
+      "url": "https://www.sisa-news.com/news/article.html?no=280515",
+      "source": "시사뉴스",
       "published_at": "2026-12-03T10:08:44+09:00",
-      "verified": false,
-      "time_evidence": "원문 최초 등록·입력 2026.12.03 10:08:44",
+      "verified": true,
+      "time_evidence": "원문 최초 등록·입력 2026.12.03 10:08:44; 발행사 본문 직접 확인",
       "reason": "included"
     },
     {
@@ -4040,12 +4040,12 @@
       "reason": "unrelated_to_oil_price_or_refining_policy"
     },
     {
-      "title": "국제유가, '호르무즈 유조선 추가피격' 이틀째 상승…브렌트유 95달러 넘어 - 조세일보",
-      "url": "https://cp.news.search.daum.net/p/185112807",
-      "source": "매체 미상",
+      "title": "국제유가, '호르무즈 유조선 추가피격' 이틀째 상승…브렌트유 95달러 넘어",
+      "url": "http://www.joseilbo.com/news/htmls/2026/12/20261203580981.html",
+      "source": "조세일보",
       "published_at": "2026-12-03T09:10:00+09:00",
-      "verified": false,
-      "time_evidence": "원문 published_time 2026-12-03T09:10:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-03T09:10:00+09:00; 발행사 본문 직접 확인",
       "reason": "included"
     },
     {
@@ -4131,11 +4131,11 @@
     },
     {
       "title": "[국제유가] 호르무즈 유조선 추가피격…이틀째 상승",
-      "url": "https://cp.news.search.daum.net/p/185111172",
-      "source": "[국제유가] 호르무즈 유조선 추가피격…이틀째 상승",
+      "url": "http://www.segyebiz.com/newsView/20261203503335",
+      "source": "세계비즈",
       "published_at": "2026-12-03T08:39:43+09:00",
-      "verified": false,
-      "time_evidence": "원문 최초 등록·입력 2026-12-03 08:39:43",
+      "verified": true,
+      "time_evidence": "원문 최초 등록·입력 2026-12-03 08:39:43; 발행사 본문 직접 확인",
       "reason": "included"
     },
     {
@@ -4740,33 +4740,6 @@
       "verified": true,
       "time_evidence": "원문 published_time 2026-12-02T23:59:00+09:00; 발행사 본문 직접 확인",
       "reason": "outside_period"
-    },
-    {
-      "title": "국제유가, 호르무즈 유조선 피격 우려에 상승세 이어가…WTI 0.7% 상승",
-      "url": "https://www.sisa-news.com/news/article.html?no=280515",
-      "source": "시사뉴스",
-      "published_at": "2026-12-03T10:08:44+09:00",
-      "verified": true,
-      "time_evidence": "원문 최초 등록·입력 2026.12.03 10:08:44; 발행사 본문 직접 확인",
-      "reason": "included"
-    },
-    {
-      "title": "국제유가, '호르무즈 유조선 추가피격' 이틀째 상승…브렌트유 95달러 넘어",
-      "url": "http://www.joseilbo.com/news/htmls/2026/12/20261203580981.html",
-      "source": "조세일보",
-      "published_at": "2026-12-03T09:10:00+09:00",
-      "verified": true,
-      "time_evidence": "원문 published_time 2026-12-03T09:10:00+09:00; 발행사 본문 직접 확인",
-      "reason": "included"
-    },
-    {
-      "title": "[국제유가] 호르무즈 유조선 추가피격…이틀째 상승",
-      "url": "http://www.segyebiz.com/newsView/20261203503335",
-      "source": "세계비즈",
-      "published_at": "2026-12-03T08:39:43+09:00",
-      "verified": true,
-      "time_evidence": "원문 최초 등록·입력 2026-12-03 08:39:43; 발행사 본문 직접 확인",
-      "reason": "included"
     },
     {
       "title": "정유미 검사장 '강등' 2심도 취소 판결…\"원칙따른 선고 감사\"",
@@ -5486,33 +5459,6 @@
       "summary": "최고가격제 '1조 정산'…정유사, 법정행 준비 [기업 백브리핑]"
     },
     {
-      "portal": "daum",
-      "query": "원유",
-      "title": "[국제유가] 호르무즈 유조선 추가피격…이틀째 상승",
-      "url": "https://cp.news.search.daum.net/p/185111172",
-      "source": "[국제유가] 호르무즈 유조선 추가피격…이틀째 상승",
-      "published_at": "2026-12-03T08:39:43+09:00",
-      "snippet": "긴장이 고조되면서 국제유가가 이틀 연속 상승세를 이어갔다. 2일(현지시간) 뉴욕상업거래소에서 내년 1월 인도분 서부텍사스산원유(WTI)는 전장보다 0.58달러(0.67%) 오른 배럴당 86.99달러에 거래를 마쳤다. 런던 ICE선물거래소에서 내년 2월 인도분 브렌트유 역시...",
-      "collected_at": "2026-12-03T17:11:37.600705+09:00",
-      "raw": {},
-      "verified": false,
-      "time_evidence": "원문 최초 등록·입력 2026-12-03 08:39:43",
-      "verification_reason": "발행사 원문·최초시각 미확인",
-      "published_at_basis": "original_article",
-      "id": "4b21a22ec6e01e4d",
-      "canonical_url": "https://cp.news.search.daum.net/p/185111172",
-      "source_normalized": "[국제유가] 호르무즈 유조선 추가피격…이틀째 상승",
-      "grade": "C",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "유가·석유 관련성 편집 검토"
-      ],
-      "quality_status": "review",
-      "status_label": "원문 미확인",
-      "status_reason": "발행사 원문·최초시각 미확인",
-      "summary": "[국제유가] 호르무즈 유조선 추가피격…이틀째 상승"
-    },
-    {
       "title": "호르무즈서 이틀 연속 선박 피격… 트럼프 \"이란과 합의 더는 필요 없어\"",
       "url": "https://www.gokorea.kr/news/articleView.html?idxno=887987",
       "source": "공감신문",
@@ -5607,60 +5553,6 @@
       "status_label": "정상",
       "status_reason": "발행사 본문·최초시각 확인",
       "summary": "외형보다 이익…HD현대오일뱅크, 비정유 사업 체질 바꾼다"
-    },
-    {
-      "portal": "daum",
-      "query": "원유",
-      "title": "[시사뉴스] 국제유가, 호르무즈 유조선 피격 우려에 상승세 이어가…WTI 0.7% 상승",
-      "url": "https://cp.news.search.daum.net/p/185116888",
-      "source": "매체 미상",
-      "published_at": "2026-12-03T10:08:44+09:00",
-      "snippet": "국제유가는 2일(현지시간)에도 전날에 이어 상승세를 이어갔다. 최근 호르무즈 해협을 지나는 선박들이 연이어 공격을 받으면서, 원유 공급에 차질이 생길 수 있다는 우려가 커진 영향이다. CNBC와 월스트리트저널 보도에 따르면, 이날 런던 ICE선물거래소에서 내년...",
-      "collected_at": "2026-12-03T17:11:34.369250+09:00",
-      "raw": {},
-      "verified": false,
-      "time_evidence": "원문 최초 등록·입력 2026.12.03 10:08:44",
-      "verification_reason": "발행사 원문·최초시각 미확인",
-      "published_at_basis": "original_article",
-      "id": "71c5fda26144dbc2",
-      "canonical_url": "https://cp.news.search.daum.net/p/185116888",
-      "source_normalized": "매체 미상",
-      "grade": "C",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "유가·석유 관련성 편집 검토"
-      ],
-      "quality_status": "review",
-      "status_label": "원문 미확인",
-      "status_reason": "발행사 원문·최초시각 미확인",
-      "summary": "[시사뉴스] 국제유가, 호르무즈 유조선 피격 우려에 상승세 이어가…WTI 0.7% 상승"
-    },
-    {
-      "portal": "daum",
-      "query": "원유",
-      "title": "국제유가, '호르무즈 유조선 추가피격' 이틀째 상승…브렌트유 95달러 넘어 - 조세일보",
-      "url": "https://cp.news.search.daum.net/p/185112807",
-      "source": "매체 미상",
-      "published_at": "2026-12-03T09:10:00+09:00",
-      "snippet": "호르무즈 해협에서 유조선 피격 소식이 잇따르면서 국제유가가 이틀 연속 올랐다. 전날 5% 가까이 급등했던 유가는 미국의 원유 재고가 예상보다 크게 늘면서 이날 1% 미만 상승에 그쳤다. 2일(현지시간) 월스트리트저널(WSJ) 등을 인용한 보도에 따르면 내년 2월...",
-      "collected_at": "2026-12-03T17:11:36.769186+09:00",
-      "raw": {},
-      "verified": false,
-      "time_evidence": "원문 published_time 2026-12-03T09:10:00+09:00",
-      "verification_reason": "발행사 원문·최초시각 미확인",
-      "published_at_basis": "original_article",
-      "id": "2ae31e9d68dec775",
-      "canonical_url": "https://cp.news.search.daum.net/p/185112807",
-      "source_normalized": "매체 미상",
-      "grade": "C",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "유가·석유 관련성 편집 검토"
-      ],
-      "quality_status": "review",
-      "status_label": "원문 미확인",
-      "status_reason": "발행사 원문·최초시각 미확인",
-      "summary": "국제유가, '호르무즈 유조선 추가피격' 이틀째 상승…브렌트유 95달러 넘어 - 조세일보"
     },
     {
       "title": "[국제유가] 호르무즈 유조선 추가피격…이틀째 상승",
@@ -10332,5 +10224,5 @@
     "local_raw_result_count": 0,
     "actions_raw_result_count": 14
   },
-  "summary": "원수집·보완검색 결과 656건 검토, 최고가격제 손실정산·산업부 자원안보 예산·호르무즈 원유 수송 및 공급 쟁점 점검; 수록 51건 중 발행사 본문·최초시각 확인 25건, 미확인 26건 구분"
+  "summary": "원수집·보완검색 결과 656건 검토, 최고가격제 손실정산·산업부 자원안보 예산·호르무즈 원유 수송 및 공급 쟁점 점검; 수록 48건 중 발행사 본문·최초시각 확인 25건, 미확인 23건 구분"
 }
