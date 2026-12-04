@@ -1,0 +1,556 @@
+{
+  "base_date": "2026-12-04",
+  "slot": "evening",
+  "period_start": "2026-12-04T08:00:00+09:00",
+  "period_end": "2026-12-04T17:00:00+09:00",
+  "collected_at": "2026-12-05T01:57:58.195434+09:00",
+  "keywords": [
+    "유가담합",
+    "유가 담합",
+    "정유사 담합",
+    "기름값 담합",
+    "석유 담합",
+    "휘발유 담합",
+    "경유 담합",
+    "주유소 담합",
+    "정유업계 담합",
+    "석유제품 담합",
+    "유류가격 담합",
+    "공정위 유가 담합",
+    "공정거래위원회 정유사 담합"
+  ],
+  "portal_counts": {
+    "naver": 21,
+    "daum": 12,
+    "google": 0
+  },
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "전체 검색",
+      "message": "public search coverage limit",
+      "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+      "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+      "created_at": "2026-12-05T01:54:47.791945+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "유가담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '유가담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9C%A0%EA%B0%80%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:55:02.293646+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "유가 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '유가 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9C%A0%EA%B0%80+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:55:15.117456+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "정유사 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '정유사 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%A0%95%EC%9C%A0%EC%82%AC+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:55:27.662922+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "기름값 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '기름값 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EA%B8%B0%EB%A6%84%EA%B0%92+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:55:36.504657+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "석유 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '석유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%84%9D%EC%9C%A0+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:55:46.048989+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "휘발유 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '휘발유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%ED%9C%98%EB%B0%9C%EC%9C%A0+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:55:57.854578+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "경유 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '경유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EA%B2%BD%EC%9C%A0+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:56:11.013271+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "주유소 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '주유소 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%A3%BC%EC%9C%A0%EC%86%8C+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:56:22.257051+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "정유업계 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '정유업계 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%A0%95%EC%9C%A0%EC%97%85%EA%B3%84+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:56:34.177439+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "석유제품 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '석유제품 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%84%9D%EC%9C%A0%EC%A0%9C%ED%92%88+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:56:46.411141+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "유류가격 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '유류가격 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9C%A0%EB%A5%98%EA%B0%80%EA%B2%A9+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:56:54.308831+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "공정위 유가 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '공정위 유가 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EA%B3%B5%EC%A0%95%EC%9C%84+%EC%9C%A0%EA%B0%80+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:57:07.423582+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "공정거래위원회 정유사 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '공정거래위원회 정유사 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EA%B3%B5%EC%A0%95%EA%B1%B0%EB%9E%98%EC%9C%84%EC%9B%90%ED%9A%8C+%EC%A0%95%EC%9C%A0%EC%82%AC+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:57:19.883785+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "SK에너지 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 'SK에너지 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=SK%EC%97%90%EB%84%88%EC%A7%80+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:57:30.497490+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "현대오일뱅크 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '현대오일뱅크 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%ED%98%84%EB%8C%80%EC%98%A4%EC%9D%BC%EB%B1%85%ED%81%AC+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:57:38.081254+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "정유 44조",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '정유 44조' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%A0%95%EC%9C%A0+44%EC%A1%B0+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:57:49.951537+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "유가 짬짜미",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '유가 짬짜미' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9C%A0%EA%B0%80+%EC%A7%AC%EC%A7%9C%EB%AF%B8+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:57:58.045098+09:00"
+    }
+  ],
+  "items": [
+    {
+      "portal": "naver",
+      "query": "유가담합",
+      "title": "[한국 건설, 80년의 기록]㉖ 만도 되찾고 다시 만도에 기댔다…HL D&I한라...",
+      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195724",
+      "source": "위키리크스한국",
+      "published_at": "2026-12-04T11:54:49.350455+09:00",
+      "snippet": "계열 지원 논란과 담합 제재도 같은 이력에 남았다. 출발점에는 고(故) 정주영 현대그룹 창업주의 첫째 동생인 고 정인영 명예회장이 있다. 신군부에... 1993년 기술연구소를 세웠고, 1994년 8월 유가 증권시장에 상장했다. ◆ '비발디' 내건 해, 그룹이 무너졌다 주택 사업은 1992년 서울 수서1차 한라아파트...",
+      "collected_at": "2026-12-05T01:54:49.350481+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "유가담합",
+      "title": "[노트북 너머] 국민 물가 지킨 정유사 협조, 모른척 말아야",
+      "url": "https://www.etoday.co.kr/news/view/2656443",
+      "source": "이투데이",
+      "published_at": "2026-12-04T06:54:49.351045+09:00",
+      "snippet": "이투데이=정진용 기자 | 지난 3월 정부가 석유제품 최고가격제를 시행한 것은 국제 유가 급등에 따른 국민 부담을 줄이기 위해서였다. 정유사들도 정부... 최고가격제에 협조하는 동안 담합 의혹까지 불거져 수사기관과 공정거래위원회의 조사 대상이 됐다. 가격을 낮춰 국민 부담을 덜어달라는 정부 정책에...",
+      "collected_at": "2026-12-05T01:54:49.351053+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "daum",
+      "query": "유가담합",
+      "title": "[한국 건설, 80년의 기록]㉖ 만도 되찾고 다시 만도에 기댔다…HL D&I한라의 굴곡진 46년",
+      "url": "https://cp.news.search.daum.net/p/185175987",
+      "source": "위키리크스한국",
+      "published_at": "",
+      "snippet": "논란과 담합 제재도 같은 이력에 남았다.출발점에는 고(故) 정주영 현대그룹 창업주의 첫째 동생인 고 정인영 명예회장이 있다. 신군부에 중공업 공장을 내준 뒤 남은 조직 하나로 세운 건설사가 HL D&I한라다.◆창원공장 내준 자리에 남은 '자원개발부'정인영 명예...",
+      "collected_at": "2026-12-05T01:54:50.648552+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "유가 담합",
+      "title": "[한국 건설, 80년의 기록]㉖ 만도 되찾고 다시 만도에 기댔다…HL D&I한라...",
+      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195724",
+      "source": "위키리크스한국",
+      "published_at": "2026-12-04T11:55:03.435794+09:00",
+      "snippet": "계열 지원 논란과 담합 제재도 같은 이력에 남았다. 출발점에는 고(故) 정주영 현대그룹 창업주의 첫째 동생인 고 정인영 명예회장이 있다. 신군부에... 1993년 기술연구소를 세웠고, 1994년 8월 유가 증권시장에 상장했다. ◆ '비발디' 내건 해, 그룹이 무너졌다 주택 사업은 1992년 서울 수서1차 한라아파트...",
+      "collected_at": "2026-12-05T01:55:03.435820+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "유가 담합",
+      "title": "[노트북 너머] 국민 물가 지킨 정유사 협조, 모른척 말아야",
+      "url": "https://www.etoday.co.kr/news/view/2656443",
+      "source": "이투데이",
+      "published_at": "2026-12-04T06:55:03.436371+09:00",
+      "snippet": "이투데이=정진용 기자 | 지난 3월 정부가 석유제품 최고가격제를 시행한 것은 국제 유가 급등에 따른 국민 부담을 줄이기 위해서였다. 정유사들도 정부... 최고가격제에 협조하는 동안 담합 의혹까지 불거져 수사기관과 공정거래위원회의 조사 대상이 됐다. 가격을 낮춰 국민 부담을 덜어달라는 정부 정책에...",
+      "collected_at": "2026-12-05T01:55:03.436381+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "daum",
+      "query": "유가 담합",
+      "title": "[한국 건설, 80년의 기록]㉖ 만도 되찾고 다시 만도에 기댔다…HL D&I한라의 굴곡진 46년",
+      "url": "https://cp.news.search.daum.net/p/185175987",
+      "source": "위키리크스한국",
+      "published_at": "",
+      "snippet": "논란과 담합 제재도 같은 이력에 남았다.출발점에는 고(故) 정주영 현대그룹 창업주의 첫째 동생인 고 정인영 명예회장이 있다. 신군부에 중공업 공장을 내준 뒤 남은 조직 하나로 세운 건설사가 HL D&I한라다.◆창원공장 내준 자리에 남은 '자원개발부'정인영 명예...",
+      "collected_at": "2026-12-05T01:55:04.304849+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "정유사 담합",
+      "title": "[기자수첩] 방파제 뒤 묶인 유조선···기름값 잡으려다 해외 고객 놓칠...",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=161468",
+      "source": "스마트비즈",
+      "published_at": "2026-12-04T11:55:16.120124+09:00",
+      "snippet": "최고가격제가 걸린 3분기에도 정유 4사 합산 영업이익은 7조원을 넘었고, 검찰이 전쟁 직후 가격 담합 등의 혐의로 기소한 사건은 재판이 진행 중이다. 정유사 사정을 봐주자는 얘기가 아니다. 문제는 수출 한도가 길어지면서 잃어 가는 해외 고객의 신뢰다. 공급자를 고를 때 상대는 올해 받은 물량보다...",
+      "collected_at": "2026-12-05T01:55:16.120147+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "정유사 담합",
+      "title": "[노트북 너머] 국민 물가 지킨 정유사 협조, 모른척 말아야",
+      "url": "https://www.etoday.co.kr/news/view/2656443",
+      "source": "이투데이",
+      "published_at": "2026-12-04T06:55:16.120701+09:00",
+      "snippet": "가격을 낮춰 국민 부담을 덜어달라는 정부 정책에 협조했는데 돌아온 것은 손실보전 갈등과 담합 의혹이라는 게 업계의 불만이다. 업계에서는 \"결국 이렇게 될 줄 알았다\"는 자조 섞인 반응도 나온다. 정부의 입장은 이해할 만하다. 국민 세금으로 기업 손실을 보전하는 만큼 엄격한 검증은 불가피하다. 정유사 ...",
+      "collected_at": "2026-12-05T01:55:16.120712+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "daum",
+      "query": "정유사 담합",
+      "title": "[기자수첩] 방파제 뒤 묶인 유조선···기름값 잡으려다 해외 고객 놓칠라",
+      "url": "https://cp.news.search.daum.net/p/185177549",
+      "source": "스마트비즈",
+      "published_at": "",
+      "snippet": "늘었다는 게 산업부 설명이다. 최고가격제가 걸린 3분기에도 정유 4사 합산 영업이익은 7조원을 넘었고, 검찰이 전쟁 직후 가격 담합 등의 혐의로 기소한 사건은 재판이 진행 중이다. 정유사 사정을 봐주자는 얘기가 아니다. 문제는 수출 한도가 길어지면서 잃어...",
+      "collected_at": "2026-12-05T01:55:16.982200+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "기름값 담합",
+      "title": "[기자수첩] 방파제 뒤 묶인 유조선··· 기름값 잡으려다 해외 고객 놓칠...",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=161468",
+      "source": "스마트비즈",
+      "published_at": "2026-12-04T11:55:28.649731+09:00",
+      "snippet": "최고가격제가 걸린 3분기에도 정유 4사 합산 영업이익은 7조원을 넘었고, 검찰이 전쟁 직후 가격 담합 등의 혐의로 기소한 사건은 재판이 진행 중이다.... 주유소 기름값 은 곧바로 최대 46% 뛰었고, 헝가리 최대 석유기업 MOL 회장은 떠난 수입업자들의 신뢰부터 되찾아야 한다고 했다. 헝가리에선 기름을 팔러...",
+      "collected_at": "2026-12-05T01:55:28.649755+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "daum",
+      "query": "기름값 담합",
+      "title": "[기자수첩] 방파제 뒤 묶인 유조선···기름값 잡으려다 해외 고객 놓칠라",
+      "url": "https://cp.news.search.daum.net/p/185177549",
+      "source": "스마트비즈",
+      "published_at": "",
+      "snippet": "원을 넘었고, 검찰이 전쟁 직후 가격 담합 등의 혐의로 기소한 사건은 재판이 진행 중이다. 정유사 사정을 봐주자는 얘기가 아니다...줬다. 헝가리는 2021년 11월 휘발유·경유 값을 L당 480포린트로 묶었다. 그 값에 팔면 손해를 보는 외국 공급자들이 물량을...",
+      "collected_at": "2026-12-05T01:55:29.661649+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "석유 담합",
+      "title": "[기자수첩] 방파제 뒤 묶인 유조선···기름값 잡으려다 해외 고객 놓칠...",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=161468",
+      "source": "스마트비즈",
+      "published_at": "2026-12-04T11:55:37.538783+09:00",
+      "snippet": "같은 날 대한 석유 협회는 3~10월 석유 제품 수출이 1년 전보다 12.1% 줄었다며 단계적 정상화를 기대한다고 밝혔다. 그렇다고 업계 호소를 그대로 받아쓸... 최고가격제가 걸린 3분기에도 정유 4사 합산 영업이익은 7조원을 넘었고, 검찰이 전쟁 직후 가격 담합 등의 혐의로 기소한 사건은 재판이 진행 중이다....",
+      "collected_at": "2026-12-05T01:55:37.538808+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "석유 담합",
+      "title": "[노트북 너머] 국민 물가 지킨 정유사 협조, 모른척 말아야",
+      "url": "https://www.etoday.co.kr/news/view/2656443",
+      "source": "이투데이",
+      "published_at": "2026-12-04T06:55:37.539341+09:00",
+      "snippet": "국제 석유 제품 가격(MOPS)을 기준으로 같은 기간 손실을 약 3조5000억원대로 추산했다. 정부 인정액과 2조원 넘게 차이가 난다. 정부는 국제가격 상승에 따른 기대이익까지 보전할 수는 없다는 입장이다. 정유업계의 허탈감은 손실보전액에만 있는 게 아니다. 최고가격제에 협조하는 동안 담합 의혹까지 불거져...",
+      "collected_at": "2026-12-05T01:55:37.539351+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "daum",
+      "query": "석유 담합",
+      "title": "[기자수첩] 방파제 뒤 묶인 유조선···기름값 잡으려다 해외 고객 놓칠라",
+      "url": "https://cp.news.search.daum.net/p/185177549",
+      "source": "스마트비즈",
+      "published_at": "",
+      "snippet": "지지 않았는데 예산부터 깔린 셈이다. 같은 날 대한석유협회는 3~10월 석유제품 수출이 1년 전보다 12.1% 줄었다며 단계적 정상화를...4사 합산 영업이익은 7조원을 넘었고, 검찰이 전쟁 직후 가격 담합 등의 혐의로 기소한 사건은 재판이 진행 중이다. 정유사 사정...",
+      "collected_at": "2026-12-05T01:55:38.410519+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "휘발유 담합",
+      "title": "뉴저지 대형 주유소 ‘AI 가격 담합 ’ 피소",
+      "url": "https://www.koreatimes.com/article/11633876?utm_source=naver",
+      "source": "미주한국일보",
+      "published_at": "2026-12-04T17:55:47.045009+09:00",
+      "snippet": "뉴저지주에서 영업하는 대형 주유소 체인들이 인공지능(AI)을 이용해 휘발유 가격을 담합 했다는 혐의로 집단소송을 당했다. 로이터 보도 등에 따르면 뉴저지와 오하이오에 거주하는 소비자 2명은 지난달 25일 연방법원 펜실베니아 동부지법에 와와, 퀵첵, 스피드웨이, 퀵트립, EG아메리카, 머피오일USA 등 대형...",
+      "collected_at": "2026-12-05T01:55:47.045031+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "휘발유 담합",
+      "title": "[기자수첩] 방파제 뒤 묶인 유조선···기름값 잡으려다 해외 고객 놓칠...",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=161468",
+      "source": "스마트비즈",
+      "published_at": "2026-12-04T11:55:47.045602+09:00",
+      "snippet": "국제가격보다 낮은 상한을 두면 물량이 해외로 쏠린다며 정부는 3월부터 휘발유 ·경유·등유 수출을 전년 같은 달의 100% 안으로 제한했다. 관세청... 최고가격제가 걸린 3분기에도 정유 4사 합산 영업이익은 7조원을 넘었고, 검찰이 전쟁 직후 가격 담합 등의 혐의로 기소한 사건은 재판이 진행 중이다. 정유사...",
+      "collected_at": "2026-12-05T01:55:47.045612+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "daum",
+      "query": "휘발유 담합",
+      "title": "[기자수첩] 방파제 뒤 묶인 유조선···기름값 잡으려다 해외 고객 놓칠라",
+      "url": "https://cp.news.search.daum.net/p/185177549",
+      "source": "스마트비즈",
+      "published_at": "",
+      "snippet": "4사 합산 영업이익은 7조원을 넘었고, 검찰이 전쟁 직후 가격 담합 등의 혐의로 기소한 사건은 재판이 진행 중이다. 정유사 사정을...벌어지는지는 헝가리가 먼저 보여 줬다. 헝가리는 2021년 11월 휘발유·경유 값을 L당 480포린트로 묶었다. 그 값에 팔면 손해를...",
+      "collected_at": "2026-12-05T01:55:47.888796+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "경유 담합",
+      "title": "[기자수첩] 방파제 뒤 묶인 유조선···기름값 잡으려다 해외 고객 놓칠...",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=161468",
+      "source": "스마트비즈",
+      "published_at": "2026-12-04T11:55:59.449878+09:00",
+      "snippet": "가격 담합 등의 혐의로 기소한 사건은 재판이 진행 중이다. 정유사 사정을 봐주자는 얘기가 아니다. 문제는 수출 한도가 길어지면서 잃어 가는 해외 고객의 신뢰다. 공급자를 고를 때 상대는 올해 받은 물량보다 내년에도 받을 수 있느냐를 따진다. 한국산이 호주로 쏠리는 사이 3~10월 홍콩행 경유 수출은 78...",
+      "collected_at": "2026-12-05T01:55:59.449904+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "daum",
+      "query": "경유 담합",
+      "title": "[기자수첩] 방파제 뒤 묶인 유조선···기름값 잡으려다 해외 고객 놓칠라",
+      "url": "https://cp.news.search.daum.net/p/185177549",
+      "source": "스마트비즈",
+      "published_at": "",
+      "snippet": "4사 합산 영업이익은 7조원을 넘었고, 검찰이 전쟁 직후 가격 담합 등의 혐의로 기소한 사건은 재판이 진행 중이다. 정유사 사정을...수 있느냐를 따진다. 한국산이 호주로 쏠리는 사이 3~10월 홍콩행 경유 수출은 78%, 칠레·대만행은 60% 넘게 줄었다. 이들 거래처...",
+      "collected_at": "2026-12-05T01:56:00.459020+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "주유소 담합",
+      "title": "뉴저지 대형 주유소 ‘AI 가격 담합 ’ 피소",
+      "url": "https://www.koreatimes.com/article/11633876?utm_source=naver",
+      "source": "미주한국일보",
+      "published_at": "2026-12-04T17:56:12.227771+09:00",
+      "snippet": "뉴저지주에서 영업하는 대형 주유소 체인들이 인공지능(AI)을 이용해 휘발유 가격을 담합 했다는 혐의로 집단소송을 당했다. 로이터 보도 등에 따르면 뉴저지와 오하이오에 거주하는 소비자 2명은 지난달 25일 연방법원 펜실베니아 동부지법에 와와, 퀵첵, 스피드웨이, 퀵트립, EG아메리카, 머피오일USA 등 대형...",
+      "collected_at": "2026-12-05T01:56:12.227794+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "주유소 담합",
+      "title": "[기자수첩] 방파제 뒤 묶인 유조선···기름값 잡으려다 해외 고객 놓칠...",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=161468",
+      "source": "스마트비즈",
+      "published_at": "2026-12-04T11:56:12.228343+09:00",
+      "snippet": "최고가격제가 걸린 3분기에도 정유 4사 합산 영업이익은 7조원을 넘었고, 검찰이 전쟁 직후 가격 담합 등의 혐의로 기소한 사건은 재판이 진행 중이다.... 그 값에 팔면 손해를 보는 외국 공급자들이 물량을 줄였고, 이듬해 말 곳곳의 주유소 에서 기름이 동나자 정부는 12월 상한을 급히 풀었다. 주유소 ...",
+      "collected_at": "2026-12-05T01:56:12.228353+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "daum",
+      "query": "주유소 담합",
+      "title": "[기자수첩] 방파제 뒤 묶인 유조선···기름값 잡으려다 해외 고객 놓칠라",
+      "url": "https://cp.news.search.daum.net/p/185177549",
+      "source": "스마트비즈",
+      "published_at": "",
+      "snippet": "원을 넘었고, 검찰이 전쟁 직후 가격 담합 등의 혐의로 기소한 사건은 재판이 진행 중이다. 정유사 사정을 봐주자는 얘기가 아니다...묶었다. 그 값에 팔면 손해를 보는 외국 공급자들이 물량을 줄였고, 이듬해 말 곳곳의 주유소에서 기름이 동나자 정부는 12월...",
+      "collected_at": "2026-12-05T01:56:13.096691+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "정유업계 담합",
+      "title": "[기자수첩] 방파제 뒤 묶인 유조선···기름값 잡으려다 해외 고객 놓칠...",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=161468",
+      "source": "스마트비즈",
+      "published_at": "2026-12-04T11:56:23.272575+09:00",
+      "snippet": "한 정유업계 관계자는 한국산 물량이 묶이면 해외 거래처도 우리처럼 공급선을 넓힐 수밖에 없다며 거래선이 약해질 수 있다고 우려했다.... 최고가격제가 걸린 3분기에도 정유 4사 합산 영업이익은 7조원을 넘었고, 검찰이 전쟁 직후 가격 담합 등의 혐의로 기소한 사건은 재판이 진행 중이다. 정유 사 사정을...",
+      "collected_at": "2026-12-05T01:56:23.272599+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "정유업계 담합",
+      "title": "[노트북 너머] 국민 물가 지킨 정유 사 협조, 모른척 말아야",
+      "url": "https://www.etoday.co.kr/news/view/2656443",
+      "source": "이투데이",
+      "published_at": "2026-12-04T06:56:23.273176+09:00",
+      "snippet": "정유업계 의 허탈감은 손실보전액에만 있는 게 아니다. 최고가격제에 협조하는 동안 담합 의혹까지 불거져 수사기관과 공정거래위원회의 조사 대상이 됐다. 가격을 낮춰 국민 부담을 덜어달라는 정부 정책에 협조했는데 돌아온 것은 손실보전 갈등과 담합 의혹이라는 게 업계 의 불만이다. 업계 에서는 \"결국...",
+      "collected_at": "2026-12-05T01:56:23.273186+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "daum",
+      "query": "정유업계 담합",
+      "title": "[기자수첩] 방파제 뒤 묶인 유조선···기름값 잡으려다 해외 고객 놓칠라",
+      "url": "https://cp.news.search.daum.net/p/185177549",
+      "source": "스마트비즈",
+      "published_at": "",
+      "snippet": "12.1% 줄었다며 단계적 정상화를 기대한다고 밝혔다. 그렇다고 업계 호소를 그대로 받아쓸 일은 아니다. 한국개발연구원(KDI)은 최고...4사 합산 영업이익은 7조원을 넘었고, 검찰이 전쟁 직후 가격 담합 등의 혐의로 기소한 사건은 재판이 진행 중이다. 정유사 사정...",
+      "collected_at": "2026-12-05T01:56:24.173160+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "석유제품 담합",
+      "title": "[기자수첩] 방파제 뒤 묶인 유조선···기름값 잡으려다 해외 고객 놓칠...",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=161468",
+      "source": "스마트비즈",
+      "published_at": "2026-12-04T11:56:35.182954+09:00",
+      "snippet": "같은 날 대한 석유 협회는 3~10월 석유제품 수출이 1년 전보다 12.1% 줄었다며 단계적 정상화를 기대한다고 밝혔다. 그렇다고 업계 호소를 그대로 받아쓸... 최고가격제가 걸린 3분기에도 정유 4사 합산 영업이익은 7조원을 넘었고, 검찰이 전쟁 직후 가격 담합 등의 혐의로 기소한 사건은 재판이 진행 중이다....",
+      "collected_at": "2026-12-05T01:56:35.182979+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "석유제품 담합",
+      "title": "[노트북 너머] 국민 물가 지킨 정유사 협조, 모른척 말아야",
+      "url": "https://www.etoday.co.kr/news/view/2656443",
+      "source": "이투데이",
+      "published_at": "2026-12-04T06:56:35.183522+09:00",
+      "snippet": "국제 석유제품 가격(MOPS)을 기준으로 같은 기간 손실을 약 3조5000억원대로 추산했다. 정부 인정액과 2조원 넘게 차이가 난다. 정부는 국제가격 상승에 따른 기대이익까지 보전할 수는 없다는 입장이다. 정유업계의 허탈감은 손실보전액에만 있는 게 아니다. 최고가격제에 협조하는 동안 담합 의혹까지 불거져...",
+      "collected_at": "2026-12-05T01:56:35.183532+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "daum",
+      "query": "석유제품 담합",
+      "title": "[기자수첩] 방파제 뒤 묶인 유조선···기름값 잡으려다 해외 고객 놓칠라",
+      "url": "https://cp.news.search.daum.net/p/185177549",
+      "source": "스마트비즈",
+      "published_at": "",
+      "snippet": "지지 않았는데 예산부터 깔린 셈이다. 같은 날 대한석유협회는 3~10월 석유제품 수출이 1년 전보다 12.1% 줄었다며 단계적 정상화를...4사 합산 영업이익은 7조원을 넘었고, 검찰이 전쟁 직후 가격 담합 등의 혐의로 기소한 사건은 재판이 진행 중이다. 정유사 사정...",
+      "collected_at": "2026-12-05T01:56:36.191421+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "유류가격 담합",
+      "title": "뉴저지 대형 주유소 ‘AI 가격 담합 ’ 피소",
+      "url": "https://www.koreatimes.com/article/11633876?utm_source=naver",
+      "source": "미주한국일보",
+      "published_at": "2026-12-04T17:56:47.573127+09:00",
+      "snippet": "가격 을 담합 했다는 혐의로 집단소송을 당했다. 로이터 보도 등에 따르면 뉴저지와 오하이오에 거주하는 소비자 2명은 지난달 25일 연방법원 펜실베니아 동부지법에 와와, 퀵첵, 스피드웨이, 퀵트립, EG아메리카, 머피오일USA 등 대형 주유소 체인 6개 업체와 AI 기반 유류가격 책정 프로그램 개발업체인...",
+      "collected_at": "2026-12-05T01:56:47.573152+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "유류가격 담합",
+      "title": "[노트북 너머] 국민 물가 지킨 정유사 협조, 모른척 말아야",
+      "url": "https://www.etoday.co.kr/news/view/2656443",
+      "source": "이투데이",
+      "published_at": "2026-12-04T06:56:47.573739+09:00",
+      "snippet": "국제 가격 이 치솟는 상황에서도 국내 공급 가격 을 제한하며 소비자들의 유류 비 부담을 낮추는 데 동참했다. 정유사들이 처음부터 협조하지 않았다면 물가... 최고 가격 제에 협조하는 동안 담합 의혹까지 불거져 수사기관과 공정거래위원회의 조사 대상이 됐다. 가격 을 낮춰 국민 부담을 덜어달라는 정부 정책에...",
+      "collected_at": "2026-12-05T01:56:47.573749+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "daum",
+      "query": "공정위 유가 담합",
+      "title": "[한국 건설, 80년의 기록]㉖ 만도 되찾고 다시 만도에 기댔다…HL D&I한라의 굴곡진 46년",
+      "url": "https://cp.news.search.daum.net/p/185175987",
+      "source": "위키리크스한국",
+      "published_at": "",
+      "snippet": "8월 유가증권시장에 상장했다.◆ '비발디' 내건 해, 그룹이 무너졌다주택 사업은 1992년 서울 수서1차 한라아파트 분양으로 본격화했다. 1997년에는 아파트 브랜드 '한라비발디'를 내놨다.그해 12월 그룹은 부도를 냈다. 한라그룹은 1996년 말 자산 기준 재계 12위...",
+      "collected_at": "2026-12-05T01:56:56.182159+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "공정거래위원회 정유사 담합",
+      "title": "[노트북 너머] 국민 물가 지킨 정유사 협조, 모른척 말아야",
+      "url": "https://www.etoday.co.kr/news/view/2656443",
+      "source": "이투데이",
+      "published_at": "2026-12-04T06:57:09.053820+09:00",
+      "snippet": "정유사 들도 정부 정책에 협조했다. 국제가격이 치솟는 상황에서도 국내 공급가격을 제한하며 소비자들의 유류비 부담을 낮추는 데 동참했다. 정유사 들이... 최고가격제에 협조하는 동안 담합 의혹까지 불거져 수사기관과 공정거래위원회 의 조사 대상이 됐다. 가격을 낮춰 국민 부담을 덜어달라는 정부 정책에...",
+      "collected_at": "2026-12-05T01:57:09.053843+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "daum",
+      "query": "정유 44조",
+      "title": "AI 신용등급 훈풍에도…석화·건설·철강·배터리 '찬바람'",
+      "url": "http://v.daum.net/v/20261204102830406",
+      "source": "한국경제",
+      "published_at": "",
+      "snippet": "부정적 등급 전망을 유지했다. 올해 3분기 누적 실적 기준 정유·2차전지·반도체·호텔·면세·조선 등의 수익성이 개선됐다. 반면...순차입금은 지난해 말 42조2000억원에서 올해 9월 말 44조4000억원으로 증가했다. 건설업도 미수금과 매출채권 증가로 같은 기간...",
+      "collected_at": "2026-12-05T01:57:39.876500+09:00",
+      "raw": {}
+    }
+  ]
+}

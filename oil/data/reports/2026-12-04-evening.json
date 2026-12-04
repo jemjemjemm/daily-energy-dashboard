@@ -1,0 +1,534 @@
+{
+  "title": "F-Issue Report",
+  "subtitle": "뉴스 모니터링",
+  "base_date": "2026-12-04",
+  "slot": "evening",
+  "period_start": "2026-12-04T08:00:00+09:00",
+  "period_end": "2026-12-04T17:00:00+09:00",
+  "period_label": "2026-12-04 08:00 ~ 2026-12-04 17:00",
+  "generated_at": "2026-12-05T01:58:01.494990+09:00",
+  "keywords": [
+    "유가담합",
+    "유가 담합",
+    "정유사 담합",
+    "기름값 담합",
+    "석유 담합",
+    "휘발유 담합",
+    "경유 담합",
+    "주유소 담합",
+    "정유업계 담합",
+    "석유제품 담합",
+    "유류가격 담합",
+    "공정위 유가 담합",
+    "공정거래위원회 정유사 담합"
+  ],
+  "total_raw_count": 33,
+  "total_enriched_input_count": 9,
+  "total_in_period_unique_count": 3,
+  "total_unknown_time_count": 0,
+  "total_outside_period_count": 2,
+  "total_deduped_count": 2,
+  "total_ok_count": 1,
+  "total_review_count": 1,
+  "total_excluded_count": 1,
+  "grade_counts": {
+    "A": 0,
+    "B": 0,
+    "C": 2
+  },
+  "portal_counts": {
+    "naver": 21,
+    "daum": 12,
+    "google": 0
+  },
+  "query_counts": {
+    "경유 담합": 1,
+    "공정위 유가 담합": 1,
+    "기름값 담합": 1,
+    "석유 담합": 1,
+    "석유제품 담합": 1,
+    "유가 담합": 1,
+    "유가담합": 1,
+    "정유사 담합": 1,
+    "정유업계 담합": 1,
+    "주유소 담합": 1,
+    "휘발유 담합": 1
+  },
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "전체 검색",
+      "message": "public search coverage limit",
+      "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+      "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+      "created_at": "2026-12-05T01:54:47.791945+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "유가담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '유가담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9C%A0%EA%B0%80%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:55:02.293646+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "유가 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '유가 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9C%A0%EA%B0%80+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:55:15.117456+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "정유사 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '정유사 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%A0%95%EC%9C%A0%EC%82%AC+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:55:27.662922+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "기름값 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '기름값 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EA%B8%B0%EB%A6%84%EA%B0%92+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:55:36.504657+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "석유 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '석유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%84%9D%EC%9C%A0+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:55:46.048989+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "휘발유 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '휘발유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%ED%9C%98%EB%B0%9C%EC%9C%A0+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:55:57.854578+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "경유 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '경유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EA%B2%BD%EC%9C%A0+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:56:11.013271+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "주유소 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '주유소 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%A3%BC%EC%9C%A0%EC%86%8C+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:56:22.257051+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "정유업계 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '정유업계 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%A0%95%EC%9C%A0%EC%97%85%EA%B3%84+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:56:34.177439+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "석유제품 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '석유제품 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%84%9D%EC%9C%A0%EC%A0%9C%ED%92%88+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:56:46.411141+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "유류가격 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '유류가격 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9C%A0%EB%A5%98%EA%B0%80%EA%B2%A9+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:56:54.308831+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "공정위 유가 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '공정위 유가 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EA%B3%B5%EC%A0%95%EC%9C%84+%EC%9C%A0%EA%B0%80+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:57:07.423582+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "공정거래위원회 정유사 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '공정거래위원회 정유사 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EA%B3%B5%EC%A0%95%EA%B1%B0%EB%9E%98%EC%9C%84%EC%9B%90%ED%9A%8C+%EC%A0%95%EC%9C%A0%EC%82%AC+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:57:19.883785+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "SK에너지 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 'SK에너지 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=SK%EC%97%90%EB%84%88%EC%A7%80+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:57:30.497490+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "현대오일뱅크 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '현대오일뱅크 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%ED%98%84%EB%8C%80%EC%98%A4%EC%9D%BC%EB%B1%85%ED%81%AC+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:57:38.081254+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "정유 44조",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '정유 44조' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%A0%95%EC%9C%A0+44%EC%A1%B0+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:57:49.951537+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "유가 짬짜미",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '유가 짬짜미' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9C%A0%EA%B0%80+%EC%A7%AC%EC%A7%9C%EB%AF%B8+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-05T01:57:58.045098+09:00"
+    }
+  ],
+  "telegram_alert_log": [],
+  "source_review": [
+    {
+      "title": "[한국 건설, 80년의 기록]㉖ 만도 되찾고 다시 만도에 기댔다…HL D&I한라의 굴곡진 46년",
+      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195724",
+      "published_at": "2026-12-04T14:50:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-04T14:50:00+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "[노트북 너머] 국민 물가 지킨 정유사 협조, 모른척 말아야",
+      "url": "https://www.etoday.co.kr/news/view/2656443",
+      "published_at": "2026-12-04T06:00:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026-12-04 06:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[기자수첩] 방파제 뒤 묶인 유조선···기름값 잡으려다 해외 고객 놓칠라 - 스마트비즈",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=161468",
+      "published_at": "2026-12-04T11:21:07+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-04T11:21:07+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "뉴저지 대형 주유소 ‘AI 가격 담합’ 피소",
+      "url": "https://www.koreatimes.com/article/11633876?utm_source=naver",
+      "published_at": "2026-12-03T23:59:01+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-03T23:59:01+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "AI 신용등급 훈풍에도…석화·건설·철강·배터리 '찬바람'",
+      "url": "http://v.daum.net/v/20261204102830406",
+      "published_at": "2026-12-04T10:28:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 4. 10:28",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    }
+  ],
+  "articles": [
+    {
+      "title": "[기자수첩] 방파제 뒤 묶인 유조선···기름값 잡으려다 해외 고객 놓칠라 - 스마트비즈",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=161468",
+      "source": "스마트비즈",
+      "published_at": "2026-12-04T11:21:07+09:00",
+      "snippet": "같은 날 대한 석유 협회는 3~10월 석유 제품 수출이 1년 전보다 12.1% 줄었다며 단계적 정상화를 기대한다고 밝혔다. 그렇다고 업계 호소를 그대로 받아쓸... 최고가격제가 걸린 3분기에도 정유 4사 합산 영업이익은 7조원을 넘었고, 검찰이 전쟁 직후 가격 담합 등의 혐의로 기소한 사건은 재판이 진행 중이다....",
+      "collected_at": "2026-12-05T01:55:16.120147+09:00",
+      "normalized_title": "[기자수첩] 방파제 뒤 묶인 유조선···기름값 잡으려다 해외 고객 놓칠라 - 스마트비즈",
+      "source_normalized": "스마트비즈",
+      "duplicate_key": "스마트비즈::[기자수첩] 방파제 뒤 묶인 유조선···기름값 잡으려다 해외 고객 놓칠라 - 스마트비즈",
+      "portals": [
+        "naver",
+        "daum"
+      ],
+      "queries": [
+        "경유 담합",
+        "기름값 담합",
+        "석유 담합",
+        "석유제품 담합",
+        "정유사 담합",
+        "정유업계 담합",
+        "주유소 담합",
+        "휘발유 담합"
+      ],
+      "duplicate_count": 2,
+      "canonical_url": "https://www.smartbizn.com/news/articleView.html?idxno=161468",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 published_time 2026-12-04T11:21:07+09:00",
+      "verified": false,
+      "verification_reason": "원문 본문 또는 최초시각 미확인",
+      "id": "23ab2e03f01d20ee",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "석유",
+        "기름값",
+        "담합"
+      ],
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[한국 건설, 80년의 기록]㉖ 만도 되찾고 다시 만도에 기댔다…HL D&I한라의 굴곡진 46년",
+      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195724",
+      "source": "위키리크스한국",
+      "published_at": "2026-12-04T14:50:00+09:00",
+      "snippet": "계열 지원 논란과 담합 제재도 같은 이력에 남았다. 출발점에는 고(故) 정주영 현대그룹 창업주의 첫째 동생인 고 정인영 명예회장이 있다. 신군부에... 1993년 기술연구소를 세웠고, 1994년 8월 유가 증권시장에 상장했다. ◆ '비발디' 내건 해, 그룹이 무너졌다 주택 사업은 1992년 서울 수서1차 한라아파트...",
+      "collected_at": "2026-12-05T01:54:49.350481+09:00",
+      "normalized_title": "[한국 건설, 80년의 기록]㉖ 만도 되찾고 다시 만도에 기댔다…HL D&I한라의 굴곡진 46년",
+      "source_normalized": "위키리크스한국",
+      "duplicate_key": "위키리크스한국::[한국 건설, 80년의 기록]㉖ 만도 되찾고 다시 만도에 기댔다…hl d&i한라의 굴곡진 46년",
+      "portals": [
+        "naver",
+        "daum"
+      ],
+      "queries": [
+        "공정위 유가 담합",
+        "유가 담합",
+        "유가담합"
+      ],
+      "duplicate_count": 1,
+      "canonical_url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195724",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 published_time 2026-12-04T14:50:00+09:00",
+      "verified": true,
+      "verification_reason": "발행사 본문·최초시각 확인",
+      "id": "4064606ecc490424",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "유가",
+        "담합",
+        "제재"
+      ],
+      "quality_status": "ok",
+      "status_label": "정상",
+      "status_reason": "유가담합 관련 맥락 확인"
+    }
+  ],
+  "summary": "수집 기사 2건, 발행사 본문·최초시각 확인 1건, 미확인 1건 구분",
+  "editorial_audit": {
+    "method": "automated-source-audit",
+    "raw_result_count": 33,
+    "exclusions": [
+      {
+        "url": "https://www.etoday.co.kr/news/view/2656443",
+        "title": "[노트북 너머] 국민 물가 지킨 정유사 협조, 모른척 말아야",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.koreatimes.com/article/11633876?utm_source=naver",
+        "title": "뉴저지 대형 주유소 ‘AI 가격 담합’ 피소",
+        "reason": "outside_period"
+      },
+      {
+        "url": "http://v.daum.net/v/20261204102830406",
+        "title": "AI 신용등급 훈풍에도…석화·건설·철강·배터리 '찬바람'",
+        "reason": "duplicate_or_quality_exclusion"
+      }
+    ],
+    "collection_warnings": [
+      {
+        "level": "warning",
+        "portal": "naver",
+        "query": "전체 검색",
+        "message": "public search coverage limit",
+        "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+        "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+        "created_at": "2026-12-05T01:54:47.791945+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "유가담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '유가담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9C%A0%EA%B0%80%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-05T01:55:02.293646+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "유가 담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '유가 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9C%A0%EA%B0%80+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-05T01:55:15.117456+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "정유사 담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '정유사 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%A0%95%EC%9C%A0%EC%82%AC+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-05T01:55:27.662922+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "기름값 담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '기름값 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EA%B8%B0%EB%A6%84%EA%B0%92+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-05T01:55:36.504657+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "석유 담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '석유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%84%9D%EC%9C%A0+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-05T01:55:46.048989+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "휘발유 담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '휘발유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%ED%9C%98%EB%B0%9C%EC%9C%A0+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-05T01:55:57.854578+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "경유 담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '경유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EA%B2%BD%EC%9C%A0+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-05T01:56:11.013271+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "주유소 담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '주유소 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%A3%BC%EC%9C%A0%EC%86%8C+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-05T01:56:22.257051+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "정유업계 담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '정유업계 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%A0%95%EC%9C%A0%EC%97%85%EA%B3%84+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-05T01:56:34.177439+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "석유제품 담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '석유제품 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%84%9D%EC%9C%A0%EC%A0%9C%ED%92%88+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-05T01:56:46.411141+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "유류가격 담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '유류가격 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9C%A0%EB%A5%98%EA%B0%80%EA%B2%A9+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-05T01:56:54.308831+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "공정위 유가 담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '공정위 유가 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EA%B3%B5%EC%A0%95%EC%9C%84+%EC%9C%A0%EA%B0%80+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-05T01:57:07.423582+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "공정거래위원회 정유사 담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '공정거래위원회 정유사 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EA%B3%B5%EC%A0%95%EA%B1%B0%EB%9E%98%EC%9C%84%EC%9B%90%ED%9A%8C+%EC%A0%95%EC%9C%A0%EC%82%AC+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-05T01:57:19.883785+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "SK에너지 담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 'SK에너지 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=SK%EC%97%90%EB%84%88%EC%A7%80+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-05T01:57:30.497490+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "현대오일뱅크 담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '현대오일뱅크 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%ED%98%84%EB%8C%80%EC%98%A4%EC%9D%BC%EB%B1%85%ED%81%AC+%EB%8B%B4%ED%95%A9+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-05T01:57:38.081254+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "정유 44조",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '정유 44조' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%A0%95%EC%9C%A0+44%EC%A1%B0+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-05T01:57:49.951537+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "유가 짬짜미",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '유가 짬짜미' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%EC%9C%A0%EA%B0%80+%EC%A7%AC%EC%A7%9C%EB%AF%B8+after%3A2026-12-04+before%3A2026-12-05&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-05T01:57:58.045098+09:00"
+      }
+    ],
+    "limitations": [
+      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+    ]
+  }
+}
