@@ -1,0 +1,59 @@
+{
+  "checked_at": "2026-12-05T14:39:01+09:00",
+  "workspace": "C:\\Users\\jenny\\Desktop\\daily-energy-dashboard",
+  "date": "2026-12-04",
+  "slot": "morning",
+  "mode": "saved-source-replay-in-isolated-worktree",
+  "result": "passed",
+  "checks": {
+    "generation_replay": true,
+    "bundle": {
+      "date": "2026-12-04",
+      "slot": "morning",
+      "daily": true,
+      "committees": {
+        "industry": 5,
+        "climate_labor": 6,
+        "finance": 3
+      },
+      "oil": [
+        {
+          "date": "2026-12-04",
+          "slot": "morning",
+          "articles": 39
+        },
+        {
+          "date": "2026-12-03",
+          "slot": "night",
+          "articles": 47
+        }
+      ],
+      "monitoring": 27
+    },
+    "related_unittests": 43,
+    "site_daily_and_assembly_dates": 189,
+    "oil_files_preserved": 1040,
+    "browser_viewport_widths": [
+      320,
+      390,
+      768,
+      1280
+    ],
+    "browser_checks": [
+      "committee order and numbering",
+      "six committee sections",
+      "morning expanded and evening collapsed",
+      "article links and reporting period",
+      "historical date selection and preserved legacy section",
+      "no horizontal overflow",
+      "Daily regression",
+      "Morning and previous Night oil articles",
+      "27 completed Monitoring reports"
+    ]
+  },
+  "limitations": [
+    "Saved historical source reviews were replayed; this does not test fresh live news collection or the Daily collection workflow.",
+    "Oil original-source verification: Morning 15/39; previous Night 7/47. Unconfirmed items remain explicitly marked.",
+    "Public search coverage and original-source access limitations remain recorded in the source reviews."
+  ]
+}
