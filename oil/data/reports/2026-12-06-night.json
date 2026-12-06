@@ -1,0 +1,164 @@
+{
+  "title": "F-Issue Report",
+  "subtitle": "뉴스 모니터링",
+  "base_date": "2026-12-06",
+  "slot": "night",
+  "period_start": "2026-12-06T17:00:00+09:00",
+  "period_end": "2026-12-07T00:00:00+09:00",
+  "period_label": "2026-12-06 17:00 ~ 2026-12-07 00:00",
+  "generated_at": "2026-12-07T08:37:07.410933+09:00",
+  "keywords": [
+    "유가담합",
+    "유가 담합",
+    "정유사 담합",
+    "기름값 담합",
+    "석유 담합",
+    "휘발유 담합",
+    "경유 담합",
+    "주유소 담합",
+    "정유업계 담합",
+    "석유제품 담합",
+    "유류가격 담합",
+    "공정위 유가 담합",
+    "공정거래위원회 정유사 담합"
+  ],
+  "total_raw_count": 14,
+  "total_enriched_input_count": 5,
+  "total_in_period_unique_count": 2,
+  "total_unknown_time_count": 0,
+  "total_outside_period_count": 2,
+  "total_deduped_count": 1,
+  "total_ok_count": 0,
+  "total_review_count": 1,
+  "total_excluded_count": 1,
+  "grade_counts": {
+    "A": 0,
+    "B": 1,
+    "C": 0
+  },
+  "portal_counts": {
+    "naver": 13,
+    "daum": 1,
+    "google": 0
+  },
+  "query_counts": {
+    "석유 담합": 1
+  },
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "전체 검색",
+      "message": "public search coverage limit",
+      "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+      "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+      "created_at": "2026-12-07T08:36:20.060452+09:00"
+    }
+  ],
+  "telegram_alert_log": [],
+  "source_review": [
+    {
+      "title": "[THE Biz&CEO] 진승욱 대신증권 대표, 2028년 초대형 IB 진입 준비…수익성 회복 과제 - THE Biz(더비즈)",
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=732815",
+      "published_at": "2026-12-07T06:30:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026.12.07 06:30",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "손실보전금 업계 추산 3분의 1…정유4사, 이의신청 ‘진퇴양난’",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612040087",
+      "published_at": "2026-12-06T08:00:05+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026-12-06\n08:00:05",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "″대통령 임기 1년 반밖에 안됐는데 대권 얘기? 스스로 어려운 길 자초″ 이광재 더불어민주당 의원 [시사스페셜-정운갑의 집중분석]",
+      "url": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5234850",
+      "published_at": "2026-12-06T17:52:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026-12-06 17:52",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "\"대통령 임기 1년 반밖에 안됐는데 대권 얘기? 스스로 어려운 길 자초\" 이광재 더불어민주당 의원 [시사스페셜-정운갑의 집중분석]",
+      "url": "http://v.daum.net/v/20261206181405006",
+      "published_at": "2026-12-06T18:14:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 6. 18:14",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    }
+  ],
+  "articles": [
+    {
+      "title": "″대통령 임기 1년 반밖에 안됐는데 대권 얘기? 스스로 어려운 길 자초″ 이광재 더불어민주당 의원 [시사스페셜-정운갑의 집중분석]",
+      "url": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5234850",
+      "source": "MBN",
+      "published_at": "2026-12-06T17:52:00+09:00",
+      "snippet": "정운갑 > 법정 시한 내에 합의에 이르기는 했지만 예산 심사 막판에는 결국 의원들이 지역구 예산 확보 등을 위한 담합 에 의한 것 아니냐 이런 비판이... 그 뒤에 루스벨트 대통령이 어디를 갔냐 하면은 바로 사우디아라비아를 가서 석유 의 시대와 중동 두 가지를 얻어내면서 이후 페트로 달러 체제를...",
+      "collected_at": "2026-12-07T08:36:31.220179+09:00",
+      "normalized_title": "″대통령 임기 1년 반밖에 안됐는데 대권 얘기? 스스로 어려운 길 자초″ 이광재 더불어민주당 의원 [시사스페셜-정운갑의 집중분석]",
+      "source_normalized": "MBN",
+      "duplicate_key": "mbn::″대통령 임기 1년 반밖에 안됐는데 대권 얘기? 스스로 어려운 길 자초″ 이광재 더불어민주당 의원 [시사스페셜-정운갑의 집중분석]",
+      "portals": [
+        "naver"
+      ],
+      "queries": [
+        "석유 담합"
+      ],
+      "duplicate_count": 0,
+      "canonical_url": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5234850",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 최초 등록·입력 2026-12-06 17:52",
+      "verified": false,
+      "verification_reason": "원문 본문 또는 최초시각 미확인",
+      "id": "1b618de320cab9a8",
+      "grade": "B",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "석유",
+        "담합"
+      ],
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "원문 본문 또는 최초시각 미확인"
+    }
+  ],
+  "summary": "수집 기사 1건, 발행사 본문·최초시각 확인 0건, 미확인 1건 구분",
+  "editorial_audit": {
+    "method": "automated-source-audit",
+    "raw_result_count": 14,
+    "exclusions": [
+      {
+        "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=732815",
+        "title": "[THE Biz&CEO] 진승욱 대신증권 대표, 2028년 초대형 IB 진입 준비…수익성 회복 과제 - THE Biz(더비즈)",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.sentv.co.kr/article/view/sentv202612040087",
+        "title": "손실보전금 업계 추산 3분의 1…정유4사, 이의신청 ‘진퇴양난’",
+        "reason": "outside_period"
+      },
+      {
+        "url": "http://v.daum.net/v/20261206181405006",
+        "title": "\"대통령 임기 1년 반밖에 안됐는데 대권 얘기? 스스로 어려운 길 자초\" 이광재 더불어민주당 의원 [시사스페셜-정운갑의 집중분석]",
+        "reason": "duplicate_or_quality_exclusion"
+      }
+    ],
+    "collection_warnings": [
+      {
+        "level": "warning",
+        "portal": "naver",
+        "query": "전체 검색",
+        "message": "public search coverage limit",
+        "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+        "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+        "created_at": "2026-12-07T08:36:20.060452+09:00"
+      }
+    ],
+    "limitations": [
+      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+    ]
+  }
+}
