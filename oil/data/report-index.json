@@ -8,14 +8,14 @@
     "json_path": "data/reports/2026-12-07-morning.json",
     "period_start": "2026-12-07T00:00:00+09:00",
     "period_end": "2026-12-07T08:00:00+09:00",
-    "total_deduped_count": 0,
-    "total_ok_count": 0,
-    "total_review_count": 0,
-    "total_excluded_count": 1,
+    "total_deduped_count": 20,
+    "total_ok_count": 2,
+    "total_review_count": 18,
+    "total_excluded_count": 246,
     "grade_counts": {
-      "A": 0,
-      "B": 0,
-      "C": 0
+      "A": 5,
+      "B": 3,
+      "C": 12
     },
     "generated_at": "2026-12-07T08:37:10.004304+09:00"
   },
@@ -28,14 +28,14 @@
     "json_path": "data/reports/2026-12-06-night.json",
     "period_start": "2026-12-06T17:00:00+09:00",
     "period_end": "2026-12-07T00:00:00+09:00",
-    "total_deduped_count": 1,
-    "total_ok_count": 0,
-    "total_review_count": 1,
-    "total_excluded_count": 1,
+    "total_deduped_count": 17,
+    "total_ok_count": 5,
+    "total_review_count": 12,
+    "total_excluded_count": 249,
     "grade_counts": {
-      "A": 0,
-      "B": 1,
-      "C": 0
+      "A": 5,
+      "B": 5,
+      "C": 7
     },
     "generated_at": "2026-12-07T08:37:07.410933+09:00"
   },
