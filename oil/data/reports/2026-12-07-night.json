@@ -1,0 +1,202 @@
+{
+  "title": "F-Issue Report",
+  "subtitle": "뉴스 모니터링",
+  "base_date": "2026-12-07",
+  "slot": "night",
+  "period_start": "2026-12-07T17:00:00+09:00",
+  "period_end": "2026-12-08T00:00:00+09:00",
+  "period_label": "2026-12-07 17:00 ~ 2026-12-08 00:00",
+  "generated_at": "2026-12-08T08:37:23.300641+09:00",
+  "keywords": [
+    "유가담합",
+    "유가 담합",
+    "정유사 담합",
+    "기름값 담합",
+    "석유 담합",
+    "휘발유 담합",
+    "경유 담합",
+    "주유소 담합",
+    "정유업계 담합",
+    "석유제품 담합",
+    "유류가격 담합",
+    "공정위 유가 담합",
+    "공정거래위원회 정유사 담합"
+  ],
+  "total_raw_count": 31,
+  "total_enriched_input_count": 5,
+  "total_in_period_unique_count": 0,
+  "total_unknown_time_count": 0,
+  "total_outside_period_count": 5,
+  "total_deduped_count": 0,
+  "total_ok_count": 0,
+  "total_review_count": 0,
+  "total_excluded_count": 0,
+  "grade_counts": {
+    "A": 0,
+    "B": 0,
+    "C": 0
+  },
+  "portal_counts": {
+    "naver": 0,
+    "daum": 27,
+    "google": 4
+  },
+  "query_counts": {},
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "전체 검색",
+      "message": "naver blocked",
+      "user_message": "네이버 검색이 수집 서버에서 차단(HTTP 403)되어 검색어 17개 중 17개를 네이버에서 수집하지 못했습니다. Daum·구글 검색 결과로 보완했습니다.",
+      "technical_detail": "HTTPError: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EA%B0%80%EB%8B%B4%ED%95%A9&sort=1&pd=3&ds=2026.12.07&de=2026.12.08",
+      "created_at": "2026-12-08T08:37:19.859841+09:00",
+      "skipped_queries": [
+        "유가담합",
+        "유가 담합",
+        "정유사 담합",
+        "기름값 담합",
+        "석유 담합",
+        "휘발유 담합",
+        "경유 담합",
+        "주유소 담합",
+        "정유업계 담합",
+        "석유제품 담합",
+        "유류가격 담합",
+        "공정위 유가 담합",
+        "공정거래위원회 정유사 담합",
+        "SK에너지 담합",
+        "현대오일뱅크 담합",
+        "정유 44조",
+        "유가 짬짜미"
+      ]
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "정유업계 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '정유업계 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%A0%95%EC%9C%A0%EC%97%85%EA%B3%84+%EB%8B%B4%ED%95%A9+after%3A2026-12-07+before%3A2026-12-09&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-08T08:36:59.106071+09:00"
+    }
+  ],
+  "telegram_alert_log": [],
+  "source_review": [
+    {
+      "title": "[2026 소비자 10대 뉴스] AI·K-뷰티 날았지만…해킹·전쟁발 고물가에 피멍 든 소비자",
+      "url": "https://cp.news.search.daum.net/p/185291850",
+      "published_at": "2026-12-08T06:19:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-08T06:19:00+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "피지컬 AI·NPU 스타트업 '상용화 원년'…전통 제조는 '원가 생존' [2026년 결산-중기·벤처]",
+      "url": "http://v.daum.net/v/20261208060215716",
+      "published_at": "2026-12-08T06:02:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 8. 06:02",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "석유최고가격제, 이제 출구를 말할 때 [이런 규제] - 주간조선",
+      "url": "https://cp.news.search.daum.net/p/185291337",
+      "published_at": "2026-12-08T04:00:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-08T04:00:00+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[2026 LG그룹 10대 뉴스] 구광모 회장 글로벌 AI동맹 강화... LG전자 로봇·AI 미래 사업 '악셀'",
+      "url": "https://cp.news.search.daum.net/p/185291791",
+      "published_at": "2026-12-08T06:10:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-08T06:10:00+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "네이버·두나무 결합, 연내 결론 불투명…거래소 지분 제한도 변수",
+      "url": "http://v.daum.net/v/20261208060243788",
+      "published_at": "2026-12-08T06:02:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 8. 06:02",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    }
+  ],
+  "articles": [],
+  "summary": "수집 기사 0건, 발행사 본문·최초시각 확인 0건, 미확인 0건 구분",
+  "editorial_audit": {
+    "method": "automated-source-audit",
+    "raw_result_count": 31,
+    "exclusions": [
+      {
+        "url": "https://cp.news.search.daum.net/p/185291850",
+        "title": "[2026 소비자 10대 뉴스] AI·K-뷰티 날았지만…해킹·전쟁발 고물가에 피멍 든 소비자",
+        "reason": "outside_period"
+      },
+      {
+        "url": "http://v.daum.net/v/20261208060215716",
+        "title": "피지컬 AI·NPU 스타트업 '상용화 원년'…전통 제조는 '원가 생존' [2026년 결산-중기·벤처]",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://cp.news.search.daum.net/p/185291337",
+        "title": "석유최고가격제, 이제 출구를 말할 때 [이런 규제] - 주간조선",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://cp.news.search.daum.net/p/185291791",
+        "title": "[2026 LG그룹 10대 뉴스] 구광모 회장 글로벌 AI동맹 강화... LG전자 로봇·AI 미래 사업 '악셀'",
+        "reason": "outside_period"
+      },
+      {
+        "url": "http://v.daum.net/v/20261208060243788",
+        "title": "네이버·두나무 결합, 연내 결론 불투명…거래소 지분 제한도 변수",
+        "reason": "outside_period"
+      }
+    ],
+    "collection_warnings": [
+      {
+        "level": "warning",
+        "portal": "naver",
+        "query": "전체 검색",
+        "message": "naver blocked",
+        "user_message": "네이버 검색이 수집 서버에서 차단(HTTP 403)되어 검색어 17개 중 17개를 네이버에서 수집하지 못했습니다. Daum·구글 검색 결과로 보완했습니다.",
+        "technical_detail": "HTTPError: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EA%B0%80%EB%8B%B4%ED%95%A9&sort=1&pd=3&ds=2026.12.07&de=2026.12.08",
+        "created_at": "2026-12-08T08:37:19.859841+09:00",
+        "skipped_queries": [
+          "유가담합",
+          "유가 담합",
+          "정유사 담합",
+          "기름값 담합",
+          "석유 담합",
+          "휘발유 담합",
+          "경유 담합",
+          "주유소 담합",
+          "정유업계 담합",
+          "석유제품 담합",
+          "유류가격 담합",
+          "공정위 유가 담합",
+          "공정거래위원회 정유사 담합",
+          "SK에너지 담합",
+          "현대오일뱅크 담합",
+          "정유 44조",
+          "유가 짬짜미"
+        ]
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "정유업계 담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '정유업계 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%A0%95%EC%9C%A0%EC%97%85%EA%B3%84+%EB%8B%B4%ED%95%A9+after%3A2026-12-07+before%3A2026-12-09&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-08T08:36:59.106071+09:00"
+      }
+    ],
+    "limitations": [
+      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+    ]
+  }
+}

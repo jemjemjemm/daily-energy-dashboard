@@ -1,0 +1,302 @@
+{
+  "schema_version": "2.6",
+  "date": "2026-12-08",
+  "report_slot": "morning",
+  "collected_at": "2026-12-08 08:36:02 KST",
+  "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS",
+  "queries": [
+    "국제유가 OR 유가 OR 원유 OR 브렌트유 OR WTI OR 두바이유",
+    "정유 OR 정유사 OR 석유제품 OR 주유소 OR 유류세 OR 휘발유 OR 경유",
+    "석유화학 OR 나프타 OR 에틸렌 OR 프로필렌 OR 화학제품",
+    "LNG OR 천연가스 OR 가스공사 OR 도시가스",
+    "최고가격제 OR 가격상한 OR 유류세 OR 석탄및석유제품",
+    "호르무즈 OR 원유 수급 OR 석유 공급망 OR OPEC",
+    "산업부 석유 OR 공정위 석유 OR 국회 유류세",
+    "생산자물가 석유제품 OR 소비자물가 유류세 OR 수입물가 원유",
+    "전력 LNG OR 에너지 국제유가 OR 물가 석유제품",
+    "경제 유가 OR 산업 에너지",
+    "정부 유류세 OR 전력 LNG",
+    "산업부 에너지 OR 기재부 물가 석유",
+    "국제유가",
+    "유가",
+    "원유",
+    "석유제품",
+    "정유",
+    "정유사",
+    "주유소",
+    "유류세",
+    "휘발유",
+    "경유",
+    "석유화학",
+    "나프타",
+    "LNG",
+    "천연가스",
+    "최고가격제",
+    "호르무즈",
+    "전력 LNG",
+    "에너지 국제유가",
+    "물가 석유제품",
+    "생산자물가 석유제품"
+  ],
+  "time_window": "2026-12-07 17:00~2026-12-08 08:00 KST",
+  "summary": "△중동 정세와 원유·LNG 수급 리스크 △정유·석유화학 업계 실적·원가·제품 가격 △물가 지표와 에너지 비용 부담",
+  "topics": [
+    "중동 정세와 원유·LNG 수급 리스크",
+    "정유·석유화학 업계 실적·원가·제품 가격",
+    "물가 지표와 에너지 비용 부담"
+  ],
+  "articles": [
+    {
+      "title": "국제유가, 공급 과잉 전망에 2%↓⋯브렌트유 90달러 하회[상보]",
+      "press": "이투데이",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261208065703482",
+      "published_date": "2026-12-08",
+      "published_at_kst": "",
+      "snippet": "이투데이 1시간 전 다음뉴스 국제유가, 공급 과잉 전망에 2%↓⋯브렌트유 90달러 하회[상보] 업체 보르텍사에 따르면 11월 중동 원유 선적량은 전쟁 이전 수준의 80%를 넘어섰다. 미국 에너지정보청(EIA)도 원유 재고가 늘고 정유 활동이 활발해졌다고 보고했다. 삭소은행의 올레 한센 원자재 전략 책임자는 로이터에 “국제유가는 12월 남은 기간 박스권에...",
+      "score": 13,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 4,
+        "press": 2,
+        "originality": 2,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 5,
+      "source_query": "정유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "테슬라 10% 폭락·엔비디아 이틀째 급락…금리 인상 우려에 뉴욕증시 ‘휘청’ [투자360]",
+      "press": "헤럴드경제",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261208075125316",
+      "published_date": "2026-12-08",
+      "published_at_kst": "",
+      "snippet": "헤럴드경제 PICK 44분 전 다음뉴스 2 테슬라 10% 폭락·엔비디아 이틀째 급락…금리 인상 우려에 뉴욕증시 ‘휘청’ [투자360] 2월 인도분 브렌트유는 전장보다 1.90% 하락한 배럴당 89.89달러에 마감했다. 뉴욕상업거래소에서 내년 1월 인도분 서부텍사스산 원유 (WTI)는 전장보다 1.88% 내린 배럴당 81.59달러에 거래를 마쳤다. 월가에서는 연말 증시 반등을 둘러싼 전망이 엇갈리고 있다...",
+      "score": 11,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 2,
+        "press": 2,
+        "originality": 2,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 3,
+      "source_query": "원유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "석 달째 둔화한 물가 상승률, 12월에도 이어질까",
+      "press": "이데일리",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261208050239996",
+      "published_date": "2026-12-08",
+      "published_at_kst": "",
+      "snippet": "이데일리 3시간 전 다음뉴스 석 달째 둔화한 물가 상승률, 12월에도 이어질까 PC·스마트폰 제조사가 원가 상승분을 자체 감당하기 어려워지고 있다고 진단했다. 기름값은 차기 석유제품 최고가격이 변수다. 정유사 공급가격에 적용되는 현행 12차 최고가격은 오는 11일까지 유지된다. 지난달 석유류 물가는 1년 전보다 11.1% 오르며 전월보다...",
+      "score": 10,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 1,
+        "press": 3,
+        "originality": 1,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 3,
+      "source_query": "정유사",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "미국법은 무엇을 타고 국경을 넘는가 [D&A 관세·외환리포트]",
+      "press": "매일경제",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261208070300625",
+      "published_date": "2026-12-08",
+      "published_at_kst": "",
+      "snippet": "매일경제 1시간 전 다음뉴스 2 미국법은 무엇을 타고 국경을 넘는가 [D&A 관세·외환리포트] 미국이 이란 제재를 강화하자, 정부는 달러를 거치지 않는 길을 만들었다. 이란중앙은행이 국내 은행에 원화계좌를 열고, 우리 정유사 가 이란산 원유 대금을 그 계좌에 넣으면 한국 수출기업이 거기서 수출대금을 받는 방식이다. 이 길은 2019년 5월 미국이 한국에...",
+      "score": 9,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 0,
+        "press": 3,
+        "originality": 1,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 3,
+      "source_query": "정유사",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "테슬라·스페이스X '합병 무산' 美 증시 하락…국장에도 하방 압력[뉴스새벽배송]",
+      "press": "이데일리",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261208075630410",
+      "published_date": "2026-12-08",
+      "published_at_kst": "",
+      "snippet": "이데일리 39분 전 다음뉴스 테슬라·스페이스X '합병 무산' 美 증시 하락…국장에도 하방 압력[뉴스새벽배송] 2년 2개월 만에 최저치로 내려앉아. -국제유가는 중동 지정학적 긴장과 공급 과잉 우려 속 소폭 하락. 내년 1월물 미국 서부텍사스산 원유 (WTI)는 전 거래일 대비 1.56달러(1.88%) 내린 배럴당 81.59달러, 런던 ICE선물거래소에서 내년 2월물 브렌트유는 1.74달러...",
+      "score": 9,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 1,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 3,
+      "source_query": "원유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "사이버 테러, 대기업 공장까지 멈춰세웠다",
+      "press": "동아일보",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261208043309392",
+      "published_date": "2026-12-08",
+      "published_at_kst": "",
+      "snippet": "동아일보 4시간 전 다음뉴스 2 사이버 테러, 대기업 공장까지 멈춰세웠다 업체 보스턴사이언티픽이 해킹으로 생산 및 출하를 중단했다. 공격 주체와 수법조차 규명되지 않아 우려도 크다. 특히 반도체, 정유 ·석유화학, 제철 등 24시간 가동이 필수인 주력 수출 업종은 멈추면 손실이 막대하다. 김대종 세종대 경영학과 교수는 “보안 분야...",
+      "score": 8,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 0,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 2,
+      "source_query": "정유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "파이낸셜뉴스",
+      "press": "파이낸셜뉴스",
+      "press_grade": "A",
+      "url": "https://v.daum.net/channel/139/home",
+      "published_date": "2026-12-08",
+      "published_at_kst": "",
+      "snippet": "파이낸셜뉴스 14시간 전 다음뉴스 [fn이사람] \"슈퍼푸드 원료로 만든 K스킨케어로 세계시장 공략\" 공통분모였다\"고 말했다. 권 COO가 종사하는 산업 분야를 바꾸며 가장 새롭게 느끼는 것은 제품을 만져볼 수 있다는 것이다. 정유사 는 업무특성상 제품을 직접 접하거나 최종 소비자에게 판매할 기회가 거의 없었다. 화장품은 대표, 직원들과 여러 화장품을 직접 써...",
+      "score": 6,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 0,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": -2
+      },
+      "industry_relevance": 2,
+      "source_query": "정유사",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "[fn이사람] \"슈퍼푸드 원료로 만든 K스킨케어로 세계시장 공략\"",
+      "press": "파이낸셜뉴스",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261207182003936",
+      "published_date": "2026-12-08",
+      "published_at_kst": "",
+      "snippet": "파이낸셜뉴스 14시간 전 다음뉴스 [fn이사람] \"슈퍼푸드 원료로 만든 K스킨케어로 세계시장 공략\" 공통분모였다\"고 말했다. 권 COO가 종사하는 산업 분야를 바꾸며 가장 새롭게 느끼는 것은 제품을 만져볼 수 있다는 것이다. 정유사 는 업무특성상 제품을 직접 접하거나 최종 소비자에게 판매할 기회가 거의 없었다. 화장품은 대표, 직원들과 여러 화장품을 직접 써...",
+      "score": 8,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 0,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 2,
+      "source_query": "정유사",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "포스코인터, 인니팜 이익 기여 확대…추가 증익 기대-유안타",
+      "press": "이데일리",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261208074634226",
+      "published_date": "2026-12-08",
+      "published_at_kst": "",
+      "snippet": "이데일리 49분 전 다음뉴스 포스코인터, 인니팜 이익 기여 확대…추가 증익 기대-유안타 재한 구획이 순차적으로 수확기에 들어서면 자체 생산량이 늘고 외부 원료 매입과 톤당 고정비 부담은 낮아질 전망”이라며 “팜 원유 (CPO) 가격 상승을 전제하지 않아도 농장 생산성 개선으로 이익을 키울 여력이 있다고 판단한다”고 강조했다. 지난 8월 상업생산을...",
+      "score": 8,
+      "score_breakdown": {
+        "keyword": 3,
+        "title_importance": 0,
+        "press": 3,
+        "originality": 2,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 1,
+      "source_query": "원유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "반도체가 끌어내린 환율, 다섯 달 새 240원 하락… 수출 기업은 엔저까지 이중 부담",
+      "press": "조선일보",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261208074835265",
+      "published_date": "2026-12-08",
+      "published_at_kst": "",
+      "snippet": "조선일보 47분 전 다음뉴스 5 2 반도체가 끌어내린 환율, 다섯 달 새 240원 하락… 수출 기업은 엔저까지 이중 부담 올리면 일감을 놓칠 수 있는 셈이다. 반대로 원유·곡물·부품을 수입하는 기업은 원가 부담을 덜 수 있다. 10월에는 환율과 국제 유가 가 함께 내리면서 원화 기준 수입 물가가 전월보다 1.8% 떨어졌다. 다만 한국은행은 ‘반도체 이외 업종의 경기 회복이 더디면...",
+      "score": 9,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 1,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 1,
+      "source_query": "국제유가",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "사이버 공격에 LG에너지솔루션 전 세계 공장 '올스톱'...일부 가동 재개",
+      "press": "MBN",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261208075009292",
+      "published_date": "2026-12-08",
+      "published_at_kst": "",
+      "snippet": "MBN 45분 전 다음뉴스 동영상 사이버 공격에 LG에너지솔루션 전 세계 공장 '올스톱'...일부 가동 재개 정확히 밝히지 않은 가운데, 랜섬웨어 공격 가능성이 거론됩니다. ▶ 임종인 / 고려대 정보보호대학원 교수 - \"2021년 미국의 정유 공장인 클로니얼 파이프라인이 랜섬웨어 공격을 받았거든요. 업체의 공정을 마비시킬 악성 코드 그걸 뿌리는 게 랜섬웨어거든요...",
+      "score": 6,
+      "score_breakdown": {
+        "keyword": 4,
+        "title_importance": 0,
+        "press": 2,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 1,
+      "source_query": "정유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "국제 금값, FOMC 앞두고 강보합⋯금 선물 0.04%↑",
+      "press": "이투데이",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261208075303352",
+      "published_date": "2026-12-08",
+      "published_at_kst": "",
+      "snippet": "이투데이 42분 전 다음뉴스 국제 금값, FOMC 앞두고 강보합⋯금 선물 0.04%↑ 직원이 골드바를 들어보이고 있다. 고성준 기자 joonko1@ 국제 금 선물 가격이 나흘 연속 올랐다. 다만 미국 연방준비제도(Fedㆍ연준...금값은 지난주 3.7% 올랐다. 다만 이란 분쟁에 따른 유가 상승은 물가에 부담을 주고 있다. 시카고상품거래소(CME) 페드워치에...",
+      "score": 6,
+      "score_breakdown": {
+        "keyword": 3,
+        "title_importance": 1,
+        "press": 2,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 0,
+      "source_query": "국제유가",
+      "collector": "daum_news_search"
+    }
+  ],
+  "errors": [
+    "naver 국제유가: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.07&de=2026.12.08&nso=so%3Ar%2Cp%3Afrom20261207to20261208%2Ca%3Aall&query=%EA%B5%AD%EC%A0%9C%EC%9C%A0%EA%B0%80",
+    "naver 유가: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.07&de=2026.12.08&nso=so%3Ar%2Cp%3Afrom20261207to20261208%2Ca%3Aall&query=%EC%9C%A0%EA%B0%80",
+    "naver 원유: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.07&de=2026.12.08&nso=so%3Ar%2Cp%3Afrom20261207to20261208%2Ca%3Aall&query=%EC%9B%90%EC%9C%A0",
+    "naver 석유제품: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.07&de=2026.12.08&nso=so%3Ar%2Cp%3Afrom20261207to20261208%2Ca%3Aall&query=%EC%84%9D%EC%9C%A0%EC%A0%9C%ED%92%88",
+    "naver 정유: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.07&de=2026.12.08&nso=so%3Ar%2Cp%3Afrom20261207to20261208%2Ca%3Aall&query=%EC%A0%95%EC%9C%A0",
+    "naver 정유사: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.07&de=2026.12.08&nso=so%3Ar%2Cp%3Afrom20261207to20261208%2Ca%3Aall&query=%EC%A0%95%EC%9C%A0%EC%82%AC",
+    "naver 주유소: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.07&de=2026.12.08&nso=so%3Ar%2Cp%3Afrom20261207to20261208%2Ca%3Aall&query=%EC%A3%BC%EC%9C%A0%EC%86%8C",
+    "naver 유류세: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.07&de=2026.12.08&nso=so%3Ar%2Cp%3Afrom20261207to20261208%2Ca%3Aall&query=%EC%9C%A0%EB%A5%98%EC%84%B8"
+  ],
+  "success": true,
+  "used_tier": "naver_html+daum_html"
+}
