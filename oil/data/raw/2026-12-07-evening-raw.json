@@ -1,0 +1,125 @@
+{
+  "base_date": "2026-12-07",
+  "slot": "evening",
+  "period_start": "2026-12-07T08:00:00+09:00",
+  "period_end": "2026-12-07T17:00:00+09:00",
+  "collected_at": "2026-12-07T17:01:41.160242+09:00",
+  "keywords": [
+    "유가담합",
+    "유가 담합",
+    "정유사 담합",
+    "기름값 담합",
+    "석유 담합",
+    "휘발유 담합",
+    "경유 담합",
+    "주유소 담합",
+    "정유업계 담합",
+    "석유제품 담합",
+    "유류가격 담합",
+    "공정위 유가 담합",
+    "공정거래위원회 정유사 담합"
+  ],
+  "portal_counts": {
+    "naver": 2,
+    "daum": 0,
+    "google": 0
+  },
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "전체 검색",
+      "message": "public search coverage limit",
+      "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+      "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+      "created_at": "2026-12-07T17:01:03.295278+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "기름값 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '기름값 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EA%B8%B0%EB%A6%84%EA%B0%92+%EB%8B%B4%ED%95%A9+after%3A2026-12-07+before%3A2026-12-08&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-07T17:01:12.333640+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "석유 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '석유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%84%9D%EC%9C%A0+%EB%8B%B4%ED%95%A9+after%3A2026-12-07+before%3A2026-12-08&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-07T17:01:14.783684+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "휘발유 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '휘발유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%ED%9C%98%EB%B0%9C%EC%9C%A0+%EB%8B%B4%ED%95%A9+after%3A2026-12-07+before%3A2026-12-08&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-07T17:01:17.120964+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "경유 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '경유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EA%B2%BD%EC%9C%A0+%EB%8B%B4%ED%95%A9+after%3A2026-12-07+before%3A2026-12-08&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-07T17:01:19.310244+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "공정위 유가 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '공정위 유가 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EA%B3%B5%EC%A0%95%EC%9C%84+%EC%9C%A0%EA%B0%80+%EB%8B%B4%ED%95%A9+after%3A2026-12-07+before%3A2026-12-08&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-07T17:01:30.081182+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "SK에너지 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 'SK에너지 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=SK%EC%97%90%EB%84%88%EC%A7%80+%EB%8B%B4%ED%95%A9+after%3A2026-12-07+before%3A2026-12-08&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-07T17:01:34.662900+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "유가 짬짜미",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '유가 짬짜미' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9C%A0%EA%B0%80+%EC%A7%AC%EC%A7%9C%EB%AF%B8+after%3A2026-12-07+before%3A2026-12-08&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-07T17:01:41.009918+09:00"
+    }
+  ],
+  "items": [
+    {
+      "portal": "naver",
+      "query": "유가담합",
+      "title": "[THE Biz&CEO] 진승욱 대신증권 대표, 2028년 초대형 IB 진입 준비…수익...",
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=732815",
+      "source": "THE Biz(더비즈)",
+      "published_at": "2026-12-07T07:01:04.318747+09:00",
+      "snippet": "대신증권은 올해 3분기 유가 증권 평가손실에 국고채 입찰 담합 에 따른 과징금 부담까지 겹치면서 연결 기준 1338억원의 순손실을 냈다. 초대형 IB 진입을 위한 자본 확충과 함께 안정적인 수익 기반을 확보하는 것이 진 대표의 경영 과제가 될 전망이다. ◆30년 전통 대신맨이자 전략통… 대신증권...",
+      "collected_at": "2026-12-07T17:01:04.318777+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "유가 담합",
+      "title": "[THE Biz&CEO] 진승욱 대신증권 대표, 2028년 초대형 IB 진입 준비…수익...",
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=732815",
+      "source": "THE Biz(더비즈)",
+      "published_at": "2026-12-07T07:01:06.577253+09:00",
+      "snippet": "대신증권은 올해 3분기 유가 증권 평가손실에 국고채 입찰 담합 에 따른 과징금 부담까지 겹치면서 연결 기준 1338억원의 순손실을 냈다. 초대형 IB 진입을 위한 자본 확충과 함께 안정적인 수익 기반을 확보하는 것이 진 대표의 경영 과제가 될 전망이다. ◆30년 전통 대신맨이자 전략통… 대신증권...",
+      "collected_at": "2026-12-07T17:01:06.577285+09:00",
+      "raw": {}
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "schema_version": "2.6",
+  "date": "2026-12-07",
+  "report_slot": "evening",
+  "collected_at": "2026-12-07 17:00:58 KST",
+  "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS",
+  "queries": [
+    "국제유가 OR 유가 OR 원유 OR 브렌트유 OR WTI OR 두바이유",
+    "정유 OR 정유사 OR 석유제품 OR 주유소 OR 유류세 OR 휘발유 OR 경유",
+    "석유화학 OR 나프타 OR 에틸렌 OR 프로필렌 OR 화학제품",
+    "LNG OR 천연가스 OR 가스공사 OR 도시가스",
+    "최고가격제 OR 가격상한 OR 유류세 OR 석탄및석유제품",
+    "호르무즈 OR 원유 수급 OR 석유 공급망 OR OPEC",
+    "산업부 석유 OR 공정위 석유 OR 국회 유류세",
+    "생산자물가 석유제품 OR 소비자물가 유류세 OR 수입물가 원유",
+    "전력 LNG OR 에너지 국제유가 OR 물가 석유제품",
+    "경제 유가 OR 산업 에너지",
+    "정부 유류세 OR 전력 LNG",
+    "산업부 에너지 OR 기재부 물가 석유",
+    "국제유가",
+    "유가",
+    "원유",
+    "석유제품",
+    "정유",
+    "정유사",
+    "주유소",
+    "유류세",
+    "휘발유",
+    "경유",
+    "석유화학",
+    "나프타",
+    "LNG",
+    "천연가스",
+    "최고가격제",
+    "호르무즈",
+    "전력 LNG",
+    "에너지 국제유가",
+    "물가 석유제품",
+    "생산자물가 석유제품"
+  ],
+  "time_window": "2026-12-07 08:00~2026-12-07 17:00 KST",
+  "summary": "△중동 정세와 원유·LNG 수급 리스크 △정유·석유화학 업계 실적·원가·제품 가격",
+  "topics": [
+    "중동 정세와 원유·LNG 수급 리스크",
+    "정유·석유화학 업계 실적·원가·제품 가격"
+  ],
+  "articles": [
+    {
+      "title": "유조선 잇단 피격에 국제유가 다시 들썩…브렌트유 93달러 돌파",
+      "press": "뉴시스",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261207164641996",
+      "published_date": "2026-12-07",
+      "published_at_kst": "",
+      "snippet": "뉴시스 14분 전 다음뉴스 유조선 잇단 피격에 국제유가 다시 들썩…브렌트유 93달러 돌파 공급 과잉이 심화할 것으로 전망했다. 미국의 원유 재고 증가도 공급 여건 개선을 뒷받침하고 있다. 지난달 27일까지 일주일간 미국의 상업용 원유 재고는 정유 시설 가동률이 역대 최고 수준에 근접했음에도 4주 연속 증가했다. ☞공감언론 뉴시스 only@newsis.com",
+      "score": 13,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 3,
+        "press": 3,
+        "originality": 2,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 5,
+      "source_query": "정유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "국제유가, 호르무즈 유조선 피습에 3거래일 만에 상승 전환",
+      "press": "YTN",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261207164308840",
+      "published_date": "2026-12-07",
+      "published_at_kst": "",
+      "snippet": "YTN 17분 전 다음뉴스 국제유가, 호르무즈 유조선 피습에 3거래일 만에 상승 전환 중동 긴장이 다시 고조되면서 국제유가가 3거래일 만에 상승 전환했습니다. 블룸버그에 따르면 현지시간 7일 뉴욕상업래소 서부텍사스산 원유 와 런던 ICE선물거래소 브렌트유는 1% 이상 오른 가격에 거래되고 있습니다. 아랍에미리트 주요 해운 거점 인근에서 유조선...",
+      "score": 10,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 3,
+        "press": 2,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 5,
+      "source_query": "원유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "국제유가, 호르무즈 해협 긴장 고조에 상승 전환",
+      "press": "KBS",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261207162727924",
+      "published_date": "2026-12-07",
+      "published_at_kst": "",
+      "snippet": "KBS 33분 전 다음뉴스 국제유가, 호르무즈 해협 긴장 고조에 상승 전환 국제유가가 상승 전환했습니다. 블룸버그에 따르면 현지 시각 7일 현재 뉴욕상업거래소에서 내년 1월 인도분 서부텍사스산 원유 (WTI)는 배럴당 84.35달러에 거래되고 있습니다. 이는 전 거래일인 지난 4일 종가보다 1.46% 상승한 수치로 2거래일 연속 하락했다가 전환...",
+      "score": 10,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 3,
+        "press": 2,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 5,
+      "source_query": "원유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "기대 밑돈 손실보전금에도…K 정유 , 올해 역대급 실적 예고",
+      "press": "아시아투데이",
+      "press_grade": "B",
+      "url": "https://cp.news.search.daum.net/p/185273164",
+      "published_date": "2026-12-07",
+      "published_at_kst": "",
+      "snippet": "아시아투데이 25분 전 기대 밑돈 손실보전금에도…K 정유 , 올해 역대급 실적 예고 아시아투데이 손강훈 기자 = 석유 최고가격제 시행에 따른 손실보전액이 정유 업계의 기대에 크게 못 미쳤지만 올해 연간 실적에는 보탬이 될 것으로 보인다. 글로벌 정제마진 강세로 대규모 이익을 거둔 데다 아직 인식하지 않은 보전금도 연말 손익에 반영할 수...",
+      "score": 11,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 3,
+        "press": 2,
+        "originality": 1,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 4,
+      "source_query": "정유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "결국 해 넘기는 석유 최고가격제…손실보전 갈등에 커지는 출구 압박",
+      "press": "이데일리",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261207161132053",
+      "published_date": "2026-12-07",
+      "published_at_kst": "",
+      "snippet": "이데일리 49분 전 다음뉴스 2 결국 해 넘기는 석유 최고가격제…손실보전 갈등에 커지는 출구 압박 만큼 쉽사리 결론이 나지 않을 것이란 전망이다. ◇손실보전 갈등에 커지는 종료 요구…단계적 해제 가능성 7일 산업통상부 및 정유 업계에 따르면 지난달 14일부터 적용된 12차 석유 최고가격제는 오는 11일 적용 기간이 끝난다. 정부가 이날 13차 최고가격을 지정...",
+      "score": 14,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 4,
+        "press": 3,
+        "originality": 2,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 4,
+      "source_query": "정유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "석유 최고가격제, 해 넘겨 계속되나… 업계 “손실보전 30% 그쳐” 속앓이",
+      "press": "문화일보",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261207115333310",
+      "published_date": "2026-12-07",
+      "published_at_kst": "",
+      "snippet": "문화일보 5시간 전 다음뉴스 석유 최고가격제, 해 넘겨 계속되나… 업계 “손실보전 30% 그쳐” 속앓이 정부 석유제품 최고가격제 시행에 따른 첫 손실보전액이 업계 추산액인 3조6000억 원의 30% 수준에 그친 가운데, 정유사 들의 고민이 깊어지고 있다. 국회에서 내년도 최고가격제 운영 재원까지 처리되면서 가격 통제 장기화 가능성에 대한 불안감도 높아지고 있다...",
+      "score": 12,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 4,
+        "press": 2,
+        "originality": 1,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 4,
+      "source_query": "정유사",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "세계 최초 '트럭-선박 간' 암모니아 급유 성공.. 울산 친환경 에너지 글로벌 거점",
+      "press": "파이낸셜뉴스",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261207161605263",
+      "published_date": "2026-12-07",
+      "published_at_kst": "",
+      "snippet": "파이낸셜뉴스 44분 전 다음뉴스 세계 최초 '트럭-선박 간' 암모니아 급유 성공.. 울산 친환경 에너지 글로벌 거점 배출권거래제(ETS) 등에 맞춘 여건이 잘 마련돼 있다. 세계 1위권 조선소인 HD현대중공업의 선박 건조·시운전 수요, 국내 최대 정유 ·석유화학 단지의 연료 생산·저장 인프라, 현대자동차 등 풍부한 수출입 물동량이 어우러져 화물 하역과 급유를 함께 처리할 수...",
+      "score": 9,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 1,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 2,
+      "source_query": "정유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "파이낸셜뉴스",
+      "press": "파이낸셜뉴스",
+      "press_grade": "A",
+      "url": "https://v.daum.net/channel/139/home",
+      "published_date": "2026-12-07",
+      "published_at_kst": "",
+      "snippet": "파이낸셜뉴스 44분 전 다음뉴스 세계 최초 '트럭-선박 간' 암모니아 급유 성공.. 울산 친환경 에너지 글로벌 거점 배출권거래제(ETS) 등에 맞춘 여건이 잘 마련돼 있다. 세계 1위권 조선소인 HD현대중공업의 선박 건조·시운전 수요, 국내 최대 정유 ·석유화학 단지의 연료 생산·저장 인프라, 현대자동차 등 풍부한 수출입 물동량이 어우러져 화물 하역과 급유를 함께 처리할 수...",
+      "score": 6,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 0,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": -2
+      },
+      "industry_relevance": 2,
+      "source_query": "정유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "서울시립대 \"기름값 보조금 줄이니 재정·탄소 둘 다 잡았다\"",
+      "press": "파이낸셜뉴스",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261207162333682",
+      "published_date": "2026-12-07",
+      "published_at_kst": "",
+      "snippet": "파이낸셜뉴스 37분 전 다음뉴스 서울시립대 \"기름값 보조금 줄이니 재정·탄소 둘 다 잡았다\" 서울시립대 국제도시과학전문대학원 박혜민 교수 [파이낸셜뉴스] 개발도상국이 기름값 보조금을 줄이고 유류세 체계를 현실화하면 나라 살림이 튼튼해지는 동시에 온실가스 배출까지 줄어드는 '일석이조' 효과를 거둘 수 있다는 서울시립대학교 연구진의 분석이...",
+      "score": 9,
+      "score_breakdown": {
+        "keyword": 4,
+        "title_importance": 0,
+        "press": 3,
+        "originality": 2,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 1,
+      "source_query": "유류세",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "韓·오만, 10년 만에 경제협력위 재개…에너지·물류 협력 확대",
+      "press": "뉴스1",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261207164656015",
+      "published_date": "2026-12-07",
+      "published_at_kst": "",
+      "snippet": "뉴스1 13분 전 다음뉴스 韓·오만, 10년 만에 경제협력위 재개…에너지·물류 협력 확대 및 DB 금지) 2026.12.7 ⓒ 뉴스1 (세종=뉴스1) 김승준 기자 = 정부가 중동발 에너지·물류 공급망 리스크에 대응하기 위해 오만과 원유 ·가스의 안정적 공급과 물류망, 인프라 협력을 강화한다. 산업통상부는 김정관 장관과 까이스 빈 모하메드 알 유세프 오만 경제...",
+      "score": 9,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 0,
+        "press": 3,
+        "originality": 1,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 1,
+      "source_query": "원유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "SNT, 원전 지키는 ‘AI 방패’부터 병사 대신 움직이는 무인차량까지…미래 K방산 승부수",
+      "press": "문화일보",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261207162332680",
+      "published_date": "2026-12-07",
+      "published_at_kst": "",
+      "snippet": "문화일보 37분 전 다음뉴스 SNT, 원전 지키는 ‘AI 방패’부터 병사 대신 움직이는 무인차량까지…미래 K방산 승부수 그룹 제공 자료 바탕 AI 제작 부산=이승륜 기자 군함을 지키던 방어무기가 인공지능(AI) 자율주행 차량과 결합해 원자력발전소와 정유 시설 등을 지키는 ‘움직이는 방패’로 변신한다. 자동차 부품 제조 기술로 만든 무인전술차량이 병사 대신 군수물자를 나르고...",
+      "score": 6,
+      "score_breakdown": {
+        "keyword": 3,
+        "title_importance": 0,
+        "press": 2,
+        "originality": 1,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 1,
+      "source_query": "정유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "강달러 시대가 왔다⋯올해 달러 가치 저점 대비 10% 상승",
+      "press": "이투데이",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261207164803060",
+      "published_date": "2026-12-07",
+      "published_at_kst": "",
+      "snippet": "이투데이 12분 전 다음뉴스 강달러 시대가 왔다⋯올해 달러 가치 저점 대비 10% 상승 AI 호황과 미국 금리 전망의 변화가 맞물리며 본격화했다. 연초 시장은 연준의 금리 인하를 예상했지만, 연준은 이란 전쟁에 따른 유가 상승과 물가 압력에 대응해 9월 금리를 인상했다. 다음 주 추가 인상도 예상되면서 미국 금리의 상대적 매력이 커졌다. 트럼프...",
+      "score": 9,
+      "score_breakdown": {
+        "keyword": 3,
+        "title_importance": 2,
+        "press": 2,
+        "originality": 2,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 0,
+      "source_query": "유가",
+      "collector": "daum_news_search"
+    }
+  ],
+  "errors": [
+    "naver 국제유가: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.07&de=2026.12.07&nso=so%3Ar%2Cp%3Afrom20261207to20261207%2Ca%3Aall&query=%EA%B5%AD%EC%A0%9C%EC%9C%A0%EA%B0%80",
+    "naver 유가: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.07&de=2026.12.07&nso=so%3Ar%2Cp%3Afrom20261207to20261207%2Ca%3Aall&query=%EC%9C%A0%EA%B0%80",
+    "naver 원유: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.07&de=2026.12.07&nso=so%3Ar%2Cp%3Afrom20261207to20261207%2Ca%3Aall&query=%EC%9B%90%EC%9C%A0",
+    "naver 석유제품: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.07&de=2026.12.07&nso=so%3Ar%2Cp%3Afrom20261207to20261207%2Ca%3Aall&query=%EC%84%9D%EC%9C%A0%EC%A0%9C%ED%92%88",
+    "naver 정유: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.07&de=2026.12.07&nso=so%3Ar%2Cp%3Afrom20261207to20261207%2Ca%3Aall&query=%EC%A0%95%EC%9C%A0",
+    "naver 정유사: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.07&de=2026.12.07&nso=so%3Ar%2Cp%3Afrom20261207to20261207%2Ca%3Aall&query=%EC%A0%95%EC%9C%A0%EC%82%AC",
+    "naver 주유소: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.07&de=2026.12.07&nso=so%3Ar%2Cp%3Afrom20261207to20261207%2Ca%3Aall&query=%EC%A3%BC%EC%9C%A0%EC%86%8C",
+    "naver 유류세: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&photo=0&field=0&pd=3&ds=2026.12.07&de=2026.12.07&nso=so%3Ar%2Cp%3Afrom20261207to20261207%2Ca%3Aall&query=%EC%9C%A0%EB%A5%98%EC%84%B8"
+  ],
+  "success": true,
+  "used_tier": "naver_html+daum_html"
+}
