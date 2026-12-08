@@ -1,0 +1,942 @@
+{
+  "date": "2026-12-08",
+  "slot": "evening",
+  "status": "published",
+  "period": "수집 기간: 2026-12-08 08:00 ~ 2026-12-08 17:00 (KST)",
+  "published_at": "2026-12-08T17:09:40+09:00",
+  "committees": [
+    {
+      "id": "industry",
+      "priority": [
+        {
+          "title": "김성원 \"中 전기차 안방까지 위협…국내 생산 기업 세제·보조금 손봐야\"",
+          "url": "https://www.newspim.com/news/view/20261208000783",
+          "press": "뉴스핌",
+          "published_at": "2026-12-08T14:32:00+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T14:32:00+09:00",
+          "source_body_sha256": "027787add8a612120921e0d15be3190559e34fc6ae693cdf15dab7aaa6a0ba80",
+          "committees": [
+            "industry"
+          ],
+          "event_id": "domestic-ev",
+          "members": [
+            "김성원"
+          ],
+          "categories": [
+            "배터리"
+          ],
+          "summary": "김성원 산중위원장, 국내 전기차 생산기업 세제·보조금 개편 및 배터리 공급망 강화 촉구",
+          "committee_reason": "본문의 산중위원장 자격 발언과 roster.json 김성원 산중위 소속 대조; 국내생산·배터리 공급망 정책으로 단일 배정",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "member",
+          "importance": {
+            "legislation": 1,
+            "impact": 3,
+            "speaker": 3
+          },
+          "verified": true
+        },
+        {
+          "title": "\"건물 유리창에 쓰이는 태양광 모듈도 KS 인증 받도록 해야\"",
+          "url": "https://www.yna.co.kr/view/AKR20261208091900030",
+          "press": "연합뉴스",
+          "published_at": "2026-12-08T14:00:01+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T14:00:01+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "36591d08b7e9bbfafffe0dc1414d18733f17a276fdaf7ac62c0726ae968a0469",
+          "committees": [
+            "industry"
+          ],
+          "event_id": "bipv-standard",
+          "members": [],
+          "categories": [
+            "재생에너지·수소"
+          ],
+          "summary": "중소기업계, CdTe 태양광 모듈 BIPV KS 인증 확대 건의·2028년 개정 계획 제시",
+          "committee_reason": "중소기업 옴부즈만·국가기술표준원 기술기준 개선 및 SME 규제해소가 주된 맥락으로 산중위 배정. 인증 확대 이미 시행으로 표현하지 않음",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 1,
+            "impact": 2,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "중기부, 내년부터 1000억 규모 '5극3특 성장엔진 사업화 지원' 추진",
+          "url": "https://view.asiae.co.kr/article/2026120816241279643",
+          "press": "아시아경제",
+          "published_at": "2026-12-08T16:24:00+09:00",
+          "time_evidence": "원문 최초 등록·입력 2026.12.08 16:24; 발행사 본문 직접 확인",
+          "source_body_sha256": "ccf63f8d54e8c2d6605d30805cad5c70d913f5ed32ec5f740739e03859b1700d",
+          "committees": [
+            "industry"
+          ],
+          "event_id": "regional-sme-growth",
+          "members": [],
+          "categories": [
+            "재생에너지·수소"
+          ],
+          "summary": "중기부, 2027년 1000억원 규모 5극3특 성장엔진 사업화 지원 추진",
+          "committee_reason": "중기부 지역 중소기업 공동 기술사업화 정책; 서남권 재생에너지·제주 분산에너지 실증 지원 직접 명시. 예산사업 추진과 선정·집행 완료 구분",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 1,
+            "impact": 2,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "한-카타르 전략협의회서 에너지·첨단산업 협력 논의",
+          "url": "https://www.yna.co.kr/view/AKR20261208104200003",
+          "press": "연합뉴스",
+          "published_at": "2026-12-08T15:00:01+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T15:00:01+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "45081bb2338b841aba8104ce1f15c330f93278ec997f812ab1a0c48df0292db9",
+          "committees": [
+            "industry"
+          ],
+          "event_id": "qatar-energy",
+          "members": [],
+          "categories": [
+            "LNG·전력"
+          ],
+          "summary": "한·카타르 고위급 전략협의회 재개·LNG 에너지안보 및 첨단산업 협력 추진",
+          "committee_reason": "산업통상부 장관 주재 양국 경제협력·통상자원 정책. LNG 공급계약 확정으로 확대 해석하지 않음",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 0,
+            "impact": 3,
+            "speaker": 3
+          },
+          "verified": true
+        },
+        {
+          "title": "산업부 \"연말연초 원유 수요 대비 85% 확보…나프타는 100%\"",
+          "url": "https://www.yna.co.kr/view/AKR20261208066000003",
+          "press": "연합뉴스",
+          "published_at": "2026-12-08T11:30:00+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T11:30:00+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "fc1dd68035498aec521fae618d178a16ffc18df86ebb48cfc4756eaa20063656",
+          "committees": [
+            "industry"
+          ],
+          "event_id": "crude-naphtha-supply",
+          "members": [],
+          "categories": [
+            "정유·유가/담합",
+            "석유화학"
+          ],
+          "summary": "산업부, 12월~내년 1월 원유 물량 전년 평균 85%·나프타 수요 대비 100% 이상 확보 발표",
+          "committee_reason": "산업부 중동전쟁 대응본부 석유·나프타 수급 브리핑; 원유 비교 기준은 전년 평균이며 나프타 수요 대비 확보율과 구분",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 0,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        }
+      ],
+      "all": [
+        {
+          "title": "대형마트 새벽배송법 연내 처리 불투명",
+          "url": "https://www.newstomato.com/ReadNews.aspx?no=1323427",
+          "press": "뉴스토마토",
+          "published_at": "2026-12-08T16:12:14+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T16:12:14+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "6c83cd03ec91ef96393042961b7bee8a15ce0c5ca20f6361ae0339a97a9d5e1f",
+          "committees": [
+            "industry"
+          ],
+          "event_id": "retail-dawn",
+          "members": [],
+          "categories": [],
+          "summary": "대형마트 새벽배송 허용 유통산업발전법 개정안 5건 논의 정체·연내 처리 불투명",
+          "committee_reason": "본문이 산중위 법안심사소위 회부·이후 미진행을 명시; 노동 쟁점이 포함돼도 실제 심사위 기준으로 산중위 단일 배정",
+          "category_reason": "",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 2,
+            "impact": 3,
+            "speaker": 1
+          },
+          "verified": true
+        },
+        {
+          "title": "“섬유패션 제조기반 지켜야”…업계, 특별법 제정 촉구",
+          "url": "https://www.hankyung.com/article/202612086983i",
+          "press": "한국경제",
+          "published_at": "2026-12-08T15:41:00+09:00",
+          "time_evidence": "원문 최초 등록·입력 2026.12.08 15:41",
+          "source_body_sha256": "2fc3a209aba434e509736e19e477e5f01cef3888c8f6b6358ae07a8f5db69668",
+          "committees": [
+            "industry"
+          ],
+          "event_id": "textile-special-law",
+          "members": [
+            "송재봉"
+          ],
+          "categories": [],
+          "summary": "송재봉·섬유패션업계, 경쟁력 강화 특별법 제정 및 제조기반 지원 촉구",
+          "committee_reason": "본문 송재봉 대표발의 법안·공동주최 간담회와 roster.json 산중위 소속 대조. 법안 제정 완료와 구분",
+          "category_reason": "",
+          "speaker_role": "member",
+          "importance": {
+            "legislation": 2,
+            "impact": 2,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "국내 유니콘 88% 모태펀드 투자받아…기업가치 평균 18.6배 상승",
+          "url": "https://www.yna.co.kr/view/AKR20261208056500030",
+          "press": "연합뉴스",
+          "published_at": "2026-12-08T11:21:52+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T11:21:52+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "ecab537fda7fd8305b11849fc658fd607d7638f3d89e396a9d73a576b0de0bbc",
+          "committees": [
+            "industry"
+          ],
+          "event_id": "venture-fund-plan",
+          "members": [],
+          "categories": [],
+          "summary": "중기부, 모태펀드 성과 공개·2030년 지역 및 초기기업 전용펀드 5조원 조성 방침",
+          "committee_reason": "국무회의 보고된 중기부 모태펀드 성과확산 정책; 대통령의 동시 국무회의 벤처투자 발언은 동일 사안으로 통합 검토 후 별도 중복 수록 제외",
+          "category_reason": "",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 1,
+            "impact": 3,
+            "speaker": 3
+          },
+          "verified": true
+        },
+        {
+          "title": "김성원 \"中 전기차 안방까지 위협…국내 생산 기업 세제·보조금 손봐야\"",
+          "url": "https://www.newspim.com/news/view/20261208000783",
+          "press": "뉴스핌",
+          "published_at": "2026-12-08T14:32:00+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T14:32:00+09:00",
+          "source_body_sha256": "027787add8a612120921e0d15be3190559e34fc6ae693cdf15dab7aaa6a0ba80",
+          "committees": [
+            "industry"
+          ],
+          "event_id": "domestic-ev",
+          "members": [
+            "김성원"
+          ],
+          "categories": [
+            "배터리"
+          ],
+          "summary": "김성원 산중위원장, 국내 전기차 생산기업 세제·보조금 개편 및 배터리 공급망 강화 촉구",
+          "committee_reason": "본문의 산중위원장 자격 발언과 roster.json 김성원 산중위 소속 대조; 국내생산·배터리 공급망 정책으로 단일 배정",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "member",
+          "importance": {
+            "legislation": 1,
+            "impact": 3,
+            "speaker": 3
+          },
+          "verified": true
+        },
+        {
+          "title": "\"건물 유리창에 쓰이는 태양광 모듈도 KS 인증 받도록 해야\"",
+          "url": "https://www.yna.co.kr/view/AKR20261208091900030",
+          "press": "연합뉴스",
+          "published_at": "2026-12-08T14:00:01+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T14:00:01+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "36591d08b7e9bbfafffe0dc1414d18733f17a276fdaf7ac62c0726ae968a0469",
+          "committees": [
+            "industry"
+          ],
+          "event_id": "bipv-standard",
+          "members": [],
+          "categories": [
+            "재생에너지·수소"
+          ],
+          "summary": "중소기업계, CdTe 태양광 모듈 BIPV KS 인증 확대 건의·2028년 개정 계획 제시",
+          "committee_reason": "중소기업 옴부즈만·국가기술표준원 기술기준 개선 및 SME 규제해소가 주된 맥락으로 산중위 배정. 인증 확대 이미 시행으로 표현하지 않음",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 1,
+            "impact": 2,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "중기부, 내년부터 1000억 규모 '5극3특 성장엔진 사업화 지원' 추진",
+          "url": "https://view.asiae.co.kr/article/2026120816241279643",
+          "press": "아시아경제",
+          "published_at": "2026-12-08T16:24:00+09:00",
+          "time_evidence": "원문 최초 등록·입력 2026.12.08 16:24; 발행사 본문 직접 확인",
+          "source_body_sha256": "ccf63f8d54e8c2d6605d30805cad5c70d913f5ed32ec5f740739e03859b1700d",
+          "committees": [
+            "industry"
+          ],
+          "event_id": "regional-sme-growth",
+          "members": [],
+          "categories": [
+            "재생에너지·수소"
+          ],
+          "summary": "중기부, 2027년 1000억원 규모 5극3특 성장엔진 사업화 지원 추진",
+          "committee_reason": "중기부 지역 중소기업 공동 기술사업화 정책; 서남권 재생에너지·제주 분산에너지 실증 지원 직접 명시. 예산사업 추진과 선정·집행 완료 구분",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 1,
+            "impact": 2,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "한-카타르 전략협의회서 에너지·첨단산업 협력 논의",
+          "url": "https://www.yna.co.kr/view/AKR20261208104200003",
+          "press": "연합뉴스",
+          "published_at": "2026-12-08T15:00:01+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T15:00:01+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "45081bb2338b841aba8104ce1f15c330f93278ec997f812ab1a0c48df0292db9",
+          "committees": [
+            "industry"
+          ],
+          "event_id": "qatar-energy",
+          "members": [],
+          "categories": [
+            "LNG·전력"
+          ],
+          "summary": "한·카타르 고위급 전략협의회 재개·LNG 에너지안보 및 첨단산업 협력 추진",
+          "committee_reason": "산업통상부 장관 주재 양국 경제협력·통상자원 정책. LNG 공급계약 확정으로 확대 해석하지 않음",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 0,
+            "impact": 3,
+            "speaker": 3
+          },
+          "verified": true
+        },
+        {
+          "title": "산업부 \"연말연초 원유 수요 대비 85% 확보…나프타는 100%\"",
+          "url": "https://www.yna.co.kr/view/AKR20261208066000003",
+          "press": "연합뉴스",
+          "published_at": "2026-12-08T11:30:00+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T11:30:00+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "fc1dd68035498aec521fae618d178a16ffc18df86ebb48cfc4756eaa20063656",
+          "committees": [
+            "industry"
+          ],
+          "event_id": "crude-naphtha-supply",
+          "members": [],
+          "categories": [
+            "정유·유가/담합",
+            "석유화학"
+          ],
+          "summary": "산업부, 12월~내년 1월 원유 물량 전년 평균 85%·나프타 수요 대비 100% 이상 확보 발표",
+          "committee_reason": "산업부 중동전쟁 대응본부 석유·나프타 수급 브리핑; 원유 비교 기준은 전년 평균이며 나프타 수요 대비 확보율과 구분",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 0,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "climate_labor",
+      "priority": [
+        {
+          "title": "'햇빛소득마을' 발전설비 전력망에 우선 연결…16일부터 시행",
+          "url": "https://www.yna.co.kr/view/AKR20261208056200530",
+          "press": "연합뉴스",
+          "published_at": "2026-12-08T12:55:44+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T12:55:44+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "b2308bbedfc88a43b56be1828a5281a8b3e6095e7ebe9891acd40a00de76c6f2",
+          "committees": [
+            "climate_labor"
+          ],
+          "event_id": "sun-village-decree",
+          "members": [],
+          "categories": [
+            "재생에너지·수소",
+            "LNG·전력"
+          ],
+          "summary": "햇빛소득마을 전력망 우선접속 시행령 국무회의 의결·16일 시행 예정",
+          "committee_reason": "기후부 전기사업법·분산에너지법 시행령 및 1MW 이하 공익목적 주민참여 사업의 전력망 접속정책",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "탈석탄 등으로 일자리 감소 지역 지원…내년 1분기 첫 특구 지정",
+          "url": "https://www.yna.co.kr/view/AKR20261208151100530?input=1195m",
+          "press": "연합뉴스",
+          "published_at": "2026-12-08T16:51:55+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T16:51:55+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "a16e6d15b6d6c278eb24f4203ca7c18eff98ab77d017fa74045b76a13a9cc5ed",
+          "committees": [
+            "climate_labor"
+          ],
+          "event_id": "just-transition-zone",
+          "members": [],
+          "categories": [
+            "LNG·전력"
+          ],
+          "summary": "노동부·산업부, 정의로운 전환 특구 신청 접수·2027년 1분기 첫 지정 예정",
+          "committee_reason": "석탄화력 폐지·탄소중립에 따른 노동자 고용안정과 지역 전환지원이 주된 소관; 산중위 중복 배정 제외",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 2,
+            "impact": 3,
+            "speaker": 3
+          },
+          "verified": true
+        },
+        {
+          "title": "기후부, 수열에너지 범위 하·폐수까지 확대…반도체 산단 적용 사례 발굴",
+          "url": "https://www.etnews.com/20261208000284",
+          "press": "전자신문",
+          "published_at": "2026-12-08T15:00:00+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T15:00:00+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "cf5a7013a00b6c46ca831465922cd4271eceb88921c5e50e62594017a3e2ec96",
+          "committees": [
+            "climate_labor"
+          ],
+          "event_id": "water-energy",
+          "members": [],
+          "categories": [
+            "재생에너지·수소"
+          ],
+          "summary": "기후부, 수열에너지 범위 하·폐수 등으로 확대·물과 에너지 융합 12개 과제 성과 공유",
+          "committee_reason": "기후부 수열·폐열 에너지 전환 및 물 관리 정책; 주된 소관과 실제 보고회 맥락으로 기노위 단일 배정",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 1,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "에너지 시설 갈등 전국 93곳…55%는 전력망서 발생",
+          "url": "https://www.fnnews.com/news/202612081505574649",
+          "press": "파이낸셜뉴스",
+          "published_at": "2026-12-08T15:07:32+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T15:07:32+09:00",
+          "source_body_sha256": "3786c6588016e3be16b62d42904195b9a064328f98a17341bc54fe9ba6b8a5aa",
+          "committees": [
+            "climate_labor"
+          ],
+          "event_id": "energy-infrastructure-conflict",
+          "members": [
+            "신정훈"
+          ],
+          "categories": [
+            "LNG·전력"
+          ],
+          "summary": "에너지시설 갈등 93곳·전력망 55% 분석 공개 및 지역 상생·소통 체계 논의",
+          "committee_reason": "본문 기노위 신정훈 의원 포럼 발언과 roster.json 기노위 소속 대조; 전력망 지역갈등 소관. 언론분석 조사결과임을 구분",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "member",
+          "importance": {
+            "legislation": 0,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "“에너지바우처 지원 금액 14만7000원 늘린다” - 에너지데일리",
+          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205922",
+          "press": "에너지데일리",
+          "published_at": "2026-12-08T16:00:08+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T16:00:08+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "349f964c232b1a104919ed7a55782c9718f9544a9ab337df0d8bbb019eadb2e0",
+          "committees": [
+            "climate_labor"
+          ],
+          "event_id": "heating-energy-voucher",
+          "members": [],
+          "categories": [
+            "정유·유가/담합"
+          ],
+          "summary": "에너지공단, 등유·LPG 난방 취약계층 에너지바우처 14만7000원 추가 지원 안내",
+          "committee_reason": "기후부 소관 에너지복지·등유 및 LPG 난방비 지원의 직접 정책 맥락; 일반 조세·금융지원과 구분",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 0,
+            "impact": 2,
+            "speaker": 2
+          },
+          "verified": true
+        }
+      ],
+      "all": [
+        {
+          "title": "'햇빛소득마을' 발전설비 전력망에 우선 연결…16일부터 시행",
+          "url": "https://www.yna.co.kr/view/AKR20261208056200530",
+          "press": "연합뉴스",
+          "published_at": "2026-12-08T12:55:44+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T12:55:44+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "b2308bbedfc88a43b56be1828a5281a8b3e6095e7ebe9891acd40a00de76c6f2",
+          "committees": [
+            "climate_labor"
+          ],
+          "event_id": "sun-village-decree",
+          "members": [],
+          "categories": [
+            "재생에너지·수소",
+            "LNG·전력"
+          ],
+          "summary": "햇빛소득마을 전력망 우선접속 시행령 국무회의 의결·16일 시행 예정",
+          "committee_reason": "기후부 전기사업법·분산에너지법 시행령 및 1MW 이하 공익목적 주민참여 사업의 전력망 접속정책",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "노동감독관법 시행 당일에야…'짝꿍' 사법경찰직무법 법사위 통과",
+          "url": "https://www.nocutnews.co.kr/news/6618859",
+          "press": "노컷뉴스",
+          "published_at": "2026-12-08T16:58:15.307000+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T16:58:15.3070000; 발행사 본문 직접 확인",
+          "source_body_sha256": "9da84a1ac6f296fe1f2e7b77c9872e57a89e1db9274d0909546d60f561059147",
+          "committees": [
+            "climate_labor"
+          ],
+          "event_id": "labor-inspector-police",
+          "members": [],
+          "categories": [],
+          "summary": "지방 8·9급 노동감독 보조 지명근거 사법경찰직무법 개정안 법사위 통과",
+          "committee_reason": "실제 처리단계는 법사위 전체회의이며 기노위 통과로 표기하지 않음. 기노위 소관 노동감독관 직무집행체계 이행에 직접 연결된 보완입법을 노동정책으로 추적; 본회의 통과·시행 완료와 구분",
+          "category_reason": "",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 3,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "탈석탄 등으로 일자리 감소 지역 지원…내년 1분기 첫 특구 지정",
+          "url": "https://www.yna.co.kr/view/AKR20261208151100530?input=1195m",
+          "press": "연합뉴스",
+          "published_at": "2026-12-08T16:51:55+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T16:51:55+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "a16e6d15b6d6c278eb24f4203ca7c18eff98ab77d017fa74045b76a13a9cc5ed",
+          "committees": [
+            "climate_labor"
+          ],
+          "event_id": "just-transition-zone",
+          "members": [],
+          "categories": [
+            "LNG·전력"
+          ],
+          "summary": "노동부·산업부, 정의로운 전환 특구 신청 접수·2027년 1분기 첫 지정 예정",
+          "committee_reason": "석탄화력 폐지·탄소중립에 따른 노동자 고용안정과 지역 전환지원이 주된 소관; 산중위 중복 배정 제외",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 2,
+            "impact": 3,
+            "speaker": 3
+          },
+          "verified": true
+        },
+        {
+          "title": "[국회 현장] 최기상 의원 \"에너지 빈곤 구조적 해소 위한 노력 필요\"",
+          "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195969",
+          "press": "위키리크스한국",
+          "published_at": "2026-12-08T16:46:00+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T16:46:00+09:00",
+          "source_body_sha256": "3a2686531466b06032e4dadee33763508eb8616f9a742db9714c86bf9fe885de",
+          "committees": [
+            "climate_labor"
+          ],
+          "event_id": "energy-poverty",
+          "members": [
+            "최기상",
+            "박해철"
+          ],
+          "categories": [],
+          "summary": "최기상·박해철, 에너지 빈곤 정의·통계 및 에너지소비 실태조사 법적 근거 보완 촉구",
+          "committee_reason": "본문이 두 의원 기노위 소속·세미나 발언을 명시하고 roster.json의 기노위 소속 대조. 전력·도시가스는 조사대상 예시로 산업 태그 부여하지 않음",
+          "category_reason": "",
+          "speaker_role": "member",
+          "importance": {
+            "legislation": 2,
+            "impact": 2,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "기후부, 수열에너지 범위 하·폐수까지 확대…반도체 산단 적용 사례 발굴",
+          "url": "https://www.etnews.com/20261208000284",
+          "press": "전자신문",
+          "published_at": "2026-12-08T15:00:00+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T15:00:00+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "cf5a7013a00b6c46ca831465922cd4271eceb88921c5e50e62594017a3e2ec96",
+          "committees": [
+            "climate_labor"
+          ],
+          "event_id": "water-energy",
+          "members": [],
+          "categories": [
+            "재생에너지·수소"
+          ],
+          "summary": "기후부, 수열에너지 범위 하·폐수 등으로 확대·물과 에너지 융합 12개 과제 성과 공유",
+          "committee_reason": "기후부 수열·폐열 에너지 전환 및 물 관리 정책; 주된 소관과 실제 보고회 맥락으로 기노위 단일 배정",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 1,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "에너지 시설 갈등 전국 93곳…55%는 전력망서 발생",
+          "url": "https://www.fnnews.com/news/202612081505574649",
+          "press": "파이낸셜뉴스",
+          "published_at": "2026-12-08T15:07:32+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T15:07:32+09:00",
+          "source_body_sha256": "3786c6588016e3be16b62d42904195b9a064328f98a17341bc54fe9ba6b8a5aa",
+          "committees": [
+            "climate_labor"
+          ],
+          "event_id": "energy-infrastructure-conflict",
+          "members": [
+            "신정훈"
+          ],
+          "categories": [
+            "LNG·전력"
+          ],
+          "summary": "에너지시설 갈등 93곳·전력망 55% 분석 공개 및 지역 상생·소통 체계 논의",
+          "committee_reason": "본문 기노위 신정훈 의원 포럼 발언과 roster.json 기노위 소속 대조; 전력망 지역갈등 소관. 언론분석 조사결과임을 구분",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "member",
+          "importance": {
+            "legislation": 0,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "주 4일제 도입하고 생산성 30%↑…노동시간 단축·업무혁신 성과",
+          "url": "https://www.yna.co.kr/view/AKR20261208085700530",
+          "press": "연합뉴스",
+          "published_at": "2026-12-08T12:00:01+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T12:00:01+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "c660881d0fe867867d06ebdb7914ea09d74ed34a0b61bd16457e54628fb621a1",
+          "committees": [
+            "climate_labor"
+          ],
+          "event_id": "working-hours-productivity",
+          "members": [],
+          "categories": [],
+          "summary": "노동부, 노동시간 단축·생산성 향상 기업사례 발표 및 2027년 지원 확대 방침",
+          "committee_reason": "고용노동부 민관 생산성 향상 지원단·장관 발언이 주된 정책 맥락. 일부기업 사례를 전 사업장 효과로 일반화하지 않음",
+          "category_reason": "",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 0,
+            "impact": 2,
+            "speaker": 3
+          },
+          "verified": true
+        },
+        {
+          "title": "“에너지바우처 지원 금액 14만7000원 늘린다” - 에너지데일리",
+          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205922",
+          "press": "에너지데일리",
+          "published_at": "2026-12-08T16:00:08+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T16:00:08+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "349f964c232b1a104919ed7a55782c9718f9544a9ab337df0d8bbb019eadb2e0",
+          "committees": [
+            "climate_labor"
+          ],
+          "event_id": "heating-energy-voucher",
+          "members": [],
+          "categories": [
+            "정유·유가/담합"
+          ],
+          "summary": "에너지공단, 등유·LPG 난방 취약계층 에너지바우처 14만7000원 추가 지원 안내",
+          "committee_reason": "기후부 소관 에너지복지·등유 및 LPG 난방비 지원의 직접 정책 맥락; 일반 조세·금융지원과 구분",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 0,
+            "impact": 2,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "[단독] '회장 갑질' DL이앤씨, 이번엔 '쪼개기 계약' 의혹 터졌다",
+          "url": "https://www.greened.kr/news/articleView.html?idxno=356763",
+          "press": "녹색경제신문",
+          "published_at": "2026-12-08T13:35:38+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T13:35:38+09:00",
+          "source_body_sha256": "a760b797887ebb3f6e16e7909991a461746365d9dff35f4d04d4c61de0a0a45c",
+          "committees": [
+            "climate_labor"
+          ],
+          "event_id": "dl-labor-contract",
+          "members": [],
+          "categories": [],
+          "summary": "DL이앤씨 노조, 쪼개기 계약 의혹 제기·회사 관계법령 준수 입장 제시",
+          "committee_reason": "노동계약·부당노동행위 및 고용노동부 조사 관련 노동현안; 위법 확정이 아닌 노조 의혹과 회사 반론 구분",
+          "category_reason": "",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 0,
+            "impact": 2,
+            "speaker": 1
+          },
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "priority": [
+        {
+          "title": "미래대응기금 5000억원 한전 출자…미래 투자 아닌 적자 메우기 논란",
+          "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17683",
+          "press": "ESG경제",
+          "published_at": "2026-12-08T14:13:12+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T14:13:12+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "7c05ddc80ca160585a9b55b9e20893593e17e5731b3220ed887f78d9ddd82651",
+          "committees": [
+            "finance"
+          ],
+          "event_id": "kepco-fund-review",
+          "members": [],
+          "categories": [
+            "LNG·전력"
+          ],
+          "summary": "기후솔루션, 미래대응기금 한전 5000억원 출자 타당성 재검토·집행 전 시정 요구",
+          "committee_reason": "국가재정법에 따른 기금 운용·출자 재검토 요구가 주된 맥락으로 재경위 단일 배정. 시민단체 주장과 정부 확정 판단을 구분",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 1,
+            "impact": 3,
+            "speaker": 1
+          },
+          "verified": true
+        },
+        {
+          "title": "美, 韓정부에 텍사스 발전사업 76억달러 추가 송금 요구",
+          "url": "https://view.asiae.co.kr/article/2026120816234774828",
+          "press": "아시아경제",
+          "published_at": "2026-12-08T16:23:00+09:00",
+          "time_evidence": "원문 최초 등록·입력 2026.12.08 16:23; 발행사 본문 직접 확인",
+          "source_body_sha256": "dd484c8f747226136ddd143ef0b55fb0893548a1e38b88cc60f6117c6955ad9a",
+          "committees": [
+            "finance"
+          ],
+          "event_id": "texas-investment-call",
+          "members": [],
+          "categories": [
+            "LNG·전력"
+          ],
+          "summary": "미국, 텍사스 가스발전 76억달러 추가 납입 요청·정부 22일 전 송금 여부 심사",
+          "committee_reason": "재경부 대미 전략투자·외평기금 및 한국은행 자금의 재정적 집행심사가 주된 맥락. 추가 납입 요청을 송금 완료로 표현하지 않음",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 0,
+            "impact": 3,
+            "speaker": 3
+          },
+          "verified": true
+        }
+      ],
+      "all": [
+        {
+          "title": "내년 세출예산 850조원 육박…75% 상반기에 배정",
+          "url": "https://www.yna.co.kr/view/AKR20261208078000002",
+          "press": "연합뉴스",
+          "published_at": "2026-12-08T12:40:49+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T12:40:49+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "e0a14c14f34c4f5cc20e04c7e7889d56a5f44ff8ba6fae67a0c34663e3eb86a7",
+          "committees": [
+            "finance"
+          ],
+          "event_id": "2027-budget-allocation",
+          "members": [],
+          "categories": [],
+          "summary": "정부, 2027년 세출예산 849조6000억원 중 75%인 637조2000억원 상반기 배정 확정",
+          "committee_reason": "기획예산처 예산배정계획 국무회의 의결. 예산배정은 사용 권리 부여이며 실제 자금배정·집행과 구분",
+          "category_reason": "",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 2,
+            "impact": 3,
+            "speaker": 3
+          },
+          "verified": true
+        },
+        {
+          "title": "관세청 내년 예산 '역대 최대' 7천319억 확보…\"마약·AI 집중\"",
+          "url": "https://www.yna.co.kr/view/AKR20261208122500002",
+          "press": "연합뉴스",
+          "published_at": "2026-12-08T15:00:01+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T15:00:01+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "da704f72e6f0d10c8a1e4f1f0948ccb75a4204a9966b0379fad99bee36af1405",
+          "committees": [
+            "finance"
+          ],
+          "event_id": "customs-budget",
+          "members": [],
+          "categories": [],
+          "summary": "관세청, 2027년 예산 7319억원 확보·마약단속 및 AI 관세행정 투자 계획 발표",
+          "committee_reason": "재경위 소관 관세청의 예산·통관정책. 확정 예산과 향후 투자 집행을 구분",
+          "category_reason": "",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 2,
+            "impact": 2,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "세무사회, 직무위탁·공익활동 활성화 세무사법 개정안 \"환영” - 日刊 NTN(국세신문사)",
+          "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000813",
+          "press": "일간NTN",
+          "published_at": "2026-12-08T16:30:44+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T16:30:44+09:00",
+          "source_body_sha256": "8834acb198c2326cdc59d0ff11249066c4c721ecbfb1b9958edbc69c1f0ba16c",
+          "committees": [
+            "finance"
+          ],
+          "event_id": "tax-accountant-act",
+          "members": [
+            "안도걸"
+          ],
+          "categories": [],
+          "summary": "세무사회, 안도걸 발의 공공업무 위촉·공익활동 확대 세무사법 개정안 환영",
+          "committee_reason": "본문 안도걸 대표발의 및 재경위 상정·조세소위 회부 예상 단계와 roster.json 안도걸 재경위 소속 대조; 심사·통과 확정과 구분",
+          "category_reason": "",
+          "speaker_role": "member",
+          "importance": {
+            "legislation": 2,
+            "impact": 2,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "미래대응기금 5000억원 한전 출자…미래 투자 아닌 적자 메우기 논란",
+          "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17683",
+          "press": "ESG경제",
+          "published_at": "2026-12-08T14:13:12+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T14:13:12+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "7c05ddc80ca160585a9b55b9e20893593e17e5731b3220ed887f78d9ddd82651",
+          "committees": [
+            "finance"
+          ],
+          "event_id": "kepco-fund-review",
+          "members": [],
+          "categories": [
+            "LNG·전력"
+          ],
+          "summary": "기후솔루션, 미래대응기금 한전 5000억원 출자 타당성 재검토·집행 전 시정 요구",
+          "committee_reason": "국가재정법에 따른 기금 운용·출자 재검토 요구가 주된 맥락으로 재경위 단일 배정. 시민단체 주장과 정부 확정 판단을 구분",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 1,
+            "impact": 3,
+            "speaker": 1
+          },
+          "verified": true
+        },
+        {
+          "title": "국세청, '세무냥이' 세무사 합격 취소 결정…추가 합격자는 없어",
+          "url": "https://www.yna.co.kr/view/AKR20261208152551002",
+          "press": "연합뉴스",
+          "published_at": "2026-12-08T16:42:51+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T16:42:51+09:00; 발행사 본문 직접 확인",
+          "source_body_sha256": "383a9027fcc5bdfa58a066311d5f9d65af51c22c1bd47f2662b1116961c58a2e",
+          "committees": [
+            "finance"
+          ],
+          "event_id": "tax-exam-cancellation",
+          "members": [],
+          "categories": [],
+          "summary": "국세청, AI 부정행위 세무사 수석합격 취소·5년 응시자격 정지 및 추가합격 없음 결정",
+          "committee_reason": "국세청 세무사자격심의위원회 공식 결정의 조세행정 맥락; 기노위 의원 질의 통계 보도보다 후속 공식 결정 원문 우선",
+          "category_reason": "",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 1,
+            "impact": 2,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "美, 韓정부에 텍사스 발전사업 76억달러 추가 송금 요구",
+          "url": "https://view.asiae.co.kr/article/2026120816234774828",
+          "press": "아시아경제",
+          "published_at": "2026-12-08T16:23:00+09:00",
+          "time_evidence": "원문 최초 등록·입력 2026.12.08 16:23; 발행사 본문 직접 확인",
+          "source_body_sha256": "dd484c8f747226136ddd143ef0b55fb0893548a1e38b88cc60f6117c6955ad9a",
+          "committees": [
+            "finance"
+          ],
+          "event_id": "texas-investment-call",
+          "members": [],
+          "categories": [
+            "LNG·전력"
+          ],
+          "summary": "미국, 텍사스 가스발전 76억달러 추가 납입 요청·정부 22일 전 송금 여부 심사",
+          "committee_reason": "재경부 대미 전략투자·외평기금 및 한국은행 자금의 재정적 집행심사가 주된 맥락. 추가 납입 요청을 송금 완료로 표현하지 않음",
+          "category_reason": "본문에서 해당 산업의 수급·발전·재생에너지·배터리·연료비 또는 재정투자 정책 직접 관련성 확인",
+          "speaker_role": "policy",
+          "importance": {
+            "legislation": 0,
+            "impact": 3,
+            "speaker": 3
+          },
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "review_method": "manual-original-body-initial-time-committee-membership-and-event-review",
+  "limitations": [
+    "공개검색 노출 및 일부 발행사 원문·최초시각 확인 한계; 검색원 오류·시간대 밖·미확인·편집 제외 기록 보존.",
+    "지정 관심사항 전 주제 검색. 카드사 회신·정유4사와 산업부 공문·화관법 투자비·증인 신청과 채택·E&S CISO 건의 해당 시간대 신규 공개 원문 미확인. 공개되지 않은 내용 추정 없음."
+  ]
+}
