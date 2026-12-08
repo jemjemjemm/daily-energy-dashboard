@@ -1,0 +1,363 @@
+{
+  "title": "F-Issue Report",
+  "subtitle": "뉴스 모니터링",
+  "base_date": "2026-12-08",
+  "slot": "evening",
+  "period_start": "2026-12-08T08:00:00+09:00",
+  "period_end": "2026-12-08T17:00:00+09:00",
+  "period_label": "2026-12-08 08:00 ~ 2026-12-08 17:00",
+  "generated_at": "2026-12-08T17:02:13.944459+09:00",
+  "keywords": [
+    "유가담합",
+    "유가 담합",
+    "정유사 담합",
+    "기름값 담합",
+    "석유 담합",
+    "휘발유 담합",
+    "경유 담합",
+    "주유소 담합",
+    "정유업계 담합",
+    "석유제품 담합",
+    "유류가격 담합",
+    "공정위 유가 담합",
+    "공정거래위원회 정유사 담합"
+  ],
+  "total_raw_count": 17,
+  "total_enriched_input_count": 5,
+  "total_in_period_unique_count": 4,
+  "total_unknown_time_count": 1,
+  "total_outside_period_count": 0,
+  "total_deduped_count": 3,
+  "total_ok_count": 0,
+  "total_review_count": 3,
+  "total_excluded_count": 1,
+  "grade_counts": {
+    "A": 0,
+    "B": 1,
+    "C": 2
+  },
+  "portal_counts": {
+    "naver": 0,
+    "daum": 17,
+    "google": 0
+  },
+  "query_counts": {
+    "SK에너지 담합": 2,
+    "공정거래위원회 정유사 담합": 1,
+    "석유 담합": 1,
+    "석유제품 담합": 1,
+    "유가 담합": 1,
+    "유가담합": 1,
+    "정유사 담합": 2,
+    "주유소 담합": 1,
+    "현대오일뱅크 담합": 2
+  },
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "전체 검색",
+      "message": "naver blocked",
+      "user_message": "네이버 검색이 수집 서버에서 차단(HTTP 403)되어 검색어 17개 중 17개를 네이버에서 수집하지 못했습니다. Daum·구글 검색 결과로 보완했습니다.",
+      "technical_detail": "HTTPError: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EA%B0%80%EB%8B%B4%ED%95%A9&sort=1&pd=3&ds=2026.12.08&de=2026.12.08",
+      "created_at": "2026-12-08T17:02:11.309030+09:00",
+      "skipped_queries": [
+        "유가담합",
+        "유가 담합",
+        "정유사 담합",
+        "기름값 담합",
+        "석유 담합",
+        "휘발유 담합",
+        "경유 담합",
+        "주유소 담합",
+        "정유업계 담합",
+        "석유제품 담합",
+        "유류가격 담합",
+        "공정위 유가 담합",
+        "공정거래위원회 정유사 담합",
+        "SK에너지 담합",
+        "현대오일뱅크 담합",
+        "정유 44조",
+        "유가 짬짜미"
+      ]
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "기름값 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '기름값 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EA%B8%B0%EB%A6%84%EA%B0%92+%EB%8B%B4%ED%95%A9+after%3A2026-12-08+before%3A2026-12-09&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-08T17:01:40.112323+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "유류가격 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '유류가격 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9C%A0%EB%A5%98%EA%B0%80%EA%B2%A9+%EB%8B%B4%ED%95%A9+after%3A2026-12-08+before%3A2026-12-09&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-08T17:01:56.636643+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "정유 44조",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '정유 44조' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%A0%95%EC%9C%A0+44%EC%A1%B0+after%3A2026-12-08+before%3A2026-12-09&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-08T17:02:09.816580+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "유가 짬짜미",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '유가 짬짜미' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9C%A0%EA%B0%80+%EC%A7%AC%EC%A7%9C%EB%AF%B8+after%3A2026-12-08+before%3A2026-12-09&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-08T17:02:11.158729+09:00"
+    }
+  ],
+  "telegram_alert_log": [],
+  "source_review": [
+    {
+      "title": "[단독] ‘26조 유가 담합 혐의’ 구속된 현대오일뱅크 팀장 보석으로 풀려나",
+      "url": "http://v.daum.net/v/20261208121122007",
+      "published_at": "2026-12-08T12:11:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 8. 12:11",
+      "verification_reason": "포털 본문·시각 확인, 발행사 원문 미확인"
+    },
+    {
+      "title": "[전망] 김형년 ‘사표 떼쓰기’ 역풍…네이버·두나무 20조 합병 ‘사실상 무산’ - 알파경제",
+      "url": "https://cp.news.search.daum.net/p/185318814",
+      "published_at": "2026-12-08T15:01:34+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-08T15:01:34+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[Special] 2026 공정거래 분야 리그테이블",
+      "url": "https://cp.news.search.daum.net/p/185314581",
+      "published_at": "2026-12-08T14:00:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-08T14:00:00+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "네이버·두나무 기업결합 심사 장기화…연내 결론 불투명 - 메디컬투데이",
+      "url": "https://cp.news.search.daum.net/p/185326099",
+      "published_at": "2026-12-08T16:29:38+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-08T16:29:38+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "네이버파이낸셜·두나무 기업결합 심사 장기화…공정위 판단 내년으로 넘어가나",
+      "url": "https://cp.news.search.daum.net/p/185301670",
+      "published_at": "",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    }
+  ],
+  "articles": [
+    {
+      "title": "[단독] ‘26조 유가 담합 혐의’ 구속된 현대오일뱅크 팀장 보석으로 풀려나",
+      "url": "http://v.daum.net/v/20261208121122007",
+      "source": "조선Biz",
+      "published_at": "2026-12-08T12:11:00+09:00",
+      "snippet": "인물이었다. 김씨는 2024년 7월부터 올해 2월까지 SK에너지와 석유 제품 입금가 정보를 공유한 혐의를 받는다. 입금가는 정유사가...오일뱅크보다 리터당 30~40원 높이는 방식으로 가격을 담합한 것으로 봤다. 검찰이 파악한 두 회사의 담합 규모는 14조2000억원이다...",
+      "collected_at": "2026-12-08T17:01:31.158651+09:00",
+      "normalized_title": "‘26조 유가 담합 혐의’ 구속된 현대오일뱅크 팀장 보석으로 풀려나",
+      "source_normalized": "조선Biz",
+      "duplicate_key": "조선biz::‘26조 유가 담합 혐의’ 구속된 현대오일뱅크 팀장 보석으로 풀려나",
+      "portals": [
+        "daum"
+      ],
+      "queries": [
+        "SK에너지 담합",
+        "석유 담합",
+        "석유제품 담합",
+        "유가 담합",
+        "유가담합",
+        "정유사 담합",
+        "주유소 담합",
+        "현대오일뱅크 담합"
+      ],
+      "duplicate_count": 0,
+      "canonical_url": "http://v.daum.net/v/20261208121122007",
+      "published_at_basis": "portal_article",
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 8. 12:11",
+      "verified": false,
+      "verification_reason": "포털 본문·시각 확인, 발행사 원문 미확인",
+      "id": "2abc3a0464f7f4f0",
+      "grade": "B",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "유가",
+        "석유",
+        "정유사",
+        "담합"
+      ],
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "포털 본문·시각 확인, 발행사 원문 미확인"
+    },
+    {
+      "title": "네이버·두나무 기업결합 심사 장기화…연내 결론 불투명 - 메디컬투데이",
+      "url": "https://cp.news.search.daum.net/p/185326099",
+      "source": "메디컬투데이",
+      "published_at": "2026-12-08T16:29:38+09:00",
+      "snippet": "수는 없다. 공정위 내부에서는 결합 승인 전망이 우세한 것으로 전해졌다. 현재 공정위에는 44조 1000억 원 규모의 SK에너지·HD현대오일뱅크 유류 담합 의혹, 1조 4000억 원 규모의 밀가루 부산물 담합 사건을 비롯해 우버·딜리버리히어로 기업결합, 태광 부당지원...",
+      "collected_at": "2026-12-08T17:02:01.994327+09:00",
+      "normalized_title": "네이버·두나무 기업결합 심사 장기화…연내 결론 불투명 - 메디컬투데이",
+      "source_normalized": "메디컬투데이",
+      "duplicate_key": "메디컬투데이::네이버·두나무 기업결합 심사 장기화…연내 결론 불투명 - 메디컬투데이",
+      "portals": [
+        "daum"
+      ],
+      "queries": [
+        "SK에너지 담합",
+        "현대오일뱅크 담합"
+      ],
+      "duplicate_count": 0,
+      "canonical_url": "https://cp.news.search.daum.net/p/185326099",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 published_time 2026-12-08T16:29:38+09:00",
+      "verified": false,
+      "verification_reason": "원문 본문 또는 최초시각 미확인",
+      "id": "971ec258172e9f54",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "공정위",
+        "담합"
+      ],
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[전망] 김형년 ‘사표 떼쓰기’ 역풍…네이버·두나무 20조 합병 ‘사실상 무산’ - 알파경제",
+      "url": "https://cp.news.search.daum.net/p/185318814",
+      "source": "알파경제",
+      "published_at": "2026-12-08T15:01:34+09:00",
+      "snippet": "공정거래위원장이 이번 주 경제협력개발기구 경쟁위원회 정기회의 참석차 출장길에 오른 데다 관련 매출액 44조1000억원 규모의 정유사 유류 담합 의혹과 1조4000억원대 밀가루 부산물 담합 사건 등 대형 안건도 줄줄이 밀려 있다. 이 때문에 공정위 내부에서도 심사...",
+      "collected_at": "2026-12-08T17:01:36.097443+09:00",
+      "normalized_title": "[전망] 김형년 ‘사표 떼쓰기’ 역풍…네이버·두나무 20조 합병 ‘사실상 무산’ - 알파경제",
+      "source_normalized": "알파경제",
+      "duplicate_key": "알파경제::[전망] 김형년 ‘사표 떼쓰기’ 역풍…네이버·두나무 20조 합병 ‘사실상 무산’ - 알파경제",
+      "portals": [
+        "daum"
+      ],
+      "queries": [
+        "공정거래위원회 정유사 담합",
+        "정유사 담합"
+      ],
+      "duplicate_count": 0,
+      "canonical_url": "https://cp.news.search.daum.net/p/185318814",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 published_time 2026-12-08T15:01:34+09:00",
+      "verified": false,
+      "verification_reason": "원문 본문 또는 최초시각 미확인",
+      "id": "911e477025337ac4",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "정유사",
+        "공정위",
+        "담합"
+      ],
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "원문 본문 또는 최초시각 미확인"
+    }
+  ],
+  "summary": "수집 기사 3건, 발행사 본문·최초시각 확인 0건, 미확인 3건 구분",
+  "editorial_audit": {
+    "method": "automated-source-audit",
+    "raw_result_count": 17,
+    "exclusions": [
+      {
+        "url": "https://cp.news.search.daum.net/p/185314581",
+        "title": "[Special] 2026 공정거래 분야 리그테이블",
+        "reason": "duplicate_or_quality_exclusion"
+      },
+      {
+        "url": "https://cp.news.search.daum.net/p/185301670",
+        "title": "네이버파이낸셜·두나무 기업결합 심사 장기화…공정위 판단 내년으로 넘어가나",
+        "reason": "unknown_search_time"
+      }
+    ],
+    "collection_warnings": [
+      {
+        "level": "warning",
+        "portal": "naver",
+        "query": "전체 검색",
+        "message": "naver blocked",
+        "user_message": "네이버 검색이 수집 서버에서 차단(HTTP 403)되어 검색어 17개 중 17개를 네이버에서 수집하지 못했습니다. Daum·구글 검색 결과로 보완했습니다.",
+        "technical_detail": "HTTPError: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EA%B0%80%EB%8B%B4%ED%95%A9&sort=1&pd=3&ds=2026.12.08&de=2026.12.08",
+        "created_at": "2026-12-08T17:02:11.309030+09:00",
+        "skipped_queries": [
+          "유가담합",
+          "유가 담합",
+          "정유사 담합",
+          "기름값 담합",
+          "석유 담합",
+          "휘발유 담합",
+          "경유 담합",
+          "주유소 담합",
+          "정유업계 담합",
+          "석유제품 담합",
+          "유류가격 담합",
+          "공정위 유가 담합",
+          "공정거래위원회 정유사 담합",
+          "SK에너지 담합",
+          "현대오일뱅크 담합",
+          "정유 44조",
+          "유가 짬짜미"
+        ]
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "기름값 담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '기름값 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EA%B8%B0%EB%A6%84%EA%B0%92+%EB%8B%B4%ED%95%A9+after%3A2026-12-08+before%3A2026-12-09&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-08T17:01:40.112323+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "유류가격 담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '유류가격 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9C%A0%EB%A5%98%EA%B0%80%EA%B2%A9+%EB%8B%B4%ED%95%A9+after%3A2026-12-08+before%3A2026-12-09&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-08T17:01:56.636643+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "정유 44조",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '정유 44조' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%A0%95%EC%9C%A0+44%EC%A1%B0+after%3A2026-12-08+before%3A2026-12-09&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-08T17:02:09.816580+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "유가 짬짜미",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '유가 짬짜미' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%9C%A0%EA%B0%80+%EC%A7%AC%EC%A7%9C%EB%AF%B8+after%3A2026-12-08+before%3A2026-12-09&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-08T17:02:11.158729+09:00"
+      }
+    ],
+    "limitations": [
+      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+    ]
+  }
+}
