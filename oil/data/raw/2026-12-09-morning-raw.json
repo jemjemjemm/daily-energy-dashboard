@@ -1,0 +1,111 @@
+{
+  "base_date": "2026-12-09",
+  "slot": "morning",
+  "period_start": "2026-12-09T00:00:00+09:00",
+  "period_end": "2026-12-09T08:00:00+09:00",
+  "collected_at": "2026-12-09T08:35:55.815625+09:00",
+  "keywords": [
+    "유가담합",
+    "유가 담합",
+    "정유사 담합",
+    "기름값 담합",
+    "석유 담합",
+    "휘발유 담합",
+    "경유 담합",
+    "주유소 담합",
+    "정유업계 담합",
+    "석유제품 담합",
+    "유류가격 담합",
+    "공정위 유가 담합",
+    "공정거래위원회 정유사 담합"
+  ],
+  "portal_counts": {
+    "naver": 0,
+    "daum": 0,
+    "google": 1
+  },
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "전체 검색",
+      "message": "naver blocked",
+      "user_message": "네이버 검색이 수집 서버에서 차단(HTTP 403)되어 검색어 17개 중 17개를 네이버에서 수집하지 못했습니다. Daum·구글 검색 결과로 보완했습니다.",
+      "technical_detail": "HTTPError: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EA%B0%80%EB%8B%B4%ED%95%A9&sort=1&pd=3&ds=2026.12.08&de=2026.12.09",
+      "created_at": "2026-12-09T08:35:55.815582+09:00",
+      "skipped_queries": [
+        "유가담합",
+        "유가 담합",
+        "정유사 담합",
+        "기름값 담합",
+        "석유 담합",
+        "휘발유 담합",
+        "경유 담합",
+        "주유소 담합",
+        "정유업계 담합",
+        "석유제품 담합",
+        "유류가격 담합",
+        "공정위 유가 담합",
+        "공정거래위원회 정유사 담합",
+        "SK에너지 담합",
+        "현대오일뱅크 담합",
+        "정유 44조",
+        "유가 짬짜미"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "portal": "google",
+      "query": "SK에너지 담합",
+      "title": "SK하이닉스, \"수백억달러 투자·HBM 선제 대응\"..美 D램 담합 의혹 부인",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12djhlNHJ1UDlZdnA2dUd6REpYWjBaT2tiQzJXMUF4S1k4LTRiYjh2MDFzN1FnMWozazFlall1WmNVTHZZZEJ6M2pkWHViQndKLWc?oc=5",
+      "source": "한국정경신문",
+      "published_at": "2026-12-08T18:41:57+09:00",
+      "snippet": "SK하이닉스, \"수백억달러 투자·HBM 선제 대응\"..美 D램 담합 의혹 부인 한국정경신문",
+      "collected_at": "2026-12-09T08:35:51.459786+09:00",
+      "raw": {
+        "title": "SK하이닉스, \"수백억달러 투자·HBM 선제 대응\"..美 D램 담합 의혹 부인 - 한국정경신문",
+        "title_detail": {
+          "type": "text/plain",
+          "language": null,
+          "base": "",
+          "value": "SK하이닉스, \"수백억달러 투자·HBM 선제 대응\"..美 D램 담합 의혹 부인 - 한국정경신문"
+        },
+        "links": [
+          {
+            "rel": "alternate",
+            "type": "text/html",
+            "href": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12djhlNHJ1UDlZdnA2dUd6REpYWjBaT2tiQzJXMUF4S1k4LTRiYjh2MDFzN1FnMWozazFlall1WmNVTHZZZEJ6M2pkWHViQndKLWc?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12djhlNHJ1UDlZdnA2dUd6REpYWjBaT2tiQzJXMUF4S1k4LTRiYjh2MDFzN1FnMWozazFlall1WmNVTHZZZEJ6M2pkWHViQndKLWc?oc=5",
+        "id": "CBMiUkFVX3lxTE12djhlNHJ1UDlZdnA2dUd6REpYWjBaT2tiQzJXMUF4S1k4LTRiYjh2MDFzN1FnMWozazFlall1WmNVTHZZZEJ6M2pkWHViQndKLWc",
+        "guidislink": false,
+        "published": "Tue, 08 Dec 2026 09:41:57 GMT",
+        "published_parsed": [
+          2026,
+          12,
+          8,
+          9,
+          41,
+          57,
+          1,
+          342,
+          0
+        ],
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE12djhlNHJ1UDlZdnA2dUd6REpYWjBaT2tiQzJXMUF4S1k4LTRiYjh2MDFzN1FnMWozazFlall1WmNVTHZZZEJ6M2pkWHViQndKLWc?oc=5\" target=\"_blank\">SK하이닉스, \"수백억달러 투자·HBM 선제 대응\"..美 D램 담합 의혹 부인</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국정경신문</font>",
+        "summary_detail": {
+          "type": "text/html",
+          "language": null,
+          "base": "",
+          "value": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE12djhlNHJ1UDlZdnA2dUd6REpYWjBaT2tiQzJXMUF4S1k4LTRiYjh2MDFzN1FnMWozazFlall1WmNVTHZZZEJ6M2pkWHViQndKLWc?oc=5\" target=\"_blank\">SK하이닉스, \"수백억달러 투자·HBM 선제 대응\"..美 D램 담합 의혹 부인</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국정경신문</font>"
+        },
+        "source": {
+          "href": "https://kpenews.com",
+          "title": "한국정경신문"
+        }
+      }
+    }
+  ]
+}
