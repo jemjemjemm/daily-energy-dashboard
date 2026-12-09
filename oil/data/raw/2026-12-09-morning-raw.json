@@ -3,7 +3,7 @@
   "slot": "morning",
   "period_start": "2026-12-09T00:00:00+09:00",
   "period_end": "2026-12-09T08:00:00+09:00",
-  "collected_at": "2026-12-09T08:35:55.815625+09:00",
+  "collected_at": "2026-12-09T09:32:30.082962+09:00",
   "keywords": [
     "유가담합",
     "유가 담합",
@@ -22,7 +22,7 @@
   "portal_counts": {
     "naver": 0,
     "daum": 0,
-    "google": 1
+    "google": 3
   },
   "collection_warnings": [
     {
@@ -32,7 +32,7 @@
       "message": "naver blocked",
       "user_message": "네이버 검색이 수집 서버에서 차단(HTTP 403)되어 검색어 17개 중 17개를 네이버에서 수집하지 못했습니다. Daum·구글 검색 결과로 보완했습니다.",
       "technical_detail": "HTTPError: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EA%B0%80%EB%8B%B4%ED%95%A9&sort=1&pd=3&ds=2026.12.08&de=2026.12.09",
-      "created_at": "2026-12-09T08:35:55.815582+09:00",
+      "created_at": "2026-12-09T09:32:30.082904+09:00",
       "skipped_queries": [
         "유가담합",
         "유가 담합",
@@ -52,6 +52,15 @@
         "정유 44조",
         "유가 짬짜미"
       ]
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "석유 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '석유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%84%9D%EC%9C%A0+%EB%8B%B4%ED%95%A9+after%3A2026-12-08+before%3A2026-12-10&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-09T09:32:15.335373+09:00"
     }
   ],
   "items": [
@@ -63,7 +72,7 @@
       "source": "한국정경신문",
       "published_at": "2026-12-08T18:41:57+09:00",
       "snippet": "SK하이닉스, \"수백억달러 투자·HBM 선제 대응\"..美 D램 담합 의혹 부인 한국정경신문",
-      "collected_at": "2026-12-09T08:35:51.459786+09:00",
+      "collected_at": "2026-12-09T09:32:26.442300+09:00",
       "raw": {
         "title": "SK하이닉스, \"수백억달러 투자·HBM 선제 대응\"..美 D램 담합 의혹 부인 - 한국정경신문",
         "title_detail": {
@@ -104,6 +113,110 @@
         "source": {
           "href": "https://kpenews.com",
           "title": "한국정경신문"
+        }
+      }
+    },
+    {
+      "portal": "google",
+      "query": "현대오일뱅크 담합",
+      "title": "[모닝 리포트] \"HD현대, 자회사 가치 상승 반영해 목표가 22만원\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYd3Q3WVliSDJ6VjJfbU16cWMwYXBHbkVBTGstTS1SX3l2Q1VoaVkxY2hUdGRwUzF6cDdXcVh0eno1ZkNsd3lWX0djU3JzZ0xna0VOMmRxNGFfa0Yz?oc=5",
+      "source": "뉴스핌",
+      "published_at": "2026-12-09T08:37:00+09:00",
+      "snippet": "[모닝 리포트] \"HD현대, 자회사 가치 상승 반영해 목표가 22만원\" 뉴스핌",
+      "collected_at": "2026-12-09T09:32:27.772282+09:00",
+      "raw": {
+        "title": "[모닝 리포트] \"HD현대, 자회사 가치 상승 반영해 목표가 22만원\" - 뉴스핌",
+        "title_detail": {
+          "type": "text/plain",
+          "language": null,
+          "base": "",
+          "value": "[모닝 리포트] \"HD현대, 자회사 가치 상승 반영해 목표가 22만원\" - 뉴스핌"
+        },
+        "links": [
+          {
+            "rel": "alternate",
+            "type": "text/html",
+            "href": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYd3Q3WVliSDJ6VjJfbU16cWMwYXBHbkVBTGstTS1SX3l2Q1VoaVkxY2hUdGRwUzF6cDdXcVh0eno1ZkNsd3lWX0djU3JzZ0xna0VOMmRxNGFfa0Yz?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYd3Q3WVliSDJ6VjJfbU16cWMwYXBHbkVBTGstTS1SX3l2Q1VoaVkxY2hUdGRwUzF6cDdXcVh0eno1ZkNsd3lWX0djU3JzZ0xna0VOMmRxNGFfa0Yz?oc=5",
+        "id": "CBMiXEFVX3lxTFBYd3Q3WVliSDJ6VjJfbU16cWMwYXBHbkVBTGstTS1SX3l2Q1VoaVkxY2hUdGRwUzF6cDdXcVh0eno1ZkNsd3lWX0djU3JzZ0xna0VOMmRxNGFfa0Yz",
+        "guidislink": false,
+        "published": "Tue, 08 Dec 2026 23:37:00 GMT",
+        "published_parsed": [
+          2026,
+          12,
+          8,
+          23,
+          37,
+          0,
+          1,
+          342,
+          0
+        ],
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYd3Q3WVliSDJ6VjJfbU16cWMwYXBHbkVBTGstTS1SX3l2Q1VoaVkxY2hUdGRwUzF6cDdXcVh0eno1ZkNsd3lWX0djU3JzZ0xna0VOMmRxNGFfa0Yz?oc=5\" target=\"_blank\">[모닝 리포트] \"HD현대, 자회사 가치 상승 반영해 목표가 22만원\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+        "summary_detail": {
+          "type": "text/html",
+          "language": null,
+          "base": "",
+          "value": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYd3Q3WVliSDJ6VjJfbU16cWMwYXBHbkVBTGstTS1SX3l2Q1VoaVkxY2hUdGRwUzF6cDdXcVh0eno1ZkNsd3lWX0djU3JzZ0xna0VOMmRxNGFfa0Yz?oc=5\" target=\"_blank\">[모닝 리포트] \"HD현대, 자회사 가치 상승 반영해 목표가 22만원\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>"
+        },
+        "source": {
+          "href": "https://www.newspim.com",
+          "title": "뉴스핌"
+        }
+      }
+    },
+    {
+      "portal": "google",
+      "query": "정유 44조",
+      "title": "[모닝 리포트] \"HD현대, 자회사 가치 상승 반영해 목표가 22만원\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYd3Q3WVliSDJ6VjJfbU16cWMwYXBHbkVBTGstTS1SX3l2Q1VoaVkxY2hUdGRwUzF6cDdXcVh0eno1ZkNsd3lWX0djU3JzZ0xna0VOMmRxNGFfa0Yz?oc=5",
+      "source": "뉴스핌",
+      "published_at": "2026-12-09T08:37:00+09:00",
+      "snippet": "[모닝 리포트] \"HD현대, 자회사 가치 상승 반영해 목표가 22만원\" 뉴스핌",
+      "collected_at": "2026-12-09T09:32:28.887480+09:00",
+      "raw": {
+        "title": "[모닝 리포트] \"HD현대, 자회사 가치 상승 반영해 목표가 22만원\" - 뉴스핌",
+        "title_detail": {
+          "type": "text/plain",
+          "language": null,
+          "base": "",
+          "value": "[모닝 리포트] \"HD현대, 자회사 가치 상승 반영해 목표가 22만원\" - 뉴스핌"
+        },
+        "links": [
+          {
+            "rel": "alternate",
+            "type": "text/html",
+            "href": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYd3Q3WVliSDJ6VjJfbU16cWMwYXBHbkVBTGstTS1SX3l2Q1VoaVkxY2hUdGRwUzF6cDdXcVh0eno1ZkNsd3lWX0djU3JzZ0xna0VOMmRxNGFfa0Yz?oc=5"
+          }
+        ],
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYd3Q3WVliSDJ6VjJfbU16cWMwYXBHbkVBTGstTS1SX3l2Q1VoaVkxY2hUdGRwUzF6cDdXcVh0eno1ZkNsd3lWX0djU3JzZ0xna0VOMmRxNGFfa0Yz?oc=5",
+        "id": "CBMiXEFVX3lxTFBYd3Q3WVliSDJ6VjJfbU16cWMwYXBHbkVBTGstTS1SX3l2Q1VoaVkxY2hUdGRwUzF6cDdXcVh0eno1ZkNsd3lWX0djU3JzZ0xna0VOMmRxNGFfa0Yz",
+        "guidislink": false,
+        "published": "Tue, 08 Dec 2026 23:37:00 GMT",
+        "published_parsed": [
+          2026,
+          12,
+          8,
+          23,
+          37,
+          0,
+          1,
+          342,
+          0
+        ],
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYd3Q3WVliSDJ6VjJfbU16cWMwYXBHbkVBTGstTS1SX3l2Q1VoaVkxY2hUdGRwUzF6cDdXcVh0eno1ZkNsd3lWX0djU3JzZ0xna0VOMmRxNGFfa0Yz?oc=5\" target=\"_blank\">[모닝 리포트] \"HD현대, 자회사 가치 상승 반영해 목표가 22만원\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>",
+        "summary_detail": {
+          "type": "text/html",
+          "language": null,
+          "base": "",
+          "value": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYd3Q3WVliSDJ6VjJfbU16cWMwYXBHbkVBTGstTS1SX3l2Q1VoaVkxY2hUdGRwUzF6cDdXcVh0eno1ZkNsd3lWX0djU3JzZ0xna0VOMmRxNGFfa0Yz?oc=5\" target=\"_blank\">[모닝 리포트] \"HD현대, 자회사 가치 상승 반영해 목표가 22만원\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>"
+        },
+        "source": {
+          "href": "https://www.newspim.com",
+          "title": "뉴스핌"
         }
       }
     }
