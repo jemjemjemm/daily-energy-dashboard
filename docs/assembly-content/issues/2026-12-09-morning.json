@@ -3,7 +3,7 @@
   "slot": "morning",
   "status": "published",
   "period": "수집 기간: 2026-12-08 17:00 ~ 2026-12-09 08:00 (KST)",
-  "published_at": "2026-12-09T09:32:15+09:00",
+  "published_at": "2026-12-09T09:35:51+09:00",
   "committees": [
     {
       "id": "industry",
@@ -36,6 +36,32 @@
           },
           "verified": true,
           "source_body_sha256": "c5368a5b98eada7258f9d5f667143c3d49ce2477cfea0bfe679903a32fa5fa18"
+        },
+        {
+          "title": "'EU 배터리 여권' 두 달 앞으로…산업부, EU 집행위와 기업 애로 직접 논의",
+          "url": "https://www.newsis.com/view/NISX20261208_0003900646",
+          "press": "뉴시스",
+          "published_at": "2026-12-09T06:00:00+09:00",
+          "time_evidence": "원문 최초 등록·입력 2026.12.09 06:00:00; 발행사 본문 직접 확인",
+          "summary": "산업부, EU 배터리 여권 시행 앞두고 규제당국과 기업 대응 부담 완화 방안 논의",
+          "event_id": "eu-battery-passport",
+          "committees": [
+            "industry"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "산업통상부 주관 해외 기술규제 대응·수출 애로 해소가 주된 맥락. 기후부의 재생원료 인증 참여는 부수 사항으로 단일 배정.",
+          "categories": [
+            "배터리"
+          ],
+          "category_reason": "본문에 명시된 배터리 규제·사용 후 배터리 제도",
+          "importance": {
+            "legislation": 1,
+            "impact": 3,
+            "speaker": 1
+          },
+          "verified": true,
+          "source_body_sha256": "7954e64233bbe1c943dabfa12d8bfd233651378063e78101799794c32eebed48"
         },
         {
           "title": "태양광 철강재 신수요 193만t…철강업계 \"지지구조물 핵심자원 지정을\"",
@@ -147,6 +173,32 @@
           "source_body_sha256": "a81631d8b7cbbce7c4e55fc4b54b91bab87cdf8522bddfcba2d2a26bc45995a7"
         },
         {
+          "title": "'EU 배터리 여권' 두 달 앞으로…산업부, EU 집행위와 기업 애로 직접 논의",
+          "url": "https://www.newsis.com/view/NISX20261208_0003900646",
+          "press": "뉴시스",
+          "published_at": "2026-12-09T06:00:00+09:00",
+          "time_evidence": "원문 최초 등록·입력 2026.12.09 06:00:00; 발행사 본문 직접 확인",
+          "summary": "산업부, EU 배터리 여권 시행 앞두고 규제당국과 기업 대응 부담 완화 방안 논의",
+          "event_id": "eu-battery-passport",
+          "committees": [
+            "industry"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "산업통상부 주관 해외 기술규제 대응·수출 애로 해소가 주된 맥락. 기후부의 재생원료 인증 참여는 부수 사항으로 단일 배정.",
+          "categories": [
+            "배터리"
+          ],
+          "category_reason": "본문에 명시된 배터리 규제·사용 후 배터리 제도",
+          "importance": {
+            "legislation": 1,
+            "impact": 3,
+            "speaker": 1
+          },
+          "verified": true,
+          "source_body_sha256": "7954e64233bbe1c943dabfa12d8bfd233651378063e78101799794c32eebed48"
+        },
+        {
           "title": "태양광 철강재 신수요 193만t…철강업계 \"지지구조물 핵심자원 지정을\"",
           "url": "https://www.fnnews.com/news/202612081717583070",
           "published_at": "2026-12-08T17:44:39+09:00",
@@ -200,8 +252,61 @@
     },
     {
       "id": "climate_labor",
-      "priority": [],
+      "priority": [
+        {
+          "title": "동서울변환소 증설 주민투표 부결…정부 '법에 따라 강행' 계획",
+          "url": "https://www.yna.co.kr/view/AKR20261208172200530",
+          "press": "연합뉴스",
+          "published_at": "2026-12-08T18:07:20+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T18:07:20+09:00; 발행사 본문 직접 확인",
+          "summary": "동서울변환소 협의안 주민투표 부결 및 정부의 법령에 따른 후속 절차 추진 방침",
+          "event_id": "dongseoul-converter-vote",
+          "committees": [
+            "climate_labor"
+          ],
+          "members": [],
+          "speaker_role": "minister",
+          "committee_reason": "기후에너지환경부의 전력망 확충 정책과 김성환 장관 자격 발언. 사진·부수 언급 의원 소속으로 분류하지 않고 기노위 단일 배정.",
+          "categories": [
+            "LNG·전력"
+          ],
+          "category_reason": "본문에 명시된 전력망 확충·전력공급 현안",
+          "importance": {
+            "legislation": 1,
+            "impact": 3,
+            "speaker": 3
+          },
+          "verified": true,
+          "source_body_sha256": "a4e5796e3e928e9d102abdaef4a225f73a704f508ec72261ed5d0eb62ce2bc50"
+        }
+      ],
       "all": [
+        {
+          "title": "동서울변환소 증설 주민투표 부결…정부 '법에 따라 강행' 계획",
+          "url": "https://www.yna.co.kr/view/AKR20261208172200530",
+          "press": "연합뉴스",
+          "published_at": "2026-12-08T18:07:20+09:00",
+          "time_evidence": "원문 published_time 2026-12-08T18:07:20+09:00; 발행사 본문 직접 확인",
+          "summary": "동서울변환소 협의안 주민투표 부결 및 정부의 법령에 따른 후속 절차 추진 방침",
+          "event_id": "dongseoul-converter-vote",
+          "committees": [
+            "climate_labor"
+          ],
+          "members": [],
+          "speaker_role": "minister",
+          "committee_reason": "기후에너지환경부의 전력망 확충 정책과 김성환 장관 자격 발언. 사진·부수 언급 의원 소속으로 분류하지 않고 기노위 단일 배정.",
+          "categories": [
+            "LNG·전력"
+          ],
+          "category_reason": "본문에 명시된 전력망 확충·전력공급 현안",
+          "importance": {
+            "legislation": 1,
+            "impact": 3,
+            "speaker": 3
+          },
+          "verified": true,
+          "source_body_sha256": "a4e5796e3e928e9d102abdaef4a225f73a704f508ec72261ed5d0eb62ce2bc50"
+        },
         {
           "title": "어기구 의원 \"특수경비원과 청원경찰 갈린 항만인력체계 통합해야\"",
           "url": "https://www.newspim.com/news/view/20261208001166",
@@ -232,8 +337,61 @@
     },
     {
       "id": "finance",
-      "priority": [],
+      "priority": [
+        {
+          "title": "한국형 에코디자인 본격 도입…14조 AI 데이터센터 투자 길 터준다",
+          "url": "https://www.mt.co.kr/economy/2026/12/09/2026120907522677620",
+          "press": "머니투데이",
+          "published_at": "2026-12-09T08:00:00+09:00",
+          "time_evidence": "원문 published_time 2026-12-09T08:00:00+09:00; 발행사 본문 직접 확인",
+          "summary": "정부, 사용 후 배터리·에코디자인 제도 기반 및 16조4000억원 현장대기 투자 이행 지원방안 발표",
+          "event_id": "third-investment-support",
+          "committees": [
+            "finance"
+          ],
+          "members": [],
+          "speaker_role": "minister",
+          "committee_reason": "재정경제부 장관 주재 범정부 기업투자·혁신 지원방안 및 재경부 정책조정관 설명이 중심. 최초 08:00 입력은 Morning 경계 포함.",
+          "categories": [
+            "배터리"
+          ],
+          "category_reason": "본문에 명시된 배터리 규제·사용 후 배터리 제도",
+          "importance": {
+            "legislation": 1,
+            "impact": 3,
+            "speaker": 3
+          },
+          "verified": true,
+          "source_body_sha256": "ba2c576f432ff884993b79ecb53b1ce1797c4902ee63f5322e4c941edc857651"
+        }
+      ],
       "all": [
+        {
+          "title": "한국형 에코디자인 본격 도입…14조 AI 데이터센터 투자 길 터준다",
+          "url": "https://www.mt.co.kr/economy/2026/12/09/2026120907522677620",
+          "press": "머니투데이",
+          "published_at": "2026-12-09T08:00:00+09:00",
+          "time_evidence": "원문 published_time 2026-12-09T08:00:00+09:00; 발행사 본문 직접 확인",
+          "summary": "정부, 사용 후 배터리·에코디자인 제도 기반 및 16조4000억원 현장대기 투자 이행 지원방안 발표",
+          "event_id": "third-investment-support",
+          "committees": [
+            "finance"
+          ],
+          "members": [],
+          "speaker_role": "minister",
+          "committee_reason": "재정경제부 장관 주재 범정부 기업투자·혁신 지원방안 및 재경부 정책조정관 설명이 중심. 최초 08:00 입력은 Morning 경계 포함.",
+          "categories": [
+            "배터리"
+          ],
+          "category_reason": "본문에 명시된 배터리 규제·사용 후 배터리 제도",
+          "importance": {
+            "legislation": 1,
+            "impact": 3,
+            "speaker": 3
+          },
+          "verified": true,
+          "source_body_sha256": "ba2c576f432ff884993b79ecb53b1ce1797c4902ee63f5322e4c941edc857651"
+        },
         {
           "title": "정부 \"내년 국고채 219.8조 발행\"…상반기 55~60% 공급",
           "url": "https://www.hankyung.com/article/202612087646i",
