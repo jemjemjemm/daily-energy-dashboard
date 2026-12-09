@@ -1,0 +1,211 @@
+{
+  "title": "F-Issue Report",
+  "subtitle": "뉴스 모니터링",
+  "base_date": "2026-12-10",
+  "slot": "morning",
+  "period_start": "2026-12-10T00:00:00+09:00",
+  "period_end": "2026-12-10T08:00:00+09:00",
+  "period_label": "2026-12-10 00:00 ~ 2026-12-10 08:00",
+  "generated_at": "2026-12-10T08:37:00.301463+09:00",
+  "keywords": [
+    "유가담합",
+    "유가 담합",
+    "정유사 담합",
+    "기름값 담합",
+    "석유 담합",
+    "휘발유 담합",
+    "경유 담합",
+    "주유소 담합",
+    "정유업계 담합",
+    "석유제품 담합",
+    "유류가격 담합",
+    "공정위 유가 담합",
+    "공정거래위원회 정유사 담합"
+  ],
+  "total_raw_count": 17,
+  "total_enriched_input_count": 7,
+  "total_in_period_unique_count": 2,
+  "total_unknown_time_count": 0,
+  "total_outside_period_count": 3,
+  "total_deduped_count": 2,
+  "total_ok_count": 0,
+  "total_review_count": 2,
+  "total_excluded_count": 0,
+  "grade_counts": {
+    "A": 0,
+    "B": 0,
+    "C": 2
+  },
+  "portal_counts": {
+    "naver": 16,
+    "daum": 1,
+    "google": 0
+  },
+  "query_counts": {
+    "석유 담합": 1,
+    "유가 담합": 1,
+    "유가담합": 1
+  },
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "전체 검색",
+      "message": "public search coverage limit",
+      "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+      "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+      "created_at": "2026-12-10T08:36:15.535061+09:00"
+    }
+  ],
+  "telegram_alert_log": [],
+  "source_review": [
+    {
+      "title": "[크레딧뷰어] CJ제일제당, ‘AA’ 방어 시험대",
+      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669745",
+      "published_at": "2026-12-10T04:16:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026.12.10 04:16",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
+      "url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "published_at": "2026-12-09T15:57:06+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[한국철강 리스크] 담합 손배소에 대표소송… 상장폐지 추진 중 정정명령",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086080",
+      "published_at": "2026-12-09T14:04:25+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-09T14:04:25+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "석화업계, 산단 사업재편 연내 마감시한 못 지키면 특별법 특례ㆍ금융 패키지 ‘그림의 떡’",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091417038550634",
+      "published_at": "2026-12-10T05:20:18+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026-12-10 05:20:18",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[저가 투찰 해법, 해외는] ② 中도 출혈경쟁에 제동…최저가낙찰제 손질",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612080938482920360",
+      "published_at": "2026-12-09T11:40:24+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026-12-09 11:40:24",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    }
+  ],
+  "articles": [
+    {
+      "title": "석화업계, 산단 사업재편 연내 마감시한 못 지키면 특별법 특례ㆍ금융 패키지 ‘그림의 떡’",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091417038550634",
+      "source": "대한경제",
+      "published_at": "2026-12-10T05:20:18+09:00",
+      "snippet": "박은 석유 화학 사업재편 연내 마무리 시한이 3주 앞으로 다가왔다. 대산ㆍ여수 1호 프로젝트가 잇따라 매듭을 지은 반면, 대산 2호ㆍ여수 2호와 울산은... 특례없이 설비를 통폐합하려면 일반 기업결합 심사를 거쳐야 하고, 감산을 위한 업체간 협의는 담합 소지가 생기기 때문이다. 정부 지원 패키지 규모도...",
+      "collected_at": "2026-12-10T08:36:25.216215+09:00",
+      "normalized_title": "석화업계, 산단 사업재편 연내 마감시한 못 지키면 특별법 특례ㆍ금융 패키지 ‘그림의 떡’",
+      "source_normalized": "대한경제",
+      "duplicate_key": "대한경제::석화업계, 산단 사업재편 연내 마감시한 못 지키면 특별법 특례ㆍ금융 패키지 ‘그림의 떡’",
+      "portals": [
+        "naver",
+        "daum"
+      ],
+      "queries": [
+        "석유 담합"
+      ],
+      "duplicate_count": 1,
+      "canonical_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091417038550634",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 최초 등록·입력 2026-12-10 05:20:18",
+      "verified": false,
+      "verification_reason": "원문 본문 또는 최초시각 미확인",
+      "id": "dd0dd0b1ecacb39d",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "석유",
+        "담합"
+      ],
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[크레딧뷰어] CJ제일제당, ‘AA’ 방어 시험대",
+      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669745",
+      "source": "한국금융경제신문",
+      "published_at": "2026-12-10T04:16:00+09:00",
+      "snippet": "공정거래위원회의 담합 관련 제재를 전후로 설탕, 밀가루, 전분당 등 주요 소재식품의 판매가격이 낮아지면서 영업이익률도 7.9%에서 6.2%로... 계약물류 부문의 견조한 실적에도 유가 상승과 중동 분쟁에 따른 포워딩 수익 감소, 주 7일 배송 확대에 따른 비용 증가 등의 영향을 받았다. 자회사를...",
+      "collected_at": "2026-12-10T08:36:16.497273+09:00",
+      "normalized_title": "[크레딧뷰어] CJ제일제당, ‘AA’ 방어 시험대",
+      "source_normalized": "한국금융경제신문",
+      "duplicate_key": "한국금융경제신문::[크레딧뷰어] cj제일제당, ‘aa’ 방어 시험대",
+      "portals": [
+        "naver"
+      ],
+      "queries": [
+        "유가 담합",
+        "유가담합"
+      ],
+      "duplicate_count": 0,
+      "canonical_url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669745",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 최초 등록·입력 2026.12.10 04:16",
+      "verified": false,
+      "verification_reason": "원문 본문 또는 최초시각 미확인",
+      "id": "8bc7c1194ac5c971",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "유가",
+        "공정거래위원회",
+        "담합",
+        "제재"
+      ],
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "원문 본문 또는 최초시각 미확인"
+    }
+  ],
+  "summary": "수집 기사 2건, 발행사 본문·최초시각 확인 0건, 미확인 2건 구분",
+  "editorial_audit": {
+    "method": "automated-source-audit",
+    "raw_result_count": 17,
+    "exclusions": [
+      {
+        "url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+        "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086080",
+        "title": "[한국철강 리스크] 담합 손배소에 대표소송… 상장폐지 추진 중 정정명령",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612080938482920360",
+        "title": "[저가 투찰 해법, 해외는] ② 中도 출혈경쟁에 제동…최저가낙찰제 손질",
+        "reason": "outside_period"
+      }
+    ],
+    "collection_warnings": [
+      {
+        "level": "warning",
+        "portal": "naver",
+        "query": "전체 검색",
+        "message": "public search coverage limit",
+        "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+        "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+        "created_at": "2026-12-10T08:36:15.535061+09:00"
+      }
+    ],
+    "limitations": [
+      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+    ]
+  }
+}
