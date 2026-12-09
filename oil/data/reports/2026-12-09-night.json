@@ -56,76 +56,416 @@
   "telegram_alert_log": [],
   "source_review": [
     {
+      "search_url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669745",
       "title": "[크레딧뷰어] CJ제일제당, ‘AA’ 방어 시험대",
-      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669745",
+      "original_url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669745",
+      "search_time": "2026-12-10T04:36:16.497246+09:00",
       "published_at": "2026-12-10T04:16:00+09:00",
-      "verified": false,
+      "verified": true,
       "time_evidence": "원문 최초 등록·입력 2026.12.10 04:16",
-      "verification_reason": "원문 본문 또는 최초시각 미확인"
+      "body_chars": 5555,
+      "reason": "outside_period",
+      "body_sha256": "fcb099703d7696d290f3ea1176fd0981503ce49cb204418bab150c50ea646d67"
     },
     {
+      "search_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
       "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
-      "url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "search_time": "2026-12-09T16:36:16.497822+09:00",
       "published_at": "2026-12-09T15:57:06+09:00",
-      "verified": false,
+      "verified": true,
       "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
-      "verification_reason": "원문 본문 또는 최초시각 미확인"
+      "body_chars": 2329,
+      "reason": "outside_period",
+      "body_sha256": "bfae29457abd98824290b1bf9dc38d7ae1c5ae9b4af1c36e13c2b38c0c38288a"
     },
     {
+      "search_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086080",
       "title": "[한국철강 리스크] 담합 손배소에 대표소송… 상장폐지 추진 중 정정명령",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086080",
+      "original_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086080",
+      "search_time": "2026-12-09T14:36:16.498358+09:00",
       "published_at": "2026-12-09T14:04:25+09:00",
       "verified": true,
       "time_evidence": "원문 published_time 2026-12-09T14:04:25+09:00",
-      "verification_reason": "발행사 본문·최초시각 확인"
+      "body_chars": 5996,
+      "reason": "outside_period_and_irrelevant_steel_cartel",
+      "body_sha256": "cb9f8a8311e0200253cddff66db0f1a562c7dd297924d91d656d9386966bd14f"
     },
     {
+      "search_url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669745",
+      "title": "[크레딧뷰어] CJ제일제당, ‘AA’ 방어 시험대",
+      "original_url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669745",
+      "search_time": "2026-12-10T04:36:18.661847+09:00",
+      "published_at": "2026-12-10T04:16:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 최초 등록·입력 2026.12.10 04:16",
+      "body_chars": 5555,
+      "reason": "outside_period",
+      "body_sha256": "fcb099703d7696d290f3ea1176fd0981503ce49cb204418bab150c50ea646d67"
+    },
+    {
+      "search_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
+      "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "search_time": "2026-12-09T16:36:18.662379+09:00",
+      "published_at": "2026-12-09T15:57:06+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
+      "body_chars": 2329,
+      "reason": "outside_period",
+      "body_sha256": "bfae29457abd98824290b1bf9dc38d7ae1c5ae9b4af1c36e13c2b38c0c38288a"
+    },
+    {
+      "search_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086080",
+      "title": "[한국철강 리스크] 담합 손배소에 대표소송… 상장폐지 추진 중 정정명령",
+      "original_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086080",
+      "search_time": "2026-12-09T14:36:18.662933+09:00",
+      "published_at": "2026-12-09T14:04:25+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-09T14:04:25+09:00",
+      "body_chars": 5996,
+      "reason": "outside_period_and_irrelevant_steel_cartel",
+      "body_sha256": "cb9f8a8311e0200253cddff66db0f1a562c7dd297924d91d656d9386966bd14f"
+    },
+    {
+      "search_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
+      "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "search_time": "2026-12-09T16:36:20.738025+09:00",
+      "published_at": "2026-12-09T15:57:06+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
+      "body_chars": 2329,
+      "reason": "outside_period",
+      "body_sha256": "bfae29457abd98824290b1bf9dc38d7ae1c5ae9b4af1c36e13c2b38c0c38288a"
+    },
+    {
+      "search_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091417038550634",
       "title": "석화업계, 산단 사업재편 연내 마감시한 못 지키면 특별법 특례ㆍ금융 패키지 ‘그림의 떡’",
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091417038550634",
+      "original_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091417038550634",
+      "search_time": "2026-12-10T06:36:25.216191+09:00",
       "published_at": "2026-12-10T05:20:18+09:00",
       "verified": false,
       "time_evidence": "원문 최초 등록·입력 2026-12-10 05:20:18",
-      "verification_reason": "원문 본문 또는 최초시각 미확인"
+      "body_chars": 0,
+      "reason": "outside_period"
     },
     {
+      "search_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
+      "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "search_time": "2026-12-09T16:36:25.216736+09:00",
+      "published_at": "2026-12-09T15:57:06+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
+      "body_chars": 2329,
+      "reason": "outside_period",
+      "body_sha256": "bfae29457abd98824290b1bf9dc38d7ae1c5ae9b4af1c36e13c2b38c0c38288a"
+    },
+    {
+      "search_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612080938482920360",
       "title": "[저가 투찰 해법, 해외는] ② 中도 출혈경쟁에 제동…최저가낙찰제 손질",
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612080938482920360",
+      "original_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612080938482920360",
+      "search_time": "2026-12-09T12:36:25.217207+09:00",
       "published_at": "2026-12-09T11:40:24+09:00",
       "verified": false,
       "time_evidence": "원문 최초 등록·입력 2026-12-09 11:40:24",
-      "verification_reason": "원문 본문 또는 최초시각 미확인"
+      "body_chars": 0,
+      "reason": "outside_period_and_irrelevant_construction_bidding"
+    },
+    {
+      "search_url": "http://v.daum.net/v/20261210054005033",
+      "title": "석화업계, 산단 사업재편 연내 마감시한 못 지키면 특별법 특례ㆍ금융 패키지 ‘그림의 떡’",
+      "original_url": "https://v.daum.net/v/20261210054005033",
+      "search_time": "",
+      "published_at": "2026-12-10T05:40:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 10. 05:40",
+      "body_chars": 2201,
+      "reason": "duplicate_portal_reprint_of_dnews_original",
+      "body_sha256": "faf1e0d0d2666487fd0db60e3ae715f9c452e0dd58cc3ed6c78e2c4eb3de8f2c"
+    },
+    {
+      "search_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
+      "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "search_time": "2026-12-09T16:36:35.311405+09:00",
+      "published_at": "2026-12-09T15:57:06+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
+      "body_chars": 2329,
+      "reason": "outside_period",
+      "body_sha256": "bfae29457abd98824290b1bf9dc38d7ae1c5ae9b4af1c36e13c2b38c0c38288a"
+    },
+    {
+      "search_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
+      "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "search_time": "2026-12-09T16:36:37.546173+09:00",
+      "published_at": "2026-12-09T15:57:06+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
+      "body_chars": 2329,
+      "reason": "outside_period",
+      "body_sha256": "bfae29457abd98824290b1bf9dc38d7ae1c5ae9b4af1c36e13c2b38c0c38288a"
+    },
+    {
+      "search_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086080",
+      "title": "[한국철강 리스크] 담합 손배소에 대표소송… 상장폐지 추진 중 정정명령",
+      "original_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086080",
+      "search_time": "2026-12-09T14:36:42.204641+09:00",
+      "published_at": "2026-12-09T14:04:25+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-09T14:04:25+09:00",
+      "body_chars": 5996,
+      "reason": "outside_period_and_irrelevant_steel_cartel",
+      "body_sha256": "cb9f8a8311e0200253cddff66db0f1a562c7dd297924d91d656d9386966bd14f"
+    },
+    {
+      "search_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
+      "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "search_time": "2026-12-09T16:36:44.336994+09:00",
+      "published_at": "2026-12-09T15:57:06+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
+      "body_chars": 2329,
+      "reason": "outside_period",
+      "body_sha256": "bfae29457abd98824290b1bf9dc38d7ae1c5ae9b4af1c36e13c2b38c0c38288a"
+    },
+    {
+      "search_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
+      "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "search_time": "2026-12-09T16:36:46.531127+09:00",
+      "published_at": "2026-12-09T15:57:06+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
+      "body_chars": 2329,
+      "reason": "outside_period",
+      "body_sha256": "bfae29457abd98824290b1bf9dc38d7ae1c5ae9b4af1c36e13c2b38c0c38288a"
+    },
+    {
+      "search_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
+      "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "search_time": "2026-12-09T16:36:48.665310+09:00",
+      "published_at": "2026-12-09T15:57:06+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
+      "body_chars": 2329,
+      "reason": "outside_period",
+      "body_sha256": "bfae29457abd98824290b1bf9dc38d7ae1c5ae9b4af1c36e13c2b38c0c38288a"
     }
   ],
   "articles": [],
-  "summary": "수집 기사 0건, 발행사 본문·최초시각 확인 0건, 미확인 0건 구분",
+  "summary": "원수집 검색결과 17건의 발행사 최초시각 대조 후 12월 9일 17:00~24:00에 수록할 적격 기사 없음 확인; 검색 노출 한계 별도 기록",
   "editorial_audit": {
-    "method": "automated-source-audit",
+    "method": "agent-all-raw-candidate-original-source-review",
     "raw_result_count": 17,
+    "unique_search_urls": 6,
     "exclusions": [
       {
-        "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669745",
+        "search_url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669745",
         "title": "[크레딧뷰어] CJ제일제당, ‘AA’ 방어 시험대",
-        "reason": "outside_period"
+        "original_url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669745",
+        "search_time": "2026-12-10T04:36:16.497246+09:00",
+        "published_at": "2026-12-10T04:16:00+09:00",
+        "verified": true,
+        "time_evidence": "원문 최초 등록·입력 2026.12.10 04:16",
+        "body_chars": 5555,
+        "reason": "outside_period",
+        "body_sha256": "fcb099703d7696d290f3ea1176fd0981503ce49cb204418bab150c50ea646d67"
       },
       {
-        "url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+        "search_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
         "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
-        "reason": "outside_period"
+        "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+        "search_time": "2026-12-09T16:36:16.497822+09:00",
+        "published_at": "2026-12-09T15:57:06+09:00",
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
+        "body_chars": 2329,
+        "reason": "outside_period",
+        "body_sha256": "bfae29457abd98824290b1bf9dc38d7ae1c5ae9b4af1c36e13c2b38c0c38288a"
       },
       {
-        "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086080",
+        "search_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086080",
         "title": "[한국철강 리스크] 담합 손배소에 대표소송… 상장폐지 추진 중 정정명령",
-        "reason": "outside_period"
+        "original_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086080",
+        "search_time": "2026-12-09T14:36:16.498358+09:00",
+        "published_at": "2026-12-09T14:04:25+09:00",
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-09T14:04:25+09:00",
+        "body_chars": 5996,
+        "reason": "outside_period_and_irrelevant_steel_cartel",
+        "body_sha256": "cb9f8a8311e0200253cddff66db0f1a562c7dd297924d91d656d9386966bd14f"
       },
       {
-        "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091417038550634",
+        "search_url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669745",
+        "title": "[크레딧뷰어] CJ제일제당, ‘AA’ 방어 시험대",
+        "original_url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669745",
+        "search_time": "2026-12-10T04:36:18.661847+09:00",
+        "published_at": "2026-12-10T04:16:00+09:00",
+        "verified": true,
+        "time_evidence": "원문 최초 등록·입력 2026.12.10 04:16",
+        "body_chars": 5555,
+        "reason": "outside_period",
+        "body_sha256": "fcb099703d7696d290f3ea1176fd0981503ce49cb204418bab150c50ea646d67"
+      },
+      {
+        "search_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+        "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
+        "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+        "search_time": "2026-12-09T16:36:18.662379+09:00",
+        "published_at": "2026-12-09T15:57:06+09:00",
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
+        "body_chars": 2329,
+        "reason": "outside_period",
+        "body_sha256": "bfae29457abd98824290b1bf9dc38d7ae1c5ae9b4af1c36e13c2b38c0c38288a"
+      },
+      {
+        "search_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086080",
+        "title": "[한국철강 리스크] 담합 손배소에 대표소송… 상장폐지 추진 중 정정명령",
+        "original_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086080",
+        "search_time": "2026-12-09T14:36:18.662933+09:00",
+        "published_at": "2026-12-09T14:04:25+09:00",
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-09T14:04:25+09:00",
+        "body_chars": 5996,
+        "reason": "outside_period_and_irrelevant_steel_cartel",
+        "body_sha256": "cb9f8a8311e0200253cddff66db0f1a562c7dd297924d91d656d9386966bd14f"
+      },
+      {
+        "search_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+        "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
+        "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+        "search_time": "2026-12-09T16:36:20.738025+09:00",
+        "published_at": "2026-12-09T15:57:06+09:00",
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
+        "body_chars": 2329,
+        "reason": "outside_period",
+        "body_sha256": "bfae29457abd98824290b1bf9dc38d7ae1c5ae9b4af1c36e13c2b38c0c38288a"
+      },
+      {
+        "search_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091417038550634",
         "title": "석화업계, 산단 사업재편 연내 마감시한 못 지키면 특별법 특례ㆍ금융 패키지 ‘그림의 떡’",
+        "original_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091417038550634",
+        "search_time": "2026-12-10T06:36:25.216191+09:00",
+        "published_at": "2026-12-10T05:20:18+09:00",
+        "verified": false,
+        "time_evidence": "원문 최초 등록·입력 2026-12-10 05:20:18",
+        "body_chars": 0,
         "reason": "outside_period"
       },
       {
-        "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612080938482920360",
+        "search_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+        "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
+        "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+        "search_time": "2026-12-09T16:36:25.216736+09:00",
+        "published_at": "2026-12-09T15:57:06+09:00",
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
+        "body_chars": 2329,
+        "reason": "outside_period",
+        "body_sha256": "bfae29457abd98824290b1bf9dc38d7ae1c5ae9b4af1c36e13c2b38c0c38288a"
+      },
+      {
+        "search_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612080938482920360",
         "title": "[저가 투찰 해법, 해외는] ② 中도 출혈경쟁에 제동…최저가낙찰제 손질",
-        "reason": "outside_period"
+        "original_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612080938482920360",
+        "search_time": "2026-12-09T12:36:25.217207+09:00",
+        "published_at": "2026-12-09T11:40:24+09:00",
+        "verified": false,
+        "time_evidence": "원문 최초 등록·입력 2026-12-09 11:40:24",
+        "body_chars": 0,
+        "reason": "outside_period_and_irrelevant_construction_bidding"
+      },
+      {
+        "search_url": "http://v.daum.net/v/20261210054005033",
+        "title": "석화업계, 산단 사업재편 연내 마감시한 못 지키면 특별법 특례ㆍ금융 패키지 ‘그림의 떡’",
+        "original_url": "https://v.daum.net/v/20261210054005033",
+        "search_time": "",
+        "published_at": "2026-12-10T05:40:00+09:00",
+        "verified": false,
+        "time_evidence": "포털 본문 최초 입력 2026. 12. 10. 05:40",
+        "body_chars": 2201,
+        "reason": "duplicate_portal_reprint_of_dnews_original",
+        "body_sha256": "faf1e0d0d2666487fd0db60e3ae715f9c452e0dd58cc3ed6c78e2c4eb3de8f2c"
+      },
+      {
+        "search_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+        "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
+        "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+        "search_time": "2026-12-09T16:36:35.311405+09:00",
+        "published_at": "2026-12-09T15:57:06+09:00",
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
+        "body_chars": 2329,
+        "reason": "outside_period",
+        "body_sha256": "bfae29457abd98824290b1bf9dc38d7ae1c5ae9b4af1c36e13c2b38c0c38288a"
+      },
+      {
+        "search_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+        "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
+        "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+        "search_time": "2026-12-09T16:36:37.546173+09:00",
+        "published_at": "2026-12-09T15:57:06+09:00",
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
+        "body_chars": 2329,
+        "reason": "outside_period",
+        "body_sha256": "bfae29457abd98824290b1bf9dc38d7ae1c5ae9b4af1c36e13c2b38c0c38288a"
+      },
+      {
+        "search_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086080",
+        "title": "[한국철강 리스크] 담합 손배소에 대표소송… 상장폐지 추진 중 정정명령",
+        "original_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086080",
+        "search_time": "2026-12-09T14:36:42.204641+09:00",
+        "published_at": "2026-12-09T14:04:25+09:00",
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-09T14:04:25+09:00",
+        "body_chars": 5996,
+        "reason": "outside_period_and_irrelevant_steel_cartel",
+        "body_sha256": "cb9f8a8311e0200253cddff66db0f1a562c7dd297924d91d656d9386966bd14f"
+      },
+      {
+        "search_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+        "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
+        "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+        "search_time": "2026-12-09T16:36:44.336994+09:00",
+        "published_at": "2026-12-09T15:57:06+09:00",
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
+        "body_chars": 2329,
+        "reason": "outside_period",
+        "body_sha256": "bfae29457abd98824290b1bf9dc38d7ae1c5ae9b4af1c36e13c2b38c0c38288a"
+      },
+      {
+        "search_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+        "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
+        "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+        "search_time": "2026-12-09T16:36:46.531127+09:00",
+        "published_at": "2026-12-09T15:57:06+09:00",
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
+        "body_chars": 2329,
+        "reason": "outside_period",
+        "body_sha256": "bfae29457abd98824290b1bf9dc38d7ae1c5ae9b4af1c36e13c2b38c0c38288a"
+      },
+      {
+        "search_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+        "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
+        "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+        "search_time": "2026-12-09T16:36:48.665310+09:00",
+        "published_at": "2026-12-09T15:57:06+09:00",
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
+        "body_chars": 2329,
+        "reason": "outside_period",
+        "body_sha256": "bfae29457abd98824290b1bf9dc38d7ae1c5ae9b4af1c36e13c2b38c0c38288a"
       }
     ],
     "collection_warnings": [
@@ -140,7 +480,8 @@
       }
     ],
     "limitations": [
-      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+      "네이버 공개 검색 첫 화면 한계; 원수집 17건과 고유 URL 6개를 구분하여 보존. 타 매체 동일 사건 보도를 병합하지 않음.",
+      "대한경제 발행사 최초 입력시각은 확인했으나 발행사 본문 추출 실패, 전재 본문만 대조하여 verified=false 유지."
     ]
   }
 }
