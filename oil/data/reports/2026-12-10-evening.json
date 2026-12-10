@@ -23,18 +23,18 @@
     "공정거래위원회 정유사 담합"
   ],
   "total_raw_count": 3,
-  "total_enriched_input_count": 2,
-  "total_in_period_unique_count": 0,
-  "total_unknown_time_count": 0,
-  "total_outside_period_count": 2,
-  "total_deduped_count": 0,
-  "total_ok_count": 0,
-  "total_review_count": 0,
-  "total_excluded_count": 0,
+  "total_enriched_input_count": 51,
+  "total_in_period_unique_count": 32,
+  "total_unknown_time_count": 3,
+  "total_outside_period_count": 1,
+  "total_deduped_count": 32,
+  "total_ok_count": 9,
+  "total_review_count": 23,
+  "total_excluded_count": 7,
   "grade_counts": {
-    "A": 0,
-    "B": 0,
-    "C": 0
+    "A": 10,
+    "B": 5,
+    "C": 17
   },
   "portal_counts": {
     "naver": 3,
@@ -56,52 +56,756 @@
   "telegram_alert_log": [],
   "source_review": [
     {
-      "title": "[크레딧뷰어] CJ제일제당, ‘AA’ 방어 시험대",
-      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669745",
-      "published_at": "2026-12-10T04:16:00+09:00",
-      "verified": false,
-      "time_evidence": "원문 최초 등록·입력 2026.12.10 04:16",
-      "verification_reason": "원문 본문 또는 최초시각 미확인"
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FYUl4NV8tYlJjRjdmRmR3bUVEekIxaUd2b2llcnpjLWxUYTdzZnl6WHg2T25Nd3AyNC1WQ3IzTTFVMGp1Zkd1RTNmeFVaNllIQ3B0VzhhVXlwcjFmdjZTQ3hZQjZpWWtURGRzWjV2V0M?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "Google News",
+      "reason": "시간대 밖",
+      "evidence": {
+        "title": "Google News",
+        "source": "연합인포맥스",
+        "published_at": "",
+        "verified": false,
+        "published_at_basis": "portal_article",
+        "time_evidence": "원문 최초시각 확인 실패",
+        "body_available": false
+      }
     },
     {
-      "title": "석화업계, 산단 사업재편 연내 마감시한 못 지키면 특별법 특례ㆍ금융 패키지 ‘그림의 떡’",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LZmVrWFhoOXNJQlc1b0ZROVZqbnFaZlUtTGZqM1NySU9QdzVIRXZFMkJUYTBEOTJoLUJmSUU3VkE1M2NJUHptUDRwM1BwUkN0dHROTm9WRmFRWUdaUjBTRw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "Google News",
+      "reason": "시간대 밖",
+      "evidence": {
+        "title": "Google News",
+        "source": "아시아경제",
+        "published_at": "",
+        "verified": false,
+        "published_at_basis": "portal_article",
+        "time_evidence": "원문 최초시각 확인 실패",
+        "body_available": false
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb3c1OVJ0U2FMel9wc3lxSEFuQ0hBQ0FFZXdmbjRvWjZWVERQRWctdWVuSjJhUlpFZElETXp0R0JYR2dzR29Hcmt1RlFBaTI1ZmNhdDd5Q3VNTEpCNTdmRVBnTFlQbVgwckpKZHJheTFmZ0pHeDA0ZFZDVVVZeHJyeA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "title": "Google News",
+      "reason": "시간대 밖",
+      "evidence": {
+        "title": "Google News",
+        "source": "이데일리",
+        "published_at": "",
+        "verified": false,
+        "published_at_basis": "portal_article",
+        "time_evidence": "원문 최초시각 확인 실패",
+        "body_available": false
+      }
+    },
+    {
+      "url": "https://kpenews.com/View.aspx?No=4351528",
+      "title": "SK이노베이션, 재무 개선·수출 확대..SK인천석유화학 지분 절반 비톨 매각 - 한국정경신문",
+      "reason": "시간대 밖",
+      "evidence": {
+        "title": "SK이노베이션, 재무 개선·수출 확대..SK인천석유화학 지분 절반 비톨 매각 - 한국정경신문",
+        "source": "한국정경신문",
+        "published_at": "2026-12-10T17:29:47+09:00",
+        "verified": false,
+        "published_at_basis": "original_article",
+        "time_evidence": "원문 published_time Thu, 10 Dec 2026 08:29:47 GMT",
+        "body_available": false
+      }
+    },
+    {
+      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669745",
+      "title": "[크레딧뷰어] CJ제일제당, 'AA' 방어 시험대",
+      "reason": "원수집 후보: Morning 시간대 밖; 식품기업 담합 기사는 유가 직접 관련성 부족",
+      "search_time": "2026-12-10T05:02:55.543373+09:00"
+    },
+    {
+      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669745",
+      "title": "[크레딧뷰어] CJ제일제당, 'AA' 방어 시험대",
+      "reason": "원수집 후보: Morning 시간대 밖; 식품기업 담합 기사는 유가 직접 관련성 부족",
+      "search_time": "2026-12-10T05:02:58.263609+09:00"
+    },
+    {
       "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091417038550634",
-      "published_at": "2026-12-10T05:20:18+09:00",
-      "verified": false,
-      "time_evidence": "원문 최초 등록·입력 2026-12-10 05:20:18",
-      "verification_reason": "원문 본문 또는 최초시각 미확인"
+      "title": "석화업계, 산단 사업재편 연내 마감시한 못 지키면 특별법 특례ㆍ금융 ...",
+      "reason": "원수집 후보: Morning 시간대 밖; 식품기업 담합 기사는 유가 직접 관련성 부족",
+      "search_time": "2026-12-10T06:03:05.477856+09:00"
     }
   ],
-  "articles": [],
-  "summary": "수집 기사 0건, 발행사 본문·최초시각 확인 0건, 미확인 0건 구분",
-  "editorial_audit": {
-    "method": "automated-source-audit",
-    "raw_result_count": 3,
-    "exclusions": [
-      {
-        "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669745",
-        "title": "[크레딧뷰어] CJ제일제당, ‘AA’ 방어 시험대",
-        "reason": "outside_period"
-      },
-      {
-        "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091417038550634",
-        "title": "석화업계, 산단 사업재편 연내 마감시한 못 지키면 특별법 특례ㆍ금융 패키지 ‘그림의 떡’",
-        "reason": "outside_period"
-      }
-    ],
-    "collection_warnings": [
-      {
-        "level": "warning",
-        "portal": "naver",
-        "query": "전체 검색",
-        "message": "public search coverage limit",
-        "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
-        "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
-        "created_at": "2026-12-10T17:02:54.437273+09:00"
-      }
-    ],
-    "limitations": [
-      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
-    ]
-  }
+  "articles": [
+    {
+      "title": "중국에 경유 트럭이 사라진다...전기차가 급속 대체",
+      "url": "https://v.daum.net/v/20261210162524997",
+      "source": "아주경제",
+      "published_at": "2026-12-10T16:25:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 10. 16:25; 포털 전재 본문·게시시각만 확인, 발행사 원문·최초시각 검증 미완료",
+      "summary": "중국에 경유 트럭이 사라진다...전기차가 급속 대체",
+      "source_body_sha256": "c99c5bc830dcf78b3a97fff00d3f82252e8a86548b4a087bdec5bdb065c1e639",
+      "grade": "B",
+      "source_normalized": "아주경제",
+      "canonical_url": "https://v.daum.net/v/20261210162524997",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "5da7b06e19213c9c"
+    },
+    {
+      "title": "SK이노베이션, 정유·석화 대표 겸임 체제…미래 에너지에 집중",
+      "url": "https://v.daum.net/v/20261210161821534",
+      "source": "한국금융",
+      "published_at": "2026-12-10T16:18:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 10. 16:18; 포털 전재 본문·게시시각만 확인, 발행사 원문·최초시각 검증 미완료",
+      "summary": "SK이노베이션, 정유·석화 대표 겸임 체제…미래 에너지에 집중",
+      "source_body_sha256": "735c3660f8a75417eeaaa345c4bde4b82bc790543cfa2529f0b893678c33600d",
+      "grade": "C",
+      "source_normalized": "한국금융",
+      "canonical_url": "https://v.daum.net/v/20261210161821534",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "371a57473c30fe65"
+    },
+    {
+      "title": "유가 80달러대로 ‘뚝’⋯ 9개월 묶인 석유 최고가격제 풀리나",
+      "url": "https://v.daum.net/v/20261210161455358",
+      "source": "브릿지경제",
+      "published_at": "2026-12-10T16:14:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 10. 16:14; 포털 전재 본문·게시시각만 확인, 발행사 원문·최초시각 검증 미완료",
+      "summary": "유가 80달러대로 ‘뚝’⋯ 9개월 묶인 석유 최고가격제 풀리나",
+      "source_body_sha256": "08630a61f15f4b60150452baa296a045cafec8336c3e836b0d95ac61a235ebd7",
+      "grade": "C",
+      "source_normalized": "브릿지경제",
+      "canonical_url": "https://v.daum.net/v/20261210161455358",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "abb806395cbb5183"
+    },
+    {
+      "title": "경유 공급 부족에 수출 프리미엄 상승…GS칼텍스·SK이노 수혜 기대",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004367",
+      "source": "아시아투데이",
+      "published_at": "2026-12-10T16:02:07+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-10T16:02:07+09:00",
+      "summary": "경유 공급 부족에 수출 프리미엄 상승…GS칼텍스·SK이노 수혜 기대",
+      "source_body_sha256": "a79b577f19f85b527d5f4116727c80a1034978486ad639331c7ae7aac4965540",
+      "grade": "B",
+      "source_normalized": "아시아투데이",
+      "canonical_url": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004367",
+      "published_at_status": "known",
+      "quality_status": "ok",
+      "status_label": "정상",
+      "status_reason": "발행사 본문·최초시각 확인",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "13e689bbc528f061"
+    },
+    {
+      "title": "[기고]극약처방은 짧을수록 좋다—석유 최고가격제, 이제 출구를 논할 때",
+      "url": "https://www.etnews.com/20261210000139",
+      "source": "전자신문",
+      "published_at": "2026-12-10T16:00:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-10T16:00:00+09:00",
+      "summary": "[기고]극약처방은 짧을수록 좋다—석유 최고가격제, 이제 출구를 논할 때",
+      "source_body_sha256": "8c217c7fe28baa5d081bdb6ecbb72d3dac6251f4fc1d9c3df4365e15fbbf959a",
+      "grade": "A",
+      "source_normalized": "전자신문",
+      "canonical_url": "https://www.etnews.com/20261210000139",
+      "published_at_status": "known",
+      "quality_status": "ok",
+      "status_label": "정상",
+      "status_reason": "발행사 본문·최초시각 확인",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "d3cbcb1fb1e0fd33"
+    },
+    {
+      "title": "해 넘기는 최고가격제…정유업계, 기댈 곳은 ‘항공유’",
+      "url": "https://v.daum.net/v/20261210155151184",
+      "source": "뉴스토마토",
+      "published_at": "2026-12-10T15:51:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 10. 15:51; 포털 전재 본문·게시시각만 확인, 발행사 원문·최초시각 검증 미완료",
+      "summary": "해 넘기는 최고가격제…정유업계, 기댈 곳은 ‘항공유’",
+      "source_body_sha256": "209c26dfc5a57b2abc33c381a4a41e97baf4f64dfa81adce80ffdd38974647cd",
+      "grade": "B",
+      "source_normalized": "뉴스토마토",
+      "canonical_url": "https://v.daum.net/v/20261210155151184",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "2e81f6e88b7f8283"
+    },
+    {
+      "title": "국제유가 내리는데 석유 최고가격제 해 넘기나 - 매일일보",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2029588",
+      "source": "매일일보",
+      "published_at": "2026-12-10T15:38:49+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-10T15:38:49+09:00",
+      "summary": "국제유가 내리는데 석유 최고가격제 해 넘기나 - 매일일보",
+      "source_body_sha256": "ef0fb04e6d6421ad5e518f159549f9a2b0b9aacda67e502bafe44be7622f743d",
+      "grade": "C",
+      "source_normalized": "매일일보",
+      "canonical_url": "https://www.m-i.kr/news/articleView.html?idxno=2029588",
+      "published_at_status": "known",
+      "quality_status": "ok",
+      "status_label": "정상",
+      "status_reason": "발행사 본문·최초시각 확인",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "f09c94ca954c1f0f"
+    },
+    {
+      "title": "13차 석유 최고가격제 발표 앞두고",
+      "url": "https://v.daum.net/v/20261210145506032",
+      "source": "뉴시스",
+      "published_at": "2026-12-10T14:55:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 10. 14:55; 포털 전재 본문·게시시각만 확인, 발행사 원문·최초시각 검증 미완료",
+      "summary": "13차 석유 최고가격제 발표 앞두고",
+      "source_body_sha256": "d5ad9004c93062e2df978873d3f5be5223e3e34b1d37afa956f16add68339d1f",
+      "grade": "A",
+      "source_normalized": "뉴시스",
+      "canonical_url": "https://v.daum.net/v/20261210145506032",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "7731678bfe6d2a40"
+    },
+    {
+      "title": "석유 최고가격제 향방은",
+      "url": "https://v.daum.net/v/20261210145445017",
+      "source": "뉴시스",
+      "published_at": "2026-12-10T14:54:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 10. 14:54; 포털 전재 본문·게시시각만 확인, 발행사 원문·최초시각 검증 미완료",
+      "summary": "석유 최고가격제 향방은",
+      "source_body_sha256": "6f33131bdd7c9c24bf74e357c6b89589d5b33b5d305178d811efc7d097a1f334",
+      "grade": "A",
+      "source_normalized": "뉴시스",
+      "canonical_url": "https://v.daum.net/v/20261210145445017",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "a7889160baf35430"
+    },
+    {
+      "title": "강동수 SK이노베이션 구조조정 첫 과제 추진에서 '전쟁' 덕 봤다, 정유 업황 호조에 인천석유화학 가치 재평가",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454183",
+      "source": "비즈니스포스트",
+      "published_at": "2026-12-10T14:40:08+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-10T14:40:08+09:00; 발행사 본문 전체 추출 실패 또는 시각 미확인",
+      "summary": "강동수 SK이노베이션 구조조정 첫 과제 추진에서 '전쟁' 덕 봤다, 정유 업황 호조에 인천석유화학 가치 재평가",
+      "source_body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "grade": "C",
+      "source_normalized": "비즈니스포스트",
+      "canonical_url": "https://www.businesspost.co.kr/BP?command=article_view&num=454183",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "af7b8b1642c3fc21"
+    },
+    {
+      "title": "정부, 오는 11일 제13차 석유 최고가격제 발표",
+      "url": "https://v.daum.net/v/20261210143345873",
+      "source": "뉴스1",
+      "published_at": "2026-12-10T14:33:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 10. 14:33; 포털 전재 본문·게시시각만 확인, 발행사 원문·최초시각 검증 미완료",
+      "summary": "정부, 오는 11일 제13차 석유 최고가격제 발표",
+      "source_body_sha256": "e3b41e2e3b929ca9a4e3b38445811f5316118490312ea4de2f534e3c72fb7111",
+      "grade": "A",
+      "source_normalized": "뉴스1",
+      "canonical_url": "https://v.daum.net/v/20261210143345873",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "3fe3d6a977d42f67"
+    },
+    {
+      "title": "제13차 석유 최고가격제, 오는 11일 고시",
+      "url": "https://v.daum.net/v/20261210143342870",
+      "source": "뉴스1",
+      "published_at": "2026-12-10T14:33:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 10. 14:33; 포털 전재 본문·게시시각만 확인, 발행사 원문·최초시각 검증 미완료",
+      "summary": "제13차 석유 최고가격제, 오는 11일 고시",
+      "source_body_sha256": "e3b41e2e3b929ca9a4e3b38445811f5316118490312ea4de2f534e3c72fb7111",
+      "grade": "A",
+      "source_normalized": "뉴스1",
+      "canonical_url": "https://v.daum.net/v/20261210143342870",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "1daac3f6e7e81965"
+    },
+    {
+      "title": "정부,11일 제13차 석유 최고가격제 고시",
+      "url": "https://v.daum.net/v/20261210143322827",
+      "source": "뉴스1",
+      "published_at": "2026-12-10T14:33:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 10. 14:33; 포털 전재 본문·게시시각만 확인, 발행사 원문·최초시각 검증 미완료",
+      "summary": "정부,11일 제13차 석유 최고가격제 고시",
+      "source_body_sha256": "e3b41e2e3b929ca9a4e3b38445811f5316118490312ea4de2f534e3c72fb7111",
+      "grade": "A",
+      "source_normalized": "뉴스1",
+      "canonical_url": "https://v.daum.net/v/20261210143322827",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "67ee33a61458ea79"
+    },
+    {
+      "title": "11일 13차 석유제품 최고가격제 발표",
+      "url": "https://v.daum.net/v/20261210143314820",
+      "source": "뉴스1",
+      "published_at": "2026-12-10T14:33:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 10. 14:33; 포털 전재 본문·게시시각만 확인, 발행사 원문·최초시각 검증 미완료",
+      "summary": "11일 13차 석유제품 최고가격제 발표",
+      "source_body_sha256": "e3b41e2e3b929ca9a4e3b38445811f5316118490312ea4de2f534e3c72fb7111",
+      "grade": "A",
+      "source_normalized": "뉴스1",
+      "canonical_url": "https://v.daum.net/v/20261210143314820",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "7f321317a625e6b7"
+    },
+    {
+      "title": "11일 제13차 석유최고가격 고시",
+      "url": "https://v.daum.net/v/20261210143303800",
+      "source": "뉴스1",
+      "published_at": "2026-12-10T14:33:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 10. 14:33; 포털 전재 본문·게시시각만 확인, 발행사 원문·최초시각 검증 미완료",
+      "summary": "11일 제13차 석유최고가격 고시",
+      "source_body_sha256": "e3b41e2e3b929ca9a4e3b38445811f5316118490312ea4de2f534e3c72fb7111",
+      "grade": "A",
+      "source_normalized": "뉴스1",
+      "canonical_url": "https://v.daum.net/v/20261210143303800",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "1ed396c56b8da4b4"
+    },
+    {
+      "title": "AMRO “韓 에너지 지원 단계적 종료해야”… 최고가격제 정상화 주문",
+      "url": "https://v.daum.net/v/20261210143203716",
+      "source": "서울경제",
+      "published_at": "2026-12-10T14:32:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 10. 14:32; 포털 전재 본문·게시시각만 확인, 발행사 원문·최초시각 검증 미완료",
+      "summary": "AMRO “韓 에너지 지원 단계적 종료해야”… 최고가격제 정상화 주문",
+      "source_body_sha256": "2c3f5b9b91c34003e10e599a6ec6840d44c201b16f97bd375f8ff8b131aca0a4",
+      "grade": "A",
+      "source_normalized": "서울경제",
+      "canonical_url": "https://v.daum.net/v/20261210143203716",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "c109e6ca2a2776b7"
+    },
+    {
+      "title": "전국 주유소 휘발유 1851원·경유 1839원...동반 하락",
+      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890241",
+      "source": "글로벌경제신문",
+      "published_at": "2026-12-10T14:08:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 최초 등록·입력 2026.12.10 14:08",
+      "summary": "전국 주유소 휘발유 1851원·경유 1839원...동반 하락",
+      "source_body_sha256": "e9e2c0eb8c42cde071dd1d69430132a8e65aca11152c6c8e18e08b9ec7512d2f",
+      "grade": "C",
+      "source_normalized": "글로벌경제신문",
+      "canonical_url": "https://www.getnews.co.kr/news/articleView.html?idxno=890241",
+      "published_at_status": "known",
+      "quality_status": "ok",
+      "status_label": "정상",
+      "status_reason": "발행사 본문·최초시각 확인",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "bcd743532d9d95d5"
+    },
+    {
+      "title": "[진단_석유화학업계 ⑥태광산업] 애경산업 편입으로 외형 확대... 영업적자 확대 속 자본 활용 적정성 쟁점 - 뉴스워커",
+      "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=518993",
+      "source": "뉴스워커",
+      "published_at": "2026-12-10T13:30:04+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-10T13:30:04+09:00",
+      "summary": "[진단_석유화학업계 ⑥태광산업] 애경산업 편입으로 외형 확대... 영업적자 확대 속 자본 활용 적정성 쟁점 - 뉴스워커",
+      "source_body_sha256": "6c9633dada77525dbed251337daff7f348b36d525060cc60a24d6c4fdba3ab1b",
+      "grade": "C",
+      "source_normalized": "뉴스워커",
+      "canonical_url": "https://www.newsworker.co.kr/news/articleView.html?idxno=518993",
+      "published_at_status": "known",
+      "quality_status": "ok",
+      "status_label": "정상",
+      "status_reason": "발행사 본문·최초시각 확인",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "5163a26507f3818a"
+    },
+    {
+      "title": "中 석유제품 소비 급감…코로나19때보다 더 가팔라",
+      "url": "https://v.daum.net/v/20261210112114261",
+      "source": "아주경제",
+      "published_at": "2026-12-10T11:21:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 10. 11:21; 포털 전재 본문·게시시각만 확인, 발행사 원문·최초시각 검증 미완료",
+      "summary": "中 석유제품 소비 급감…코로나19때보다 더 가팔라",
+      "source_body_sha256": "358d0a006b947b89fc45c84fd9619ca01aa1ee4eb83deead18cacb26d4ff650c",
+      "grade": "B",
+      "source_normalized": "아주경제",
+      "canonical_url": "https://v.daum.net/v/20261210112114261",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "c1cfe0d09e356d8d"
+    },
+    {
+      "title": "로이터 \"SK이노베이션 GS칼텍스의 경유 공급가격에 프리미엄 반영\", 물량 선점 수요 영향",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454155",
+      "source": "비즈니스포스트",
+      "published_at": "2026-12-10T11:15:57+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-10T11:15:57+09:00; 발행사 본문 전체 추출 실패 또는 시각 미확인",
+      "summary": "로이터 \"SK이노베이션 GS칼텍스의 경유 공급가격에 프리미엄 반영\", 물량 선점 수요 영향",
+      "source_body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "grade": "C",
+      "source_normalized": "비즈니스포스트",
+      "canonical_url": "https://www.businesspost.co.kr/BP?command=article_view&num=454155",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "75c4ce3154a329f8"
+    },
+    {
+      "title": "\"사우디 아람코·중국석유공사에 징벌적 탄소세를\", 뉴욕·유럽연합 글로벌 화석연료 기업들 정조준",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454157",
+      "source": "비즈니스포스트",
+      "published_at": "2026-12-10T11:06:03+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-10T11:06:03+09:00; 발행사 본문 전체 추출 실패 또는 시각 미확인",
+      "summary": "\"사우디 아람코·중국석유공사에 징벌적 탄소세를\", 뉴욕·유럽연합 글로벌 화석연료 기업들 정조준",
+      "source_body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "grade": "C",
+      "source_normalized": "비즈니스포스트",
+      "canonical_url": "https://www.businesspost.co.kr/BP?command=article_view&num=454157",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "ee41134a37ab8c69"
+    },
+    {
+      "title": "'고객 뺏길라' 역대급 할인 내건 사우디 … 중동산 원유 비중 높이는 정유업계",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050108.html",
+      "source": "뉴데일리",
+      "published_at": "2026-12-10T10:56:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026-12-10 10:56; 발행사 본문 전체 추출 실패 또는 시각 미확인",
+      "summary": "'고객 뺏길라' 역대급 할인 내건 사우디 … 중동산 원유 비중 높이는 정유업계",
+      "source_body_sha256": "7c321d85ce6b925aaa7bfb589c107807815663faeb3c4520bda7f88203cdb552",
+      "grade": "B",
+      "source_normalized": "뉴데일리",
+      "canonical_url": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050108.html",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "00a2581f9fc9ab03"
+    },
+    {
+      "title": "전남대 전남앵커사업단 여수산단 위기 해법 찾는 석유화학 캡스톤 디자인 경진대회 개최.. 순천대 'Chemlog' 팀 대상",
+      "url": "https://www.veritas-a.com/news/articleView.html?idxno=642195",
+      "source": "베리타스알파",
+      "published_at": "2026-12-10T10:18:40+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-10T10:18:40+09:00",
+      "summary": "전남대 전남앵커사업단 여수산단 위기 해법 찾는 석유화학 캡스톤 디자인 경진대회 개최.. 순천대 'Chemlog' 팀 대상",
+      "source_body_sha256": "151ac56d1daac715fa7bd63c466775dcc6f19a3207060a8b8824556c3aed81df",
+      "grade": "C",
+      "source_normalized": "베리타스알파",
+      "canonical_url": "https://www.veritas-a.com/news/articleView.html?idxno=642195",
+      "published_at_status": "known",
+      "quality_status": "ok",
+      "status_label": "정상",
+      "status_reason": "발행사 본문·최초시각 확인",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "fb3962fcd227c9b9"
+    },
+    {
+      "title": "中 올해 석유 소비량 6.5% 감소 전망…코로나 때보다 감소폭 커",
+      "url": "https://v.daum.net/v/20261210101011987",
+      "source": "연합뉴스",
+      "published_at": "2026-12-10T10:10:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 10. 10:10; 포털 전재 본문·게시시각만 확인, 발행사 원문·최초시각 검증 미완료",
+      "summary": "中 올해 석유 소비량 6.5% 감소 전망…코로나 때보다 감소폭 커",
+      "source_body_sha256": "655a261421809ff06f8dbe9f5b8f5bb9e411c929c6645b8bbb613a310356ec9e",
+      "grade": "A",
+      "source_normalized": "연합뉴스",
+      "canonical_url": "https://v.daum.net/v/20261210101011987",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "336af9a25b3a26a2"
+    },
+    {
+      "title": "석유화학 구조조정 효과 나타나나…롯데케미칼 상승 탄력",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512857",
+      "source": "핀포인트뉴스",
+      "published_at": "2026-12-10T10:06:56+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-10T10:06:56+09:00",
+      "summary": "석유화학 구조조정 효과 나타나나…롯데케미칼 상승 탄력",
+      "source_body_sha256": "635f6c00211f37986da93aaddae14f8c3a83f9fe2a0bef7fbd6b2c1bb501d541",
+      "grade": "C",
+      "source_normalized": "핀포인트뉴스",
+      "canonical_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512857",
+      "published_at_status": "known",
+      "quality_status": "ok",
+      "status_label": "정상",
+      "status_reason": "발행사 본문·최초시각 확인",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "909b7fa8a2739bbf"
+    },
+    {
+      "title": "美 원유재고 증가 등에 12월9일 국제유가 하락",
+      "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230492",
+      "source": "에너지신문",
+      "published_at": "2026-12-10T09:48:01+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-10T09:48:01+09:00",
+      "summary": "美 원유재고 증가 등에 12월9일 국제유가 하락",
+      "source_body_sha256": "7d284efb3084ac583c78b2bcdd18ab93a91de0c4bf0a1ff605be5090adbf4baf",
+      "grade": "C",
+      "source_normalized": "에너지신문",
+      "canonical_url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230492",
+      "published_at_status": "known",
+      "quality_status": "ok",
+      "status_label": "정상",
+      "status_reason": "발행사 본문·최초시각 확인",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "9ad55b231ad27bcb"
+    },
+    {
+      "title": "석유최고가격 손실, 사후 정산으로 정부 재정 소요 불확실성 키워",
+      "url": "http://www.e-platform.net/news/articleView.html?idxno=107768",
+      "source": "에너지플랫폼뉴스",
+      "published_at": "2026-12-10T09:06:24+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-10T09:06:24+09:00",
+      "summary": "석유최고가격 손실, 사후 정산으로 정부 재정 소요 불확실성 키워",
+      "source_body_sha256": "1c02a3be57a7a6c72de3da74eda2b4c4f39455affb70bbe36224cf4dcf29484e",
+      "grade": "C",
+      "source_normalized": "에너지플랫폼뉴스",
+      "canonical_url": "http://www.e-platform.net/news/articleView.html?idxno=107768",
+      "published_at_status": "known",
+      "quality_status": "ok",
+      "status_label": "정상",
+      "status_reason": "발행사 본문·최초시각 확인",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "def21b12ad7d92a1"
+    },
+    {
+      "title": "SK이노베이션 \"인천석유화학 지분 매각 결정된 바 없어\"",
+      "url": "https://v.daum.net/v/20261210084806893",
+      "source": "한스경제",
+      "published_at": "2026-12-10T08:48:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 10. 08:48; 포털 전재 본문·게시시각만 확인, 발행사 원문·최초시각 검증 미완료",
+      "summary": "SK이노베이션 \"인천석유화학 지분 매각 결정된 바 없어\"",
+      "source_body_sha256": "f827990100645c65ccaeb67fd2e4091b75a77d6d24522b5ffaccf0f1cac6d635",
+      "grade": "C",
+      "source_normalized": "한스경제",
+      "canonical_url": "https://v.daum.net/v/20261210084806893",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "aac64e16f8f166de"
+    },
+    {
+      "title": "[국제유가] 미 재고 증가에 하락…WTI 0.34%↓",
+      "url": "https://v.daum.net/v/20261210083428477",
+      "source": "신아일보",
+      "published_at": "2026-12-10T08:34:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 10. 08:34; 포털 전재 본문·게시시각만 확인, 발행사 원문·최초시각 검증 미완료",
+      "summary": "[국제유가] 미 재고 증가에 하락…WTI 0.34%↓",
+      "source_body_sha256": "38b07932018340dd209f08faa4e1a35331f411ea23ccff12cc0c0a659b3b161b",
+      "grade": "C",
+      "source_normalized": "신아일보",
+      "canonical_url": "https://v.daum.net/v/20261210083428477",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "d06e36fbba7ccfc5"
+    },
+    {
+      "title": "국제유가, 美 원유 재고 증가에 ↓…브렌트유 다시 90달러 밑으로",
+      "url": "https://v.daum.net/v/20261210082600192",
+      "source": "브릿지경제",
+      "published_at": "2026-12-10T08:26:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 10. 08:26; 포털 전재 본문·게시시각만 확인, 발행사 원문·최초시각 검증 미완료",
+      "summary": "국제유가, 美 원유 재고 증가에 ↓…브렌트유 다시 90달러 밑으로",
+      "source_body_sha256": "43df3106a3cfdde7e8961d5aed9eefa531b9f3c279179c5cca11c6c697bcaa59",
+      "grade": "C",
+      "source_normalized": "브릿지경제",
+      "canonical_url": "https://v.daum.net/v/20261210082600192",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "c4c0b00077e555ca"
+    },
+    {
+      "title": "국회입법조사처 \"석유수급 위기 장기화…최고가격제 운영기준 구체화해야\"",
+      "url": "https://www.thevaluenews.co.kr/news/view.php?idx=204212",
+      "source": "더밸류뉴스",
+      "published_at": "2026-12-10T08:25:52+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026-12-10 08:25:52; 발행사 본문 전체 추출 실패 또는 시각 미확인",
+      "summary": "국회입법조사처 \"석유수급 위기 장기화…최고가격제 운영기준 구체화해야\"",
+      "source_body_sha256": "d8d4076fe0318f98ee37e7b9ca062b39811740865bd2d1ad89f91d178441f197",
+      "grade": "C",
+      "source_normalized": "더밸류뉴스",
+      "canonical_url": "https://www.thevaluenews.co.kr/news/view.php?idx=204212",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "fb90f2fadba3273c"
+    },
+    {
+      "title": "[일일 국내 유가동향 : 2026년 12월 10일]",
+      "url": "http://www.e-platform.net/news/articleView.html?idxno=107766",
+      "source": "에너지플랫폼뉴스",
+      "published_at": "2026-12-10T08:25:52+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-10T08:25:52+09:00; 발행사 본문 전체 추출 실패 또는 시각 미확인",
+      "summary": "[일일 국내 유가동향 : 2026년 12월 10일]",
+      "source_body_sha256": "9701d41159b3da6ed793b9574b36d677f551b2026f31a13840000337f443c884",
+      "grade": "C",
+      "source_normalized": "에너지플랫폼뉴스",
+      "canonical_url": "http://www.e-platform.net/news/articleView.html?idxno=107766",
+      "published_at_status": "known",
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "발행사 본문·최초시각 검증 미완료",
+      "matched_keywords": [
+        "유가·정유·석유 관련 전수 검토"
+      ],
+      "id": "6d349b1e74ea3929"
+    }
+  ],
+  "summary": "최고가격제 13차 발표 예고·손실 정산, 정유 수출 프리미엄과 원유 수급 동향 점검; 32건 수록, 발행사 원문·최초시각 확인 9건·미확인 23건 구분",
+  "editorial_audit": "data/reviews/2026-12-10-evening.audit.json",
+  "supplemental_raw_search_result_count": 388,
+  "coverage_note": "자동 원수집 3건과 보완검색 388건을 구분하여 전체 검색 목록 보존. 동일 매체·정규화 제목만 병합하며 다른 매체 동일 사건 보도 모두 보존."
 }
