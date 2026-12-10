@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-09",
+  "slot": "evening",
+  "raw_result_count": 17,
+  "source_review": [
+    {
+      "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
+      "url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
+      "published_at": "2026-12-09T15:57:06+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00; 본문 직접 확인",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "[한국철강 리스크] 담합 손배소에 대표소송… 상장폐지 추진 중 정정명령",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086080",
+      "published_at": "2026-12-09T14:04:25+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-09T14:04:25+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "[저가 투찰 해법, 해외는] ② 中도 출혈경쟁에 제동…최저가낙찰제 손질",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612080938482920360",
+      "published_at": "2026-12-09T11:40:24+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026-12-09 11:40:24",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    }
+  ],
+  "editorial_audit": {
+    "method": "original-source-editorial-review",
+    "raw_result_count": 17,
+    "exclusions": [
+      {
+        "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086080",
+        "title": "[한국철강 리스크] 담합 손배소에 대표소송… 상장폐지 추진 중 정정명령",
+        "reason": "duplicate_or_quality_exclusion"
+      },
+      {
+        "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612080938482920360",
+        "title": "[저가 투찰 해법, 해외는] ② 中도 출혈경쟁에 제동…최저가낙찰제 손질",
+        "reason": "duplicate_or_quality_exclusion"
+      }
+    ],
+    "collection_warnings": [
+      {
+        "level": "warning",
+        "portal": "naver",
+        "query": "전체 검색",
+        "message": "public search coverage limit",
+        "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+        "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+        "created_at": "2026-12-10T08:21:59.889943+09:00"
+      }
+    ],
+    "limitations": [
+      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+    ],
+    "review_note": "원수집 17건 보존. 다른 매체 동일사건 삭제 없음. 필드뉴스 본문·최초시각 수동 재검토. 공개 검색의 페이지 제한은 유지."
+  }
+}

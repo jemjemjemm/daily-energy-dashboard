@@ -28,8 +28,8 @@
   "total_unknown_time_count": 0,
   "total_outside_period_count": 0,
   "total_deduped_count": 1,
-  "total_ok_count": 0,
-  "total_review_count": 1,
+  "total_ok_count": 1,
+  "total_review_count": 0,
   "total_excluded_count": 2,
   "grade_counts": {
     "A": 0,
@@ -69,9 +69,9 @@
       "title": "정유4사, 최고가격제 손실보전금 문제 고민…공동 대응보다 각자 해결 가닥",
       "url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
       "published_at": "2026-12-09T15:57:06+09:00",
-      "verified": false,
-      "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
-      "verification_reason": "원문 본문 또는 최초시각 미확인"
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00; 본문 직접 확인",
+      "verification_reason": "발행사 본문·최초시각 확인"
     },
     {
       "title": "[한국철강 리스크] 담합 손배소에 대표소송… 상장폐지 추진 중 정정명령",
@@ -118,9 +118,9 @@
       "duplicate_count": 1,
       "canonical_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33769",
       "published_at_basis": "original_article",
-      "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00",
-      "verified": false,
-      "verification_reason": "원문 본문 또는 최초시각 미확인",
+      "time_evidence": "원문 published_time 2026-12-09T15:57:06+09:00; 발행사 본문 및 화면 입력 2026.12.09 15:57 직접 확인",
+      "verified": true,
+      "verification_reason": "발행사 본문·최초 입력시각 직접 확인",
       "id": "9b030c9c0926e979",
       "grade": "C",
       "published_at_status": "known",
@@ -130,14 +130,14 @@
         "공정거래위원회",
         "담합"
       ],
-      "quality_status": "review",
-      "status_label": "원문 미확인",
-      "status_reason": "원문 본문 또는 최초시각 미확인"
+      "quality_status": "ok",
+      "status_label": "원문 확인",
+      "status_reason": "발행사 본문·최초시각 확인"
     }
   ],
-  "summary": "수집 기사 1건, 발행사 본문·최초시각 확인 0건, 미확인 1건 구분",
+  "summary": "정유사 손실보전 정산 대응 기사 1건 원문·최초시각 확인. 정부 확정 1조674억원과 업계 추산 약 3조6000억원 구분; 개별 대응 검토 단계로 소송 제기 확정과 구별",
   "editorial_audit": {
-    "method": "automated-source-audit",
+    "method": "original-source-editorial-review",
     "raw_result_count": 17,
     "exclusions": [
       {
@@ -164,6 +164,7 @@
     ],
     "limitations": [
       "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
-    ]
+    ],
+    "review_note": "원수집 17건 보존. 다른 매체 동일사건 삭제 없음. 필드뉴스 본문·최초시각 수동 재검토. 공개 검색의 페이지 제한은 유지."
   }
 }
