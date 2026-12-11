@@ -1,0 +1,202 @@
+{
+  "title": "F-Issue Report",
+  "subtitle": "뉴스 모니터링",
+  "base_date": "2026-12-11",
+  "slot": "evening",
+  "period_start": "2026-12-11T08:00:00+09:00",
+  "period_end": "2026-12-11T17:00:00+09:00",
+  "period_label": "2026-12-11 08:00 ~ 2026-12-11 17:00",
+  "generated_at": "2026-12-11T17:07:51.927141+09:00",
+  "keywords": [
+    "유가담합",
+    "유가 담합",
+    "정유사 담합",
+    "기름값 담합",
+    "석유 담합",
+    "휘발유 담합",
+    "경유 담합",
+    "주유소 담합",
+    "정유업계 담합",
+    "석유제품 담합",
+    "유류가격 담합",
+    "공정위 유가 담합",
+    "공정거래위원회 정유사 담합"
+  ],
+  "total_raw_count": 10,
+  "total_enriched_input_count": 3,
+  "total_in_period_unique_count": 3,
+  "total_unknown_time_count": 0,
+  "total_outside_period_count": 0,
+  "total_deduped_count": 1,
+  "total_ok_count": 0,
+  "total_review_count": 1,
+  "total_excluded_count": 2,
+  "grade_counts": {
+    "A": 0,
+    "B": 0,
+    "C": 1
+  },
+  "portal_counts": {
+    "naver": 0,
+    "daum": 10,
+    "google": 0
+  },
+  "query_counts": {
+    "기름값 담합": 1,
+    "석유 담합": 1,
+    "석유제품 담합": 1,
+    "정유사 담합": 1,
+    "주유소 담합": 1,
+    "현대오일뱅크 담합": 1
+  },
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "전체 검색",
+      "message": "naver blocked",
+      "user_message": "네이버 검색이 수집 서버에서 차단(HTTP 403)되어 검색어 17개 중 17개를 네이버에서 수집하지 못했습니다. Daum·구글 검색 결과로 보완했습니다.",
+      "technical_detail": "HTTPError: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EA%B0%80%EB%8B%B4%ED%95%A9&sort=1&pd=3&ds=2026.12.11&de=2026.12.11",
+      "created_at": "2026-12-11T17:07:49.735124+09:00",
+      "skipped_queries": [
+        "유가담합",
+        "유가 담합",
+        "정유사 담합",
+        "기름값 담합",
+        "석유 담합",
+        "휘발유 담합",
+        "경유 담합",
+        "주유소 담합",
+        "정유업계 담합",
+        "석유제품 담합",
+        "유류가격 담합",
+        "공정위 유가 담합",
+        "공정거래위원회 정유사 담합",
+        "SK에너지 담합",
+        "현대오일뱅크 담합",
+        "정유 44조",
+        "유가 짬짜미"
+      ]
+    }
+  ],
+  "telegram_alert_log": [],
+  "source_review": [
+    {
+      "title": "[청년일보] 외형 성장에도 수익성 둔화…CJ제일제당, 자산 유동화로 재무 개선 '잰걸음'",
+      "url": "https://cp.news.search.daum.net/p/185456575",
+      "published_at": "2026-12-11T08:00:02+09:00",
+      "verified": true,
+      "time_evidence": "원문 최초 등록·입력 2026.12.11 08:00:02",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "[정정 및 반론보도] < “전쟁으로 먹고사는 회사” …기름값 뛸 때 웃었다, 정기선의 HD현대는 침묵> 관련 - 더투데이",
+      "url": "https://cp.news.search.daum.net/p/185473696",
+      "published_at": "2026-12-11T12:36:59+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-11T12:36:59+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "비대면진료 시행 코앞인데…약국 현장엔 여전히 '물음표'",
+      "url": "http://v.daum.net/v/20261211121613597",
+      "published_at": "2026-12-11T12:16:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 11. 12:16",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    }
+  ],
+  "articles": [
+    {
+      "title": "[정정 및 반론보도] < “전쟁으로 먹고사는 회사” …기름값 뛸 때 웃었다, 정기선의 HD현대는 침묵> 관련 - 더투데이",
+      "url": "https://cp.news.search.daum.net/p/185473696",
+      "source": "더투데이",
+      "published_at": "2026-12-11T12:36:59+09:00",
+      "snippet": "본보는 2026년 11월 19일 위 제목의 기사에서 HD현대오일뱅크의 석유제품 가격 담합 혐의를 보도하며 정유사 직원 간 대화 내용을 HD현대 및 HD현대 최고 경영진과 결부시켜 보도하였습니다. 그러나 사실확인 결과, 기사에서 인용한 “전쟁으로 먹고사는 회사”라는...",
+      "collected_at": "2026-12-11T17:07:17.846213+09:00",
+      "normalized_title": "[정정 및 반론보도] < “전쟁으로 먹고사는 회사” …기름값 뛸 때 웃었다, 정기선의 HD현대는 침묵> 관련 - 더투데이",
+      "source_normalized": "더투데이",
+      "duplicate_key": "더투데이::[정정 및 반론보도] < “전쟁으로 먹고사는 회사” …기름값 뛸 때 웃었다, 정기선의 hd현대는 침묵> 관련 - 더투데이",
+      "portals": [
+        "daum"
+      ],
+      "queries": [
+        "기름값 담합",
+        "석유 담합",
+        "석유제품 담합",
+        "정유사 담합",
+        "주유소 담합",
+        "현대오일뱅크 담합"
+      ],
+      "duplicate_count": 0,
+      "canonical_url": "https://cp.news.search.daum.net/p/185473696",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 published_time 2026-12-11T12:36:59+09:00",
+      "verified": false,
+      "verification_reason": "원문 본문 또는 최초시각 미확인",
+      "id": "280e5167b2da6a3f",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "석유",
+        "정유사",
+        "기름값",
+        "석유제품",
+        "담합"
+      ],
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "원문 본문 또는 최초시각 미확인"
+    }
+  ],
+  "summary": "수집 기사 1건, 발행사 본문·최초시각 확인 0건, 미확인 1건 구분",
+  "editorial_audit": {
+    "method": "automated-source-audit",
+    "raw_result_count": 10,
+    "exclusions": [
+      {
+        "url": "https://cp.news.search.daum.net/p/185456575",
+        "title": "[청년일보] 외형 성장에도 수익성 둔화…CJ제일제당, 자산 유동화로 재무 개선 '잰걸음'",
+        "reason": "duplicate_or_quality_exclusion"
+      },
+      {
+        "url": "http://v.daum.net/v/20261211121613597",
+        "title": "비대면진료 시행 코앞인데…약국 현장엔 여전히 '물음표'",
+        "reason": "duplicate_or_quality_exclusion"
+      }
+    ],
+    "collection_warnings": [
+      {
+        "level": "warning",
+        "portal": "naver",
+        "query": "전체 검색",
+        "message": "naver blocked",
+        "user_message": "네이버 검색이 수집 서버에서 차단(HTTP 403)되어 검색어 17개 중 17개를 네이버에서 수집하지 못했습니다. Daum·구글 검색 결과로 보완했습니다.",
+        "technical_detail": "HTTPError: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EA%B0%80%EB%8B%B4%ED%95%A9&sort=1&pd=3&ds=2026.12.11&de=2026.12.11",
+        "created_at": "2026-12-11T17:07:49.735124+09:00",
+        "skipped_queries": [
+          "유가담합",
+          "유가 담합",
+          "정유사 담합",
+          "기름값 담합",
+          "석유 담합",
+          "휘발유 담합",
+          "경유 담합",
+          "주유소 담합",
+          "정유업계 담합",
+          "석유제품 담합",
+          "유류가격 담합",
+          "공정위 유가 담합",
+          "공정거래위원회 정유사 담합",
+          "SK에너지 담합",
+          "현대오일뱅크 담합",
+          "정유 44조",
+          "유가 짬짜미"
+        ]
+      }
+    ],
+    "limitations": [
+      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+    ]
+  }
+}

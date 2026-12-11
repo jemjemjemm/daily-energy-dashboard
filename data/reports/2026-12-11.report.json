@@ -5,7 +5,7 @@
     "display_date": "2026년 12월 11일 (금)",
     "previous_day_label": "12/10",
     "today_label": "12/11",
-    "generated_at": "2026-12-11 08:32 KST",
+    "generated_at": "2026-12-11 17:06 KST",
     "review_status": "초안",
     "report_version": "draft-from-safetimes-v2.0",
     "header_title": "Daily Issue Report",
@@ -22,6 +22,10 @@
     {
       "type": "news_trend",
       "text": "(Morning) △중동 유조선 피격 우려와 공급과잉 부담 속 브렌트유 상승·WTI 하락 △여수 석화 4사 사업재편 총괄계약 의결과 통합법인·5450억원 부채상환 추진 △윤성만 교수, 최고가격제·수출제한 종료 검토와 신속한 손실 정산 제언"
+    },
+    {
+      "type": "news_trend_afternoon",
+      "text": "(Evening) △제13차 석유 최고가격제 발표일인 11일 서울 서초구 만남의광장 주유소에서 시민들이 주유하고 있음 △5개월 넘게 동결된 석유제품 최고가격이 인하될지 관심이 쏠리고 있음 △가까운 GS칼텍스 주유소에서도 주변 최저가 혜택과 추가 할인을 받을 수 있다는 점을 직관적으로 전달하기 위해 제작"
     }
   ],
   "prices": {
@@ -1556,7 +1560,8 @@
       "일정은 자동 추출 결과이므로 시간·기관·일정명 확인 필요.",
       "가격 추이 그래프는 기준일 전일 기준 과거 2개월(10/10~12/10)만 표시하며, 전체 장기 데이터는 history.json에 보유합니다.",
       "값이 0인 가격은 그래프 이력에서 제외했습니다.",
-      "과거 날짜에 일별 가격 JSON이 없더라도 history.json에서 가격 카드와 그래프를 생성합니다."
+      "과거 날짜에 일별 가격 JSON이 없더라도 history.json에서 가격 카드와 그래프를 생성합니다.",
+      "일정은 자동 추출 결과이므로 시간·기관·일정명 확인 필요."
     ],
     "sources": [
       {
@@ -1672,6 +1677,87 @@
       "merged_at": "2026-12-11 08:32:30 KST",
       "merge_script": "merge_prices_into_report.py v1.4",
       "needs_review": true
+    },
+    "news_afternoon": {
+      "source_file": "data/news/2026-12-11.evening.json",
+      "article_count": 3,
+      "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
+      "status": "updated",
+      "needs_review": true,
+      "report_slot": "evening"
     }
+  },
+  "news_trend_afternoon": {
+    "summary": "△제13차 석유 최고가격제 발표일인 11일 서울 서초구 만남의광장 주유소에서 시민들이 주유하고 있음 △5개월 넘게 동결된 석유제품 최고가격이 인하될지 관심이 쏠리고 있음 △가까운 GS칼텍스 주유소에서도 주변 최저가 혜택과 추가 할인을 받을 수 있다는 점을 직관적으로 전달하기 위해 제작",
+    "trend_paragraphs": [
+      "연합뉴스는 제13차 석유 최고가격제 발표일인 11일 서울 서초구 만남의광장 주유소에서 시민들이 주유하고 있다.",
+      "아시아경제는 5개월 넘게 동결된 석유제품 최고가격이 인하될지 관심이 쏠리고 있다.",
+      "한국일보는 가까운 GS칼텍스 주유소에서도 주변 최저가 혜택과 추가 할인을 받을 수 있다는 점을 직관적으로 전달하기 위해 제작됐음."
+    ],
+    "articles": [
+      {
+        "title": "내년에도 석유 최고가격제 지속될까?",
+        "press": "연합뉴스",
+        "press_grade": "A",
+        "url": "https://v.daum.net/v/20261211144240695",
+        "summary": "제13차 석유 최고가격제 발표일인 11일 서울 서초구 만남의광장 주유소에서 시민들이 주유하고 있다",
+        "snippet": "연합뉴스 2시간 전 다음뉴스 내년에도 석유 최고가격제 지속될까? (서울=연합뉴스) 김주형 기자 = 제13차 석유 최고가격제 발표일인 11일 서울 서초구 만남의광장 주유소 에서 시민들이 주유하고 있다. 정부는 전쟁 등의 영향으로 오른 국내 기름값을 잡기 위해 지난 3월부터 석유 최고가격제를 시행했다. 13차 최고가격은 국제유가...",
+        "published_at_kst": "",
+        "industry_relevance": 4,
+        "score": 13,
+        "score_breakdown": {
+          "keyword": 5,
+          "title_importance": 4,
+          "press": 3,
+          "originality": 1,
+          "duplicate_or_low_quality": 0
+        },
+        "summary_basis": "article_body_extract",
+        "article_content_chars": 220
+      },
+      {
+        "title": "5개월 넘게 묶인 석유최고가, 13차에서 풀리나…두바이유 80달러대 '인하 카드' 부상",
+        "press": "아시아경제",
+        "press_grade": "A",
+        "url": "https://v.daum.net/v/20261211123704962",
+        "summary": "5개월 넘게 동결된 석유제품 최고가격이 인하될지 관심이 쏠리고 있다",
+        "snippet": "아시아경제 PICK 4시간 전 다음뉴스 5개월 넘게 묶인 석유최고가, 13차에서 풀리나…두바이유 80달러대 '인하 카드' 부상 1일 올해 2분기 최고가격제 시행에 따른 5개 석유정제업자의 손실보전금액을 총 1조674억원으로 확정했다. 최고가격을 낮출 경우 정유사 의 실제 공급원가와 가격 상한의 차이가 확대될 수 있어 향후 재정 부담에도 영향을 줄 수 있다. 정부 관계자는 \"이번 제13...",
+        "published_at_kst": "",
+        "industry_relevance": 4,
+        "score": 10,
+        "score_breakdown": {
+          "keyword": 5,
+          "title_importance": 1,
+          "press": 3,
+          "originality": 1,
+          "duplicate_or_low_quality": 0
+        },
+        "summary_basis": "article_body_extract",
+        "article_content_chars": 1859
+      },
+      {
+        "title": "2026한국광고대상 최우수상 - 주유소 대비 통해 ‘최저가 혜택’ 직관적으로 전달",
+        "press": "한국일보",
+        "press_grade": "A",
+        "url": "https://v.daum.net/v/20261211150805816",
+        "summary": "가까운 GS칼텍스 주유소에서도 주변 최저가 혜택과 추가 할인을 받을 수 있다는 점을 직관적으로 전달하기 위해 제작됐음",
+        "snippet": "한국일보 1시간 전 다음뉴스 2 2026한국광고대상 최우수상 대비 통해 ‘최저가 혜택’ 직관적으로 전달 에너지플러스 현대카드(PLCC) 인쇄광고는 고유가 상황에서 저렴한 주유소 를 찾아 이동하고, 긴 줄을 기다리는 고객의 불편에 주목했습니다. 가까운 GS칼텍스 주유소 에서도 주변 최저가 혜택과 추가 할인을 받을 수 있다는 점을 직관적으로 전달하기 위해 제작...",
+        "published_at_kst": "",
+        "industry_relevance": 4,
+        "score": 9,
+        "score_breakdown": {
+          "keyword": 5,
+          "title_importance": 1,
+          "press": 3,
+          "originality": 0,
+          "duplicate_or_low_quality": 0
+        },
+        "summary_basis": "article_body_extract",
+        "article_content_chars": 312
+      }
+    ],
+    "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
+    "needs_review": true,
+    "report_slot": "evening"
   }
 }
