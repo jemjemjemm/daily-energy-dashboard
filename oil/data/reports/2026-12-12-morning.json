@@ -1,0 +1,172 @@
+{
+  "title": "F-Issue Report",
+  "subtitle": "뉴스 모니터링",
+  "base_date": "2026-12-12",
+  "slot": "morning",
+  "period_start": "2026-12-12T00:00:00+09:00",
+  "period_end": "2026-12-12T08:00:00+09:00",
+  "period_label": "2026-12-12 00:00 ~ 2026-12-12 08:00",
+  "generated_at": "2026-12-12T21:18:12.322372+09:00",
+  "keywords": [
+    "유가담합",
+    "유가 담합",
+    "정유사 담합",
+    "기름값 담합",
+    "석유 담합",
+    "휘발유 담합",
+    "경유 담합",
+    "주유소 담합",
+    "정유업계 담합",
+    "석유제품 담합",
+    "유류가격 담합",
+    "공정위 유가 담합",
+    "공정거래위원회 정유사 담합"
+  ],
+  "total_raw_count": 20,
+  "total_enriched_input_count": 8,
+  "total_in_period_unique_count": 0,
+  "total_unknown_time_count": 0,
+  "total_outside_period_count": 7,
+  "total_deduped_count": 0,
+  "total_ok_count": 0,
+  "total_review_count": 0,
+  "total_excluded_count": 0,
+  "grade_counts": {
+    "A": 0,
+    "B": 0,
+    "C": 0
+  },
+  "portal_counts": {
+    "naver": 17,
+    "daum": 0,
+    "google": 3
+  },
+  "query_counts": {},
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "전체 검색",
+      "message": "public search coverage limit",
+      "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+      "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+      "created_at": "2026-12-12T21:17:28.842861+09:00"
+    }
+  ],
+  "telegram_alert_log": [],
+  "source_review": [
+    {
+      "title": "[청년일보] 외형 성장에도 수익성 둔화…CJ제일제당, 자산 유동화로 재무 개선 '잰걸음'",
+      "url": "https://www.youthdaily.co.kr/news/article.html?no=231051",
+      "published_at": "2026-12-11T08:00:02+09:00",
+      "verified": true,
+      "time_evidence": "원문 최초 등록·입력 2026.12.11 08:00:02",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "[더벨][닻 오른 석유화학 구조조정] 턱밑까지 온 '연내 시한'…LG화학·...",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612090953031720107033",
+      "published_at": "2026-12-11T21:17:30.081472+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "국제유가 하락에 기름값 내린다…휘발유·경유·등유 60원 인하",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aYXdmSFFkcURJRzFhTUVheTNGZXlBdUYyaHNVNE9PQW5FaGRMMHlBM20tdHJEeE0yZU02QV9SeEx0ajl2Z21iZm90dEd2dF84a05lYVFKQWl0M3BOdVBiX0x1TFRhR2hOeVc40gFvQVVfeXFMTURfNUdiWVluS2pKQ0dqaGFfZUlxMW1HdFE4UjF6MHptck4wTUN0akptRERvVWNhUklIZE5OM0J5YjVWTjVhRGdYYU1mUF9qaVFtQVM5TEVaZnNwN0V3d1RTS2RORVFLZVFRLU9jNTU4?oc=5",
+      "published_at": "2026-12-12T10:56:48+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "[정정 및 반론보도] < “전쟁으로 먹고사는 회사” …기름값 뛸 때 웃었다, 정기선의 HD현대는 침묵> 관련 - 더투데이",
+      "url": "https://www.the-today.com/news/articleView.html?idxno=94940",
+      "published_at": "2026-12-11T12:36:59+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-11T12:36:59+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[RTK만평] 기름값 정보는 오갔다는데, 책임 경로는 안갯속",
+      "url": "http://www.rightknow.co.kr/news/articleView.html?idxno=35556",
+      "published_at": "2026-12-12T10:05:02+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-12T10:05:02+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[더벨][닻 오른 석유 화학 구조조정] 턱밑까지 온 '연내 시한'…LG화학·...",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612090953031720107033",
+      "published_at": "2026-12-11T21:17:39.360395+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "비대면진료 시행 코앞인데…약국 현장엔 여전히 '물음표' - 약사공론",
+      "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551217",
+      "published_at": "2026-12-11T12:05:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026.12.11 12:05",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    }
+  ],
+  "articles": [],
+  "summary": "수집 기사 0건, 발행사 본문·최초시각 확인 0건, 미확인 0건 구분",
+  "editorial_audit": {
+    "method": "automated-source-audit",
+    "raw_result_count": 20,
+    "exclusions": [
+      {
+        "url": "https://www.youthdaily.co.kr/news/article.html?no=231051",
+        "title": "[청년일보] 외형 성장에도 수익성 둔화…CJ제일제당, 자산 유동화로 재무 개선 '잰걸음'",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612090953031720107033",
+        "title": "[더벨][닻 오른 석유화학 구조조정] 턱밑까지 온 '연내 시한'…LG화학·...",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aYXdmSFFkcURJRzFhTUVheTNGZXlBdUYyaHNVNE9PQW5FaGRMMHlBM20tdHJEeE0yZU02QV9SeEx0ajl2Z21iZm90dEd2dF84a05lYVFKQWl0M3BOdVBiX0x1TFRhR2hOeVc40gFvQVVfeXFMTURfNUdiWVluS2pKQ0dqaGFfZUlxMW1HdFE4UjF6MHptck4wTUN0akptRERvVWNhUklIZE5OM0J5YjVWTjVhRGdYYU1mUF9qaVFtQVM5TEVaZnNwN0V3d1RTS2RORVFLZVFRLU9jNTU4?oc=5",
+        "title": "국제유가 하락에 기름값 내린다…휘발유·경유·등유 60원 인하",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.the-today.com/news/articleView.html?idxno=94940",
+        "title": "[정정 및 반론보도] < “전쟁으로 먹고사는 회사” …기름값 뛸 때 웃었다, 정기선의 HD현대는 침묵> 관련 - 더투데이",
+        "reason": "outside_period"
+      },
+      {
+        "url": "http://www.rightknow.co.kr/news/articleView.html?idxno=35556",
+        "title": "[RTK만평] 기름값 정보는 오갔다는데, 책임 경로는 안갯속",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612090953031720107033",
+        "title": "[더벨][닻 오른 석유 화학 구조조정] 턱밑까지 온 '연내 시한'…LG화학·...",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551217",
+        "title": "비대면진료 시행 코앞인데…약국 현장엔 여전히 '물음표' - 약사공론",
+        "reason": "outside_period"
+      }
+    ],
+    "collection_warnings": [
+      {
+        "level": "warning",
+        "portal": "naver",
+        "query": "전체 검색",
+        "message": "public search coverage limit",
+        "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+        "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+        "created_at": "2026-12-12T21:17:28.842861+09:00"
+      }
+    ],
+    "limitations": [
+      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+    ]
+  }
+}
