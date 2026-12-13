@@ -1,0 +1,246 @@
+{
+  "base_date": "2026-12-13",
+  "slot": "morning",
+  "period_start": "2026-12-13T00:00:00+09:00",
+  "period_end": "2026-12-13T08:00:00+09:00",
+  "collected_at": "2026-12-13T19:04:34.151780+09:00",
+  "keywords": [
+    "유가담합",
+    "유가 담합",
+    "정유사 담합",
+    "기름값 담합",
+    "석유 담합",
+    "휘발유 담합",
+    "경유 담합",
+    "주유소 담합",
+    "정유업계 담합",
+    "석유제품 담합",
+    "유류가격 담합",
+    "공정위 유가 담합",
+    "공정거래위원회 정유사 담합"
+  ],
+  "portal_counts": {
+    "naver": 4,
+    "daum": 0,
+    "google": 0
+  },
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "전체 검색",
+      "message": "public search coverage limit",
+      "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+      "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+      "created_at": "2026-12-13T18:58:19.258213+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "daum",
+      "query": "유가담합",
+      "message": "daum collection failed",
+      "user_message": "다음뉴스에서 '유가담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "ConnectTimeout: HTTPSConnectionPool(host='search.daum.net', port=443): Max retries exceeded with url: /search?w=news&q=%EC%9C%A0%EA%B0%80%EB%8B%B4%ED%95%A9&sort=recency&p=1&period=u&sd=20261212170000&ed=20261213080000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='search.daum.net', port=443) at 0x77725602a9d0>, 'Connection to search.daum.net timed out. (connect timeout=20)'))",
+      "created_at": "2026-12-13T18:58:41.287228+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "daum",
+      "query": "유가 담합",
+      "message": "daum collection failed",
+      "user_message": "다음뉴스에서 '유가 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "ConnectTimeout: HTTPSConnectionPool(host='search.daum.net', port=443): Max retries exceeded with url: /search?w=news&q=%EC%9C%A0%EA%B0%80+%EB%8B%B4%ED%95%A9&sort=recency&p=1&period=u&sd=20261212170000&ed=20261213080000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='search.daum.net', port=443) at 0x777255eb9250>, 'Connection to search.daum.net timed out. (connect timeout=20)'))",
+      "created_at": "2026-12-13T18:59:03.383287+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "daum",
+      "query": "정유사 담합",
+      "message": "daum collection failed",
+      "user_message": "다음뉴스에서 '정유사 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "ConnectTimeout: HTTPSConnectionPool(host='search.daum.net', port=443): Max retries exceeded with url: /search?w=news&q=%EC%A0%95%EC%9C%A0%EC%82%AC+%EB%8B%B4%ED%95%A9&sort=recency&p=1&period=u&sd=20261212170000&ed=20261213080000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='search.daum.net', port=443) at 0x777255eb99d0>, 'Connection to search.daum.net timed out. (connect timeout=20)'))",
+      "created_at": "2026-12-13T18:59:25.206959+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "daum",
+      "query": "기름값 담합",
+      "message": "daum collection failed",
+      "user_message": "다음뉴스에서 '기름값 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "ConnectTimeout: HTTPSConnectionPool(host='search.daum.net', port=443): Max retries exceeded with url: /search?w=news&q=%EA%B8%B0%EB%A6%84%EA%B0%92+%EB%8B%B4%ED%95%A9&sort=recency&p=1&period=u&sd=20261212170000&ed=20261213080000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='search.daum.net', port=443) at 0x7772560a2c10>, 'Connection to search.daum.net timed out. (connect timeout=20)'))",
+      "created_at": "2026-12-13T18:59:47.302568+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "daum",
+      "query": "석유 담합",
+      "message": "daum collection failed",
+      "user_message": "다음뉴스에서 '석유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "ConnectTimeout: HTTPSConnectionPool(host='search.daum.net', port=443): Max retries exceeded with url: /search?w=news&q=%EC%84%9D%EC%9C%A0+%EB%8B%B4%ED%95%A9&sort=recency&p=1&period=u&sd=20261212170000&ed=20261213080000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='search.daum.net', port=443) at 0x777255e43590>, 'Connection to search.daum.net timed out. (connect timeout=20)'))",
+      "created_at": "2026-12-13T19:00:08.936035+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "daum",
+      "query": "휘발유 담합",
+      "message": "daum collection failed",
+      "user_message": "다음뉴스에서 '휘발유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "ConnectTimeout: HTTPSConnectionPool(host='search.daum.net', port=443): Max retries exceeded with url: /search?w=news&q=%ED%9C%98%EB%B0%9C%EC%9C%A0+%EB%8B%B4%ED%95%A9&sort=recency&p=1&period=u&sd=20261212170000&ed=20261213080000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='search.daum.net', port=443) at 0x777255d327d0>, 'Connection to search.daum.net timed out. (connect timeout=20)'))",
+      "created_at": "2026-12-13T19:00:30.812464+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "daum",
+      "query": "경유 담합",
+      "message": "daum collection failed",
+      "user_message": "다음뉴스에서 '경유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "ConnectTimeout: HTTPSConnectionPool(host='search.daum.net', port=443): Max retries exceeded with url: /search?w=news&q=%EA%B2%BD%EC%9C%A0+%EB%8B%B4%ED%95%A9&sort=recency&p=1&period=u&sd=20261212170000&ed=20261213080000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='search.daum.net', port=443) at 0x7772560af790>, 'Connection to search.daum.net timed out. (connect timeout=20)'))",
+      "created_at": "2026-12-13T19:00:53.242730+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "daum",
+      "query": "주유소 담합",
+      "message": "daum collection failed",
+      "user_message": "다음뉴스에서 '주유소 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "ConnectTimeout: HTTPSConnectionPool(host='search.daum.net', port=443): Max retries exceeded with url: /search?w=news&q=%EC%A3%BC%EC%9C%A0%EC%86%8C+%EB%8B%B4%ED%95%A9&sort=recency&p=1&period=u&sd=20261212170000&ed=20261213080000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='search.daum.net', port=443) at 0x777255bf2e50>, 'Connection to search.daum.net timed out. (connect timeout=20)'))",
+      "created_at": "2026-12-13T19:01:14.926576+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "주유소 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '주유소 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%A3%BC%EC%9C%A0%EC%86%8C+%EB%8B%B4%ED%95%A9+after%3A2026-12-12+before%3A2026-12-14&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-13T19:01:15.506360+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "daum",
+      "query": "정유업계 담합",
+      "message": "daum collection failed",
+      "user_message": "다음뉴스에서 '정유업계 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "ConnectTimeout: HTTPSConnectionPool(host='search.daum.net', port=443): Max retries exceeded with url: /search?w=news&q=%EC%A0%95%EC%9C%A0%EC%97%85%EA%B3%84+%EB%8B%B4%ED%95%A9&sort=recency&p=1&period=u&sd=20261212170000&ed=20261213080000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='search.daum.net', port=443) at 0x777255abdb90>, 'Connection to search.daum.net timed out. (connect timeout=20)'))",
+      "created_at": "2026-12-13T19:01:37.095226+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "daum",
+      "query": "석유제품 담합",
+      "message": "daum collection failed",
+      "user_message": "다음뉴스에서 '석유제품 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "ConnectTimeout: HTTPSConnectionPool(host='search.daum.net', port=443): Max retries exceeded with url: /search?w=news&q=%EC%84%9D%EC%9C%A0%EC%A0%9C%ED%92%88+%EB%8B%B4%ED%95%A9&sort=recency&p=1&period=u&sd=20261212170000&ed=20261213080000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='search.daum.net', port=443) at 0x777255e425d0>, 'Connection to search.daum.net timed out. (connect timeout=20)'))",
+      "created_at": "2026-12-13T19:01:59.541268+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "daum",
+      "query": "유류가격 담합",
+      "message": "daum collection failed",
+      "user_message": "다음뉴스에서 '유류가격 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "ConnectTimeout: HTTPSConnectionPool(host='search.daum.net', port=443): Max retries exceeded with url: /search?w=news&q=%EC%9C%A0%EB%A5%98%EA%B0%80%EA%B2%A9+%EB%8B%B4%ED%95%A9&sort=recency&p=1&period=u&sd=20261212170000&ed=20261213080000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='search.daum.net', port=443) at 0x7772560f5650>, 'Connection to search.daum.net timed out. (connect timeout=20)'))",
+      "created_at": "2026-12-13T19:02:21.446296+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "daum",
+      "query": "공정위 유가 담합",
+      "message": "daum collection failed",
+      "user_message": "다음뉴스에서 '공정위 유가 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "ConnectTimeout: HTTPSConnectionPool(host='search.daum.net', port=443): Max retries exceeded with url: /search?w=news&q=%EA%B3%B5%EC%A0%95%EC%9C%84+%EC%9C%A0%EA%B0%80+%EB%8B%B4%ED%95%A9&sort=recency&p=1&period=u&sd=20261212170000&ed=20261213080000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='search.daum.net', port=443) at 0x777255afac10>, 'Connection to search.daum.net timed out. (connect timeout=20)'))",
+      "created_at": "2026-12-13T19:02:43.424993+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "daum",
+      "query": "공정거래위원회 정유사 담합",
+      "message": "daum collection failed",
+      "user_message": "다음뉴스에서 '공정거래위원회 정유사 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "ConnectTimeout: HTTPSConnectionPool(host='search.daum.net', port=443): Max retries exceeded with url: /search?w=news&q=%EA%B3%B5%EC%A0%95%EA%B1%B0%EB%9E%98%EC%9C%84%EC%9B%90%ED%9A%8C+%EC%A0%95%EC%9C%A0%EC%82%AC+%EB%8B%B4%ED%95%A9&sort=recency&p=1&period=u&sd=20261212170000&ed=20261213080000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='search.daum.net', port=443) at 0x777255a92f90>, 'Connection to search.daum.net timed out. (connect timeout=20)'))",
+      "created_at": "2026-12-13T19:03:05.802658+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "daum",
+      "query": "SK에너지 담합",
+      "message": "daum collection failed",
+      "user_message": "다음뉴스에서 'SK에너지 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "ConnectTimeout: HTTPSConnectionPool(host='search.daum.net', port=443): Max retries exceeded with url: /search?w=news&q=SK%EC%97%90%EB%84%88%EC%A7%80+%EB%8B%B4%ED%95%A9&sort=recency&p=1&period=u&sd=20261212170000&ed=20261213080000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='search.daum.net', port=443) at 0x777255bb2c10>, 'Connection to search.daum.net timed out. (connect timeout=20)'))",
+      "created_at": "2026-12-13T19:03:27.497170+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "daum",
+      "query": "현대오일뱅크 담합",
+      "message": "daum collection failed",
+      "user_message": "다음뉴스에서 '현대오일뱅크 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "ConnectTimeout: HTTPSConnectionPool(host='search.daum.net', port=443): Max retries exceeded with url: /search?w=news&q=%ED%98%84%EB%8C%80%EC%98%A4%EC%9D%BC%EB%B1%85%ED%81%AC+%EB%8B%B4%ED%95%A9&sort=recency&p=1&period=u&sd=20261212170000&ed=20261213080000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='search.daum.net', port=443) at 0x7772560e04d0>, 'Connection to search.daum.net timed out. (connect timeout=20)'))",
+      "created_at": "2026-12-13T19:03:49.474497+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "daum",
+      "query": "정유 44조",
+      "message": "daum collection failed",
+      "user_message": "다음뉴스에서 '정유 44조' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "ConnectTimeout: HTTPSConnectionPool(host='search.daum.net', port=443): Max retries exceeded with url: /search?w=news&q=%EC%A0%95%EC%9C%A0+44%EC%A1%B0&sort=recency&p=1&period=u&sd=20261212170000&ed=20261213080000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='search.daum.net', port=443) at 0x777255b76690>, 'Connection to search.daum.net timed out. (connect timeout=20)'))",
+      "created_at": "2026-12-13T19:04:11.865190+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "daum",
+      "query": "유가 짬짜미",
+      "message": "daum collection failed",
+      "user_message": "다음뉴스에서 '유가 짬짜미' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "ConnectTimeout: HTTPSConnectionPool(host='search.daum.net', port=443): Max retries exceeded with url: /search?w=news&q=%EC%9C%A0%EA%B0%80+%EC%A7%AC%EC%A7%9C%EB%AF%B8&sort=recency&p=1&period=u&sd=20261212170000&ed=20261213080000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='search.daum.net', port=443) at 0x777255c10b10>, 'Connection to search.daum.net timed out. (connect timeout=20)'))",
+      "created_at": "2026-12-13T19:04:33.683272+09:00"
+    }
+  ],
+  "items": [
+    {
+      "portal": "naver",
+      "query": "기름값 담합",
+      "title": "[RTK만평] 기름값 정보는 오갔다는데, 책임 경로는 안갯속",
+      "url": "http://www.rightknow.co.kr/news/articleView.html?idxno=35556",
+      "source": "알티케이뉴스",
+      "published_at": "2026-12-12T18:59:27.007036+09:00",
+      "snippet": "재판에서는 SK에너지 전 시장운영팀장이 경쟁사 정보를 입금가 결정에 반영했다고 증언했다. 석유 최고가격제 손실보전액을 어떻게 산정했는지, 담합 이 인정되면 반환할지에 대해서도 답을 내놓지 않았다. 공정위 심의와 재판은 계속되고, 기름값 이 어떻게 정해졌는지에 대한 설명은 아직 나오지 않고 있다.",
+      "collected_at": "2026-12-13T18:59:27.007071+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "석유 담합",
+      "title": "[RTK만평] 기름값 정보는 오갔다는데, 책임 경로는 안갯속",
+      "url": "http://www.rightknow.co.kr/news/articleView.html?idxno=35556",
+      "source": "알티케이뉴스",
+      "published_at": "2026-12-12T18:59:48.644643+09:00",
+      "snippet": "재판에서는 SK에너지 전 시장운영팀장이 경쟁사 정보를 입금가 결정에 반영했다고 증언했다. 석유 최고가격제 손실보전액을 어떻게 산정했는지, 담합 이 인정되면 반환할지에 대해서도 답을 내놓지 않았다. 공정위 심의와 재판은 계속되고, 기름값이 어떻게 정해졌는지에 대한 설명은 아직 나오지 않고 있다.",
+      "collected_at": "2026-12-13T18:59:48.644666+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "SK에너지 담합",
+      "title": "[RTK만평] 기름값 정보는 오갔다는데, 책임 경로는 안갯속",
+      "url": "http://www.rightknow.co.kr/news/articleView.html?idxno=35556",
+      "source": "알티케이뉴스",
+      "published_at": "2026-12-12T19:03:07.182863+09:00",
+      "snippet": "재판에서는 SK에너지 전 시장운영팀장이 경쟁사 정보를 입금가 결정에 반영했다고 증언했다. 석유 최고가격제 손실보전액을 어떻게 산정했는지, 담합 이 인정되면 반환할지에 대해서도 답을 내놓지 않았다. 공정위 심의와 재판은 계속되고, 기름값이 어떻게 정해졌는지에 대한 설명은 아직 나오지 않고 있다.",
+      "collected_at": "2026-12-13T19:03:07.182910+09:00",
+      "raw": {}
+    },
+    {
+      "portal": "naver",
+      "query": "현대오일뱅크 담합",
+      "title": "[RTK만평] 기름값 정보는 오갔다는데, 책임 경로는 안갯속",
+      "url": "http://www.rightknow.co.kr/news/articleView.html?idxno=35556",
+      "source": "알티케이뉴스",
+      "published_at": "2026-12-12T19:03:28.988776+09:00",
+      "snippet": "SK에너지와 HD 현대오일뱅크 의 가격정보 교환·가격 합의 혐의가 국감에서 다뤄졌다. 국회의원들은 정보 교환을 누가 지시했고 경영진에게 보고됐는지... 석유 최고가격제 손실보전액을 어떻게 산정했는지, 담합 이 인정되면 반환할지에 대해서도 답을 내놓지 않았다. 공정위 심의와 재판은 계속되고, 기름값이...",
+      "collected_at": "2026-12-13T19:03:28.988799+09:00",
+      "raw": {}
+    }
+  ]
+}
