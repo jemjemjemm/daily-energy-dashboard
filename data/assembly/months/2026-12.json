@@ -3,9 +3,9 @@
   "source": "열린국회정보",
   "api": "ALLSCHEDULE",
   "month": "2026-12",
-  "collectedAt": "2026-12-11T08:32:03+09:00",
-  "count": 362,
-  "apiTotalCount": 362,
+  "collectedAt": "2026-12-14T08:37:02+09:00",
+  "count": 382,
+  "apiTotalCount": 382,
   "fields": [
     "SCH_KIND",
     "SCH_CN",
@@ -19,6 +19,18 @@
     "EV_PLC"
   ],
   "items": [
+    {
+      "SCH_KIND": "위원회",
+      "SCH_CN": "제440회국회(임시회) 제2차 전체회의",
+      "SCH_DT": "2026-12-11",
+      "SCH_TM": "00:00",
+      "CONF_DIV": "전체회의",
+      "CMIT_NM": "행정안전위원회",
+      "CONF_SESS": "제440회국회(임시회)",
+      "CONF_DGR": "제2차",
+      "EV_INST_NM": null,
+      "EV_PLC": null
+    },
     {
       "SCH_KIND": "국회행사",
       "SCH_CN": "아프리카의 잠재력을 산업으로- 아프리카의 지속가능한 산업 전환의 기회와 과제",
@@ -71,6 +83,18 @@
       "SCH_KIND": "국회행사",
       "SCH_CN": "경제는 민주당 63강",
       "SCH_DT": "2026-12-08",
+      "SCH_TM": "08:00",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "김태년 의원실",
+      "EV_PLC": "의원회관 제1소회의실"
+    },
+    {
+      "SCH_KIND": "국회행사",
+      "SCH_CN": "경제는 민주당 제64강 : AI 해킹의 시대",
+      "SCH_DT": "2026-12-15",
       "SCH_TM": "08:00",
       "CONF_DIV": null,
       "CMIT_NM": null,
@@ -377,6 +401,18 @@
       "CONF_SESS": null,
       "CONF_DGR": null,
       "EV_INST_NM": "박지원 의원(더불어민주당) 외",
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "기자회견",
+      "SCH_CN": "국방수권법 관련 기자회견",
+      "SCH_DT": "2026-12-11",
+      "SCH_TM": "09:39",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "김준형 의원(조국혁신당)",
       "EV_PLC": null
     },
     {
@@ -1165,7 +1201,7 @@
       "SCH_DT": "2026-12-11",
       "SCH_TM": "10:00",
       "CONF_DIV": "전체회의",
-      "CMIT_NM": "문화체육관광위원회",
+      "CMIT_NM": "정보위원회",
       "CONF_SESS": "제440회국회(임시회)",
       "CONF_DGR": "제1차",
       "EV_INST_NM": null,
@@ -1177,19 +1213,7 @@
       "SCH_DT": "2026-12-11",
       "SCH_TM": "10:00",
       "CONF_DIV": "전체회의",
-      "CMIT_NM": "정보위원회",
-      "CONF_SESS": "제440회국회(임시회)",
-      "CONF_DGR": "제1차",
-      "EV_INST_NM": null,
-      "EV_PLC": null
-    },
-    {
-      "SCH_KIND": "위원회",
-      "SCH_CN": "제440회국회(임시회) 제1차 전체회의",
-      "SCH_DT": "2026-12-10",
-      "SCH_TM": "10:00",
-      "CONF_DIV": "전체회의",
-      "CMIT_NM": "외교통일위원회",
+      "CMIT_NM": "문화체육관광위원회",
       "CONF_SESS": "제440회국회(임시회)",
       "CONF_DGR": "제1차",
       "EV_INST_NM": null,
@@ -1202,6 +1226,18 @@
       "SCH_TM": "10:00",
       "CONF_DIV": "전체회의",
       "CMIT_NM": "행정안전위원회",
+      "CONF_SESS": "제440회국회(임시회)",
+      "CONF_DGR": "제1차",
+      "EV_INST_NM": null,
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "위원회",
+      "SCH_CN": "제440회국회(임시회) 제1차 전체회의",
+      "SCH_DT": "2026-12-10",
+      "SCH_TM": "10:00",
+      "CONF_DIV": "전체회의",
+      "CMIT_NM": "외교통일위원회",
       "CONF_SESS": "제440회국회(임시회)",
       "CONF_DGR": "제1차",
       "EV_INST_NM": null,
@@ -1250,6 +1286,18 @@
       "SCH_TM": "10:00",
       "CONF_DIV": "전체회의",
       "CMIT_NM": "외교통일위원회",
+      "CONF_SESS": "제440회국회(임시회)",
+      "CONF_DGR": "제2차",
+      "EV_INST_NM": null,
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "위원회",
+      "SCH_CN": "제440회국회(임시회) 제2차 전체회의",
+      "SCH_DT": "2026-12-14",
+      "SCH_TM": "10:00",
+      "CONF_DIV": "전체회의",
+      "CMIT_NM": "문화체육관광위원회",
       "CONF_SESS": "제440회국회(임시회)",
       "CONF_DGR": "제2차",
       "EV_INST_NM": null,
@@ -1325,6 +1373,18 @@
       "CONF_SESS": null,
       "CONF_DGR": null,
       "EV_INST_NM": "최수진 의원실",
+      "EV_PLC": "의원회관 제2소회의실"
+    },
+    {
+      "SCH_KIND": "국회행사",
+      "SCH_CN": "AI 금융시대, 디지털뱅크로의 전환을 논하다",
+      "SCH_DT": "2026-12-15",
+      "SCH_TM": "10:00~12:00",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "유동수 의원실",
       "EV_PLC": "의원회관 제2소회의실"
     },
     {
@@ -1761,6 +1821,18 @@
     },
     {
       "SCH_KIND": "기자회견",
+      "SCH_CN": "독점규제 및 공정거래에 관한 법률 일부개정법률안 대표발의 기자회견",
+      "SCH_DT": "2026-12-11",
+      "SCH_TM": "10:38",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "최혁진 의원(무소속)",
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "기자회견",
       "SCH_CN": "세계여성폭력추방주간 기념 ILO 제190호 협약 비준 촉구 양대노총 공동 기자회견",
       "SCH_DT": "2026-12-02",
       "SCH_TM": "10:39",
@@ -2001,6 +2073,18 @@
     },
     {
       "SCH_KIND": "기자회견",
+      "SCH_CN": "사법파괴 규탄, 시민사회단체 기자회견",
+      "SCH_DT": "2026-12-11",
+      "SCH_TM": "11:18",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "진종오 의원(국민의힘) 외",
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "기자회견",
       "SCH_CN": "현안 관련 기자회견",
       "SCH_DT": "2026-12-08",
       "SCH_TM": "11:19",
@@ -2109,6 +2193,18 @@
     },
     {
       "SCH_KIND": "기자회견",
+      "SCH_CN": "정치 현안 관련 기자회견",
+      "SCH_DT": "2026-12-11",
+      "SCH_TM": "11:32",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "나경원 의원(국민의힘) 외",
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "기자회견",
       "SCH_CN": "강명구 의원 기자회견",
       "SCH_DT": "2026-12-08",
       "SCH_TM": "11:33",
@@ -2157,6 +2253,18 @@
     },
     {
       "SCH_KIND": "기자회견",
+      "SCH_CN": "더불어민주당 이주희 의원(원내대변인) 브리핑",
+      "SCH_DT": "2026-12-11",
+      "SCH_TM": "11:44",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "이주희 의원(더불어민주당)",
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "기자회견",
       "SCH_CN": "국민의힘 원외당협위원장단, 이재명 정부 부적격추천 규탄성명 발표 기자회견",
       "SCH_DT": "2026-12-09",
       "SCH_TM": "11:46",
@@ -2193,6 +2301,18 @@
     },
     {
       "SCH_KIND": "기자회견",
+      "SCH_CN": "국민의힘 박충권 의원(수석대변인) 브리핑",
+      "SCH_DT": "2026-12-11",
+      "SCH_TM": "11:49",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "박충권 의원(국민의힘)",
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "기자회견",
       "SCH_CN": "농정 현안 관련 기자회견",
       "SCH_DT": "2026-12-08",
       "SCH_TM": "11:49",
@@ -2214,6 +2334,18 @@
       "CONF_DGR": null,
       "EV_INST_NM": "조배숙 의원실",
       "EV_PLC": "의원회관 제5간담회의실(208호)"
+    },
+    {
+      "SCH_KIND": "기자회견",
+      "SCH_CN": "한준호 행정안전부 장관 후보자 임명 철회 촉구 기자회견",
+      "SCH_DT": "2026-12-11",
+      "SCH_TM": "12:50",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "강명구 의원(국민의힘), 주호영 의원(국민의힘), 김예지 의원(국민의힘), 주진우 의원(국민의힘)",
+      "EV_PLC": null
     },
     {
       "SCH_KIND": "국회행사",
@@ -2286,6 +2418,18 @@
       "CONF_DGR": null,
       "EV_INST_NM": "이인영 의원실, 접경지역 시장·군수현의회",
       "EV_PLC": "국회도서관 소강당"
+    },
+    {
+      "SCH_KIND": "기자회견",
+      "SCH_CN": "농산물 할인지원사업 제도 개선 촉구 기자회견",
+      "SCH_DT": "2026-12-11",
+      "SCH_TM": "13:18",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "오세희 의원(더불어민주당) 외",
+      "EV_PLC": null
     },
     {
       "SCH_KIND": "기자회견",
@@ -2454,6 +2598,30 @@
       "CONF_DGR": null,
       "EV_INST_NM": "이수진·김윤·서미화·전진숙 의원실",
       "EV_PLC": "국회도서관 소강당"
+    },
+    {
+      "SCH_KIND": "국회행사",
+      "SCH_CN": "범죄피해아동지원 성과포럼",
+      "SCH_DT": "2026-12-18",
+      "SCH_TM": "13:30~16:30",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "강득구·김예지·강경숙·김현·박성준·박지혜·송옥주·채현일·최혁진 의원실",
+      "EV_PLC": "의원회관 제1소회의실"
+    },
+    {
+      "SCH_KIND": "국회행사",
+      "SCH_CN": "산림치유 2.0: 휴양에서 회복과 돌봄으로",
+      "SCH_DT": "2026-12-16",
+      "SCH_TM": "13:30~16:30",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "임종득·김선교·백종헌 의원실",
+      "EV_PLC": "의원회관 신관 제3세미나실"
     },
     {
       "SCH_KIND": "국회행사",
@@ -2637,6 +2805,18 @@
     },
     {
       "SCH_KIND": "국회행사",
+      "SCH_CN": "AI 전환 시대, 시민의 권리와 공정한 전환: 인공지능기본법과 노동·조세재정 정책의 과제 모색 토론회",
+      "SCH_DT": "2026-12-15",
+      "SCH_TM": "14:00",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "송재봉 의원실, 국회 시민청치포럼, 인공지능 책임성과 공공성 강화를 위한 시민사회 공동행동",
+      "EV_PLC": "의원회관 제2간담회의실(202호)"
+    },
+    {
+      "SCH_KIND": "국회행사",
       "SCH_CN": "AI 전환 시대, 콘텐츠산업의 미래를 설계하다",
       "SCH_DT": "2026-12-16",
       "SCH_TM": "14:00",
@@ -2718,6 +2898,18 @@
       "CONF_DGR": null,
       "EV_INST_NM": "한창민·손솔 의원실, (사)양심수후원회, 4.9통일평화재단, 민애청",
       "EV_PLC": "의원회관 제3간담회의실(203호)"
+    },
+    {
+      "SCH_KIND": "국회행사",
+      "SCH_CN": "국가수저시대를 열자!",
+      "SCH_DT": "2026-12-15",
+      "SCH_TM": "14:00",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "박주민 의원실",
+      "EV_PLC": "기타 : 국회 의원회관 306호"
     },
     {
       "SCH_KIND": "국회행사",
@@ -3213,18 +3405,6 @@
     },
     {
       "SCH_KIND": "국회행사",
-      "SCH_CN": "(자본시장 선진화를 위한) 상사전문법원 도입 방안 토론회",
-      "SCH_DT": "2026-12-11",
-      "SCH_TM": "14:00~15:30",
-      "CONF_DIV": null,
-      "CMIT_NM": null,
-      "CONF_SESS": null,
-      "CONF_DGR": null,
-      "EV_INST_NM": "오기형 의원실, 더불어민주당 K-자본시장특별위원회",
-      "EV_PLC": "의원회관 제4간담회의실(204호)"
-    },
-    {
-      "SCH_KIND": "국회행사",
       "SCH_CN": "'장애인학대범죄 처벌 등에 관한 특례법'제정을 위한 입법공청회",
       "SCH_DT": "2026-12-11",
       "SCH_TM": "14:00~16:00",
@@ -3330,6 +3510,18 @@
       "CONF_DGR": null,
       "EV_INST_NM": "김용태·박지혜 의원실, 한국행정연구원",
       "EV_PLC": "의원회관 제11간담회의실(216호)"
+    },
+    {
+      "SCH_KIND": "국회행사",
+      "SCH_CN": "생물다양성·멸종위기 야생동물 보전 및 복원 전략",
+      "SCH_DT": "2026-12-15",
+      "SCH_TM": "14:00~16:00",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "서왕진·박지혜 의원실",
+      "EV_PLC": "의원회관 제3간담회의실(203호)"
     },
     {
       "SCH_KIND": "국회행사",
@@ -3885,6 +4077,18 @@
     },
     {
       "SCH_KIND": "국회행사",
+      "SCH_CN": "지역기반 사회연대금융 생태계, 어떻게 조성할 것인가",
+      "SCH_DT": "2026-12-21",
+      "SCH_TM": "15:00~17:30",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "박정현·김태년·진선미·이해식·강준현·김영배·복기왕·민병덕·김남근·박희승·이광희·박정현·김윤·황명선·이강일 의원실 등",
+      "EV_PLC": "의원회관 제11간담회의실(216호)"
+    },
+    {
+      "SCH_KIND": "국회행사",
       "SCH_CN": "근거기반 이주배경 청년 정책의 추진방향과 과제",
       "SCH_DT": "2026-12-08",
       "SCH_TM": "15:00~18:00",
@@ -4220,6 +4424,18 @@
       "EV_PLC": null
     },
     {
+      "SCH_KIND": "기자회견",
+      "SCH_CN": "배현진 의원 기자회견",
+      "SCH_DT": "2026-12-11",
+      "SCH_TM": "17:47",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "배현진 의원(국민의힘)",
+      "EV_PLC": null
+    },
+    {
       "SCH_KIND": "국회행사",
       "SCH_CN": "뉴스S 정책포럼&출범식",
       "SCH_DT": "2026-12-21",
@@ -4280,6 +4496,18 @@
       "EV_PLC": "의원회관 제1소회의실"
     },
     {
+      "SCH_KIND": "기자회견",
+      "SCH_CN": "더불어민주당 박성준 의원(수석대변인) 브리핑",
+      "SCH_DT": "2026-12-10",
+      "SCH_TM": "18:36",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "박성준 의원(더불어민주당)",
+      "EV_PLC": null
+    },
+    {
       "SCH_KIND": "국회행사",
       "SCH_CN": "AI 전환기의 명암과 헌법의 역할: 3회 AI PERSON의 법인격과 책임",
       "SCH_DT": "2026-12-16",
@@ -4336,6 +4564,18 @@
       "CMIT_NM": null,
       "CONF_SESS": null,
       "CONF_DGR": null,
+      "EV_INST_NM": null,
+      "EV_PLC": null
+    },
+    {
+      "SCH_KIND": "위원회",
+      "SCH_CN": "제440회국회(임시회) 제3차 전체회의",
+      "SCH_DT": "2026-12-14",
+      "SCH_TM": "9:00",
+      "CONF_DIV": "전체회의",
+      "CMIT_NM": "행정안전위원회",
+      "CONF_SESS": "제440회국회(임시회)",
+      "CONF_DGR": "제3차",
       "EV_INST_NM": null,
       "EV_PLC": null
     },
