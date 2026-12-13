@@ -65,15 +65,17 @@
     }
   ],
   "articles": [],
-  "summary": "수집 기사 0건, 발행사 본문·최초시각 확인 0건, 미확인 0건 구분",
+  "summary": "원수집 검색 결과 2건 보존, 동일 매체·제목 1건으로 병합 후 시간대 밖 1건 제외",
   "editorial_audit": {
-    "method": "automated-source-audit",
+    "method": "agent-original-source-and-relevance-review",
     "raw_result_count": 2,
     "exclusions": [
       {
         "url": "https://www.news1.kr/politics/assembly/6384739",
         "title": "사상 초유 대법원장 탄핵…국가시험 흔든 'AI 역습'[뉴스1 선정 국내 10대뉴스]",
-        "reason": "outside_period"
+        "reason": "outside_period",
+        "verified": false,
+        "time_evidence": "원문 published_time 2026-12-14T07:06:15+09:00"
       }
     ],
     "collection_warnings": [
@@ -88,7 +90,8 @@
       }
     ],
     "limitations": [
-      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음",
+      "검색 범위는 유가담합 13개 검색어. 검색 미노출 가능성과 발행사 본문 일부 응답 한계 보존; 관련 뉴스 전체 부재를 단정하지 않음"
     ]
   }
 }

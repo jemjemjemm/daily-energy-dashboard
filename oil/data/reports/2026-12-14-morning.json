@@ -27,12 +27,12 @@
   "total_in_period_unique_count": 1,
   "total_unknown_time_count": 0,
   "total_outside_period_count": 0,
-  "total_deduped_count": 1,
+  "total_deduped_count": 0,
   "total_ok_count": 0,
-  "total_review_count": 1,
-  "total_excluded_count": 0,
+  "total_review_count": 0,
+  "total_excluded_count": 1,
   "grade_counts": {
-    "A": 1,
+    "A": 0,
     "B": 0,
     "C": 0
   },
@@ -41,9 +41,7 @@
     "daum": 1,
     "google": 0
   },
-  "query_counts": {
-    "석유 담합": 1
-  },
+  "query_counts": {},
   "collection_warnings": [
     {
       "level": "warning",
@@ -66,47 +64,20 @@
       "verification_reason": "원문 본문 또는 최초시각 미확인"
     }
   ],
-  "articles": [
-    {
-      "title": "사상 초유 대법원장 탄핵…국가시험 흔든 'AI 역습'[뉴스1 선정 국내 10대뉴스]",
-      "url": "https://www.news1.kr/politics/assembly/6384739",
-      "source": "뉴스1",
-      "published_at": "2026-12-14T07:06:15+09:00",
-      "snippet": "자동차 수출은 감소했고 철강· 석유 화학 수출은 증가했으나 중국발 공급과잉에 노출된 상태다. 수출 호황에도 국민 체감경기 개선은 더뎠다. KDI에... 정원의 3분의 2만 채운 채 '개문발차'한 중수청은 공소청과는 담합 자진신고자 감면 제도(리니언시)의 신고 접수 권한을, 경찰과는 사건 이첩을 놓고 신경전을...",
-      "collected_at": "2026-12-14T08:37:43.358373+09:00",
-      "normalized_title": "사상 초유 대법원장 탄핵…국가시험 흔든 'AI 역습'[뉴스1 선정 국내 10대뉴스]",
-      "source_normalized": "뉴스1",
-      "duplicate_key": "뉴스1::사상 초유 대법원장 탄핵…국가시험 흔든 'ai 역습'[뉴스1 선정 국내 10대뉴스]",
-      "portals": [
-        "naver",
-        "daum"
-      ],
-      "queries": [
-        "석유 담합"
-      ],
-      "duplicate_count": 1,
-      "canonical_url": "https://www.news1.kr/politics/assembly/6384739",
-      "published_at_basis": "original_article",
-      "time_evidence": "원문 published_time 2026-12-14T07:06:15+09:00",
-      "verified": false,
-      "verification_reason": "원문 본문 또는 최초시각 미확인",
-      "id": "58caa5e6d5c2ad41",
-      "grade": "A",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "석유",
-        "담합"
-      ],
-      "quality_status": "review",
-      "status_label": "원문 미확인",
-      "status_reason": "원문 본문 또는 최초시각 미확인"
-    }
-  ],
-  "summary": "수집 기사 1건, 발행사 본문·최초시각 확인 0건, 미확인 1건 구분",
+  "articles": [],
+  "summary": "원수집 검색 결과 2건 보존, 동일 매체·제목 1건으로 병합 후 유가담합 직접 관련성 없는 연간 결산 1건 제외",
   "editorial_audit": {
-    "method": "automated-source-audit",
+    "method": "agent-original-source-and-relevance-review",
     "raw_result_count": 2,
-    "exclusions": [],
+    "exclusions": [
+      {
+        "url": "https://www.news1.kr/politics/assembly/6384739",
+        "title": "사상 초유 대법원장 탄핵…국가시험 흔든 'AI 역습'[뉴스1 선정 국내 10대뉴스]",
+        "reason": "유가담합 직접 관련성 없음: 연간 10대뉴스의 석유화학 수출과 중수청 리니언시는 서로 다른 문맥; 발행사 응답 본문도 불완전",
+        "verified": false,
+        "time_evidence": "원문 published_time 2026-12-14T07:06:15+09:00"
+      }
+    ],
     "collection_warnings": [
       {
         "level": "warning",
@@ -119,7 +90,8 @@
       }
     ],
     "limitations": [
-      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음",
+      "검색 범위는 유가담합 13개 검색어. 검색 미노출 가능성과 발행사 본문 일부 응답 한계 보존; 관련 뉴스 전체 부재를 단정하지 않음"
     ]
   }
 }
