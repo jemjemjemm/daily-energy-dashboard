@@ -1,0 +1,438 @@
+{
+  "title": "F-Issue Report",
+  "subtitle": "뉴스 모니터링",
+  "base_date": "2026-12-14",
+  "slot": "night",
+  "period_start": "2026-12-14T17:00:00+09:00",
+  "period_end": "2026-12-15T00:00:00+09:00",
+  "period_label": "2026-12-14 17:00 ~ 2026-12-15 00:00",
+  "generated_at": "2026-12-16T01:43:56.336631+09:00",
+  "keywords": [
+    "유가담합",
+    "유가 담합",
+    "정유사 담합",
+    "기름값 담합",
+    "석유 담합",
+    "휘발유 담합",
+    "경유 담합",
+    "주유소 담합",
+    "정유업계 담합",
+    "석유제품 담합",
+    "유류가격 담합",
+    "공정위 유가 담합",
+    "공정거래위원회 정유사 담합"
+  ],
+  "total_raw_count": 102,
+  "total_enriched_input_count": 30,
+  "total_in_period_unique_count": 4,
+  "total_unknown_time_count": 0,
+  "total_outside_period_count": 21,
+  "total_deduped_count": 1,
+  "total_ok_count": 0,
+  "total_review_count": 1,
+  "total_excluded_count": 3,
+  "grade_counts": {
+    "A": 0,
+    "B": 0,
+    "C": 1
+  },
+  "portal_counts": {
+    "naver": 58,
+    "daum": 23,
+    "google": 21
+  },
+  "query_counts": {
+    "석유 담합": 1
+  },
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "전체 검색",
+      "message": "public search coverage limit",
+      "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+      "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+      "created_at": "2026-12-16T01:42:31.296335+09:00"
+    }
+  ],
+  "telegram_alert_log": [],
+  "source_review": [
+    {
+      "title": "KB증권 강진두 '원톱' 체제···자본 확충 발판으로 성장 모색",
+      "url": "http://www.finomy.com/news/articleView.html?idxno=270072",
+      "published_at": "2026-12-15T18:09:52+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-15T18:09:52+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "4대 금융 순익 20조 시대 눈앞…금리·비은행·일회성 비용에 성적표 갈린다",
+      "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148392",
+      "published_at": "2026-12-15T16:02:30+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-15T16:02:30+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "‘순익 20조 클럽’ 문턱 선 4대 금융···마진 정체·과징금이 막판 변수 - 스마트비즈",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=162527",
+      "published_at": "2026-12-15T15:39:23+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-15T15:39:23+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "[‘2027년 경제정책방향’ 내주 발표] 4% 육박 성장세 속 ‘양극화 해법’ 주목…‘모두의 성장’ 윤곽",
+      "url": "https://www.naeil.com/news/read/612374?ref=naver",
+      "published_at": "2026-12-15T13:00:05+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-15T13:00:05+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[2026 결산-증권] 9000피의 환희, 반토막의 공포…롤러코스터 증시 - 뉴스웍스",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=906680",
+      "published_at": "2026-12-15T07:00:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-15T07:00:00+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[논현논단-이덕환 칼럼] 최고가격제 출구전략 ‘윈윈’ 모색을",
+      "url": "https://www.etoday.co.kr/news/view/2660726",
+      "published_at": "2026-12-15T06:00:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 최초 등록·입력 2026-12-15 06:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "17만원대 삼성전자…증권가는 매수, 최악 땐 4만원이라는 전문가 왜?",
+      "url": "https://www.segye.com/newsView/20261215501244?OutUrl=naver",
+      "published_at": "2026-12-15T05:00:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 최초 등록·입력 2026-12-15 05:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "키움증권, 순익 1조 시대에도 주가 뒷걸음...12월 시총 6300억원 증발",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513979",
+      "published_at": "2026-12-14T18:25:20+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-14T18:25:20+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "[투데이e코노믹] 은행 \"증권사가 절반\", 증권 \"순익 반토막\"…증안펀드 청구서 싸움",
+      "url": "https://www.todayeconomic.com/news/article.html?no=33259",
+      "published_at": "2026-12-14T17:04:51+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026.12.14 17:04:51",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[2026 결산-정유] 호르무즈 봉쇄부터 역대급 실적까지…격동의 K정유",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329897",
+      "published_at": "2026-12-14T15:18:49+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-14T15:18:49+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "공정위 ‘담합·리베이트 의혹’ 건설사 9곳 조사 착수",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JOGlPbWlNYjVoaW5wYWZrMXZ6VXE5M0s0bElCcU9UVDltdGltTGRNelBvenhPQkFsWEQ0RktRQ3U0V3o1M3RjYXU5RE1lV180M0VDMTZvcVNXSFBNYVNCR3NmYnRXeEtna3fSAW5BVV95cUxPZlM3LWt2UXdwaEdLQTFHajJ4ckM5dlJNVTRmcDgzYjJoZ0MxQ3RzMjNtejVIYUd5TXBYNVUxMkNhcDdYUlVKczhHanpWd2U4OVFhc0tKWi1BSUR4TW5zcUtDZl9GMDVfUm5vdWVaZw?oc=5",
+      "published_at": "2026-12-14T17:24:05+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "AI가 주유소 기름값을 담합시켰나? 소비자들 집단소송",
+      "url": "https://thedrive.co.kr/news/newsview.php?ncode=1065601399141558",
+      "published_at": "2026-12-15T17:23:04+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-15T17:23:04+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "[박원재의 경제가 답이다] 서민을 위한 정부? 약자부터 밀려난다 | 아주경제",
+      "url": "https://www.ajunews.com/view/20261211162521301",
+      "published_at": "2026-12-15T06:00:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026-12-15 06:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "경쟁 주유소가 같은 AI에 기름값 책정 맡긴 결과",
+      "url": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55103",
+      "published_at": "2026-12-14T09:30:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-14T09:30:00+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "공정위, 자산매각 입찰도 담합 감시…17개 기관과 예방방안 논의",
+      "url": "https://www.news1.kr/economy/trend/6387404",
+      "published_at": "2026-12-15T14:30:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-15T14:30:00+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "공정위, 공공부문 입찰담합 근절 위한 제26회 관계기관 협의회 개최 - 日刊 NTN(국세신문사)",
+      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000966",
+      "published_at": "2026-12-15T14:30:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-15T14:30:00+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "골드만삭스, 지속가능금융 1조 달러 시대 연다...한국 금융에 '타산지석'",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17764",
+      "published_at": "2026-12-14T17:35:46+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-14T17:35:46+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "사상 초유 대법원장 탄핵 … '뉴스1 선정 국내 10대뉴스'",
+      "url": "http://www.queen.co.kr/news/articleView.html?idxno=467901",
+      "published_at": "2026-12-14T01:42:53.980533+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "영업수익 줄고 '이름값' 늘고... 삼양홀딩스, 상표권 수입 30% 육박 - 시장경제신문",
+      "url": "https://www.meconomynews.com/news/articleView.html?idxno=204275",
+      "published_at": "2026-12-14T14:31:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026.12.14 14:31",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "공정위, 공공부문 입찰담합 근절 위한 제26회 관계기관 협의회 개최",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96SWh6dEUtSFFOelA0OHNaejZfeW1QSERJZTZlbThiRDg0eTN5M21OTXUyUG1zWk5MZUhsZXhubkdnSEpCUDIweE5lRUFiajJrMzVJak8zRlNLanF5WWZ4bEY5ZHRoeHotemc?oc=5",
+      "published_at": "2026-12-15T14:30:00+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "의령군체육회장, 보조금 부정 집행 수사 의뢰",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0eFVtMzgzZGtoS2NzTm1kQm9aT1p0MTc5S2RqdU5hODh3X2I1VmstemNLN1poRFZWaXY1V3U1ZFdsbnJWUjdCUGJPTlBBVEZuOHRvMlhQRERUZG9CYUhMaHZFWVlUYVlhdHc?oc=5",
+      "published_at": "2026-12-15T22:54:16+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "[증권가 10대 뉴스] 만스피 간다더니 반토막…'극과극' 달린 여의도",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449446",
+      "published_at": "2026-12-14T13:00:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-14T13:00:00+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "공정위 정비사업 담합 조사, 10대 건설사 8곳 포함",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vY3hOckFpeDdfR2hwOGRDVkk0S2x0U2xZdlE2REx0VlBvcVVjdS1RX2kyZ01LRFppZk42UlBfWmJuUGJDTWpvaExoTVp5T2VoUHltNHplZVMyQmFfRVVrUVpDLXI0djJxVmRBd1VB?oc=5",
+      "published_at": "2026-12-15T17:08:57+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "공정위 금융권 담합 조사에 보험사 내부통제 강화",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkTDQ1QVR2N21kRmZ2T1VFSkliOXNMM0VOY1RRQVRVSkREdll3bW1ESGFjc3U3Z1VBVUlpRFA5VTlHb1pYTEZHWTlqYw?oc=5",
+      "published_at": "2026-12-15T18:54:29+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "공정위, ‘담합-리베이트 의혹’ 건설사 9곳 조사",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ic0N5ZGNUS0dUTUIxeXlxYjllX1BBYWlLRU1VUTVxbmE3cW5YaldKdzMtNUwzcFZxVDVsTFR0R2plV1NaYzBMdGgwcHBGOU1PVjNSc1dhbWNJdEVTOTVNSWw4OGpkNmMyblk1bV9TNFBsRy1iN3fSAWZBVV95cUxPbjV1TnRpNWhrWlVYaDdUSWg2aUVDb1htZzhKQ2RzcEFpUVNZYXNLd0x0VWVIV3AtSzBBc2VEWU5KSi1iSS1YUDk3YzN2TTRDemN5bVdLWWxNcjQ3eWpCXy1vYmtQVEE?oc=5",
+      "published_at": "2026-12-15T00:30:00+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    }
+  ],
+  "articles": [
+    {
+      "title": "골드만삭스, 지속가능금융 1조 달러 시대 연다...한국 금융에 '타산지석'",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17764",
+      "source": "ESG경제",
+      "published_at": "2026-12-14T17:35:46+09:00",
+      "snippet": "당시 미국 공화당 정치권은 금융회사들의 공동 기후행동이 기업 간 담합 이나 경쟁 제한에 해당할 수 있다며 압박을 가했다. 이후 JP모건체이스와... 특히 한국은 철강과 석유 화학, 시멘트, 자동차, 반도체 등 탄소 다배출 또는 에너지 다소비 산업의 비중이 높다. 이들 산업의 저탄소 전환을 지원하는...",
+      "collected_at": "2026-12-16T01:42:53.979341+09:00",
+      "normalized_title": "골드만삭스, 지속가능금융 1조 달러 시대 연다...한국 금융에 '타산지석'",
+      "source_normalized": "ESG경제",
+      "duplicate_key": "esg경제::골드만삭스, 지속가능금융 1조 달러 시대 연다...한국 금융에 '타산지석'",
+      "portals": [
+        "naver",
+        "daum"
+      ],
+      "queries": [
+        "석유 담합"
+      ],
+      "duplicate_count": 1,
+      "canonical_url": "https://www.esgeconomy.com/news/articleView.html?idxno=17764",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 published_time 2026-12-14T17:35:46+09:00",
+      "verified": false,
+      "verification_reason": "원문 본문 또는 최초시각 미확인",
+      "id": "ef5e022b175655c7",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "석유",
+        "담합"
+      ],
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "원문 본문 또는 최초시각 미확인"
+    }
+  ],
+  "summary": "수집 기사 1건, 발행사 본문·최초시각 확인 0건, 미확인 1건 구분",
+  "editorial_audit": {
+    "method": "automated-source-audit",
+    "raw_result_count": 102,
+    "exclusions": [
+      {
+        "url": "http://www.finomy.com/news/articleView.html?idxno=270072",
+        "title": "KB증권 강진두 '원톱' 체제···자본 확충 발판으로 성장 모색",
+        "reason": "outside_period"
+      },
+      {
+        "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148392",
+        "title": "4대 금융 순익 20조 시대 눈앞…금리·비은행·일회성 비용에 성적표 갈린다",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.smartbizn.com/news/articleView.html?idxno=162527",
+        "title": "‘순익 20조 클럽’ 문턱 선 4대 금융···마진 정체·과징금이 막판 변수 - 스마트비즈",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.naeil.com/news/read/612374?ref=naver",
+        "title": "[‘2027년 경제정책방향’ 내주 발표] 4% 육박 성장세 속 ‘양극화 해법’ 주목…‘모두의 성장’ 윤곽",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=906680",
+        "title": "[2026 결산-증권] 9000피의 환희, 반토막의 공포…롤러코스터 증시 - 뉴스웍스",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.etoday.co.kr/news/view/2660726",
+        "title": "[논현논단-이덕환 칼럼] 최고가격제 출구전략 ‘윈윈’ 모색을",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.segye.com/newsView/20261215501244?OutUrl=naver",
+        "title": "17만원대 삼성전자…증권가는 매수, 최악 땐 4만원이라는 전문가 왜?",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513979",
+        "title": "키움증권, 순익 1조 시대에도 주가 뒷걸음...12월 시총 6300억원 증발",
+        "reason": "duplicate_or_quality_exclusion"
+      },
+      {
+        "url": "https://www.todayeconomic.com/news/article.html?no=33259",
+        "title": "[투데이e코노믹] 은행 \"증권사가 절반\", 증권 \"순익 반토막\"…증안펀드 청구서 싸움",
+        "reason": "duplicate_or_quality_exclusion"
+      },
+      {
+        "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329897",
+        "title": "[2026 결산-정유] 호르무즈 봉쇄부터 역대급 실적까지…격동의 K정유",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JOGlPbWlNYjVoaW5wYWZrMXZ6VXE5M0s0bElCcU9UVDltdGltTGRNelBvenhPQkFsWEQ0RktRQ3U0V3o1M3RjYXU5RE1lV180M0VDMTZvcVNXSFBNYVNCR3NmYnRXeEtna3fSAW5BVV95cUxPZlM3LWt2UXdwaEdLQTFHajJ4ckM5dlJNVTRmcDgzYjJoZ0MxQ3RzMjNtejVIYUd5TXBYNVUxMkNhcDdYUlVKczhHanpWd2U4OVFhc0tKWi1BSUR4TW5zcUtDZl9GMDVfUm5vdWVaZw?oc=5",
+        "title": "공정위 ‘담합·리베이트 의혹’ 건설사 9곳 조사 착수",
+        "reason": "duplicate_or_quality_exclusion"
+      },
+      {
+        "url": "https://thedrive.co.kr/news/newsview.php?ncode=1065601399141558",
+        "title": "AI가 주유소 기름값을 담합시켰나? 소비자들 집단소송",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.ajunews.com/view/20261211162521301",
+        "title": "[박원재의 경제가 답이다] 서민을 위한 정부? 약자부터 밀려난다 | 아주경제",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55103",
+        "title": "경쟁 주유소가 같은 AI에 기름값 책정 맡긴 결과",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.news1.kr/economy/trend/6387404",
+        "title": "공정위, 자산매각 입찰도 담합 감시…17개 기관과 예방방안 논의",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000966",
+        "title": "공정위, 공공부문 입찰담합 근절 위한 제26회 관계기관 협의회 개최 - 日刊 NTN(국세신문사)",
+        "reason": "outside_period"
+      },
+      {
+        "url": "http://www.queen.co.kr/news/articleView.html?idxno=467901",
+        "title": "사상 초유 대법원장 탄핵 … '뉴스1 선정 국내 10대뉴스'",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.meconomynews.com/news/articleView.html?idxno=204275",
+        "title": "영업수익 줄고 '이름값' 늘고... 삼양홀딩스, 상표권 수입 30% 육박 - 시장경제신문",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96SWh6dEUtSFFOelA0OHNaejZfeW1QSERJZTZlbThiRDg0eTN5M21OTXUyUG1zWk5MZUhsZXhubkdnSEpCUDIweE5lRUFiajJrMzVJak8zRlNLanF5WWZ4bEY5ZHRoeHotemc?oc=5",
+        "title": "공정위, 공공부문 입찰담합 근절 위한 제26회 관계기관 협의회 개최",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0eFVtMzgzZGtoS2NzTm1kQm9aT1p0MTc5S2RqdU5hODh3X2I1VmstemNLN1poRFZWaXY1V3U1ZFdsbnJWUjdCUGJPTlBBVEZuOHRvMlhQRERUZG9CYUhMaHZFWVlUYVlhdHc?oc=5",
+        "title": "의령군체육회장, 보조금 부정 집행 수사 의뢰",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449446",
+        "title": "[증권가 10대 뉴스] 만스피 간다더니 반토막…'극과극' 달린 여의도",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vY3hOckFpeDdfR2hwOGRDVkk0S2x0U2xZdlE2REx0VlBvcVVjdS1RX2kyZ01LRFppZk42UlBfWmJuUGJDTWpvaExoTVp5T2VoUHltNHplZVMyQmFfRVVrUVpDLXI0djJxVmRBd1VB?oc=5",
+        "title": "공정위 정비사업 담합 조사, 10대 건설사 8곳 포함",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkTDQ1QVR2N21kRmZ2T1VFSkliOXNMM0VOY1RRQVRVSkREdll3bW1ESGFjc3U3Z1VBVUlpRFA5VTlHb1pYTEZHWTlqYw?oc=5",
+        "title": "공정위 금융권 담합 조사에 보험사 내부통제 강화",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ic0N5ZGNUS0dUTUIxeXlxYjllX1BBYWlLRU1VUTVxbmE3cW5YaldKdzMtNUwzcFZxVDVsTFR0R2plV1NaYzBMdGgwcHBGOU1PVjNSc1dhbWNJdEVTOTVNSWw4OGpkNmMyblk1bV9TNFBsRy1iN3fSAWZBVV95cUxPbjV1TnRpNWhrWlVYaDdUSWg2aUVDb1htZzhKQ2RzcEFpUVNZYXNLd0x0VWVIV3AtSzBBc2VEWU5KSi1iSS1YUDk3YzN2TTRDemN5bVdLWWxNcjQ3eWpCXy1vYmtQVEE?oc=5",
+        "title": "공정위, ‘담합-리베이트 의혹’ 건설사 9곳 조사",
+        "reason": "outside_period"
+      }
+    ],
+    "collection_warnings": [
+      {
+        "level": "warning",
+        "portal": "naver",
+        "query": "전체 검색",
+        "message": "public search coverage limit",
+        "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+        "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+        "created_at": "2026-12-16T01:42:31.296335+09:00"
+      }
+    ],
+    "limitations": [
+      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+    ]
+  }
+}
