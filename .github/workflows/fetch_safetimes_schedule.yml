@@ -583,7 +583,7 @@ jobs:
   verify-naver-api:
     if: inputs.naver_api_only == true
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 30
     permissions:
       contents: read
     env:
@@ -601,12 +601,20 @@ jobs:
           python -m unittest discover -s oil/tests -p test_naver_api_hub.py
       - name: Verify HTTP 200 and production news collection
         run: python scripts/check_naver_api.py --collect
+      - name: Recheck dated oil and committee collection without replacing reviews
+        if: inputs.target_date != ''
+        env:
+          PROBE_DATE: ${{ inputs.target_date }}
+          PROBE_SLOT: ${{ inputs.report_slot }}
+        run: python -m tools.check_report_collection --date "$PROBE_DATE" --slot "$PROBE_SLOT"
       - name: Save credential-free verification evidence
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: naver-api-hub-check
-          path: .cache/naver-api-check.json
+          path: |
+            .cache/naver-api-check.json
+            .cache/collection-recheck/
 
   simulate-report-bundles:
     if: inputs.simulate_only == true
