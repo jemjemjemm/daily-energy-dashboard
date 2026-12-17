@@ -57,13 +57,14 @@ def main():
             save(folder / f'oil-{day}-{slot}-raw.json', dict(base_date=day, slot=slot,
                  period_start=start.isoformat(), period_end=end.isoformat(), collected_at=now_kst().isoformat(),
                  keywords=KEYWORDS + EVENT_KEYWORDS, items=items, collection_warnings=warnings, portal_counts=counts))
-        return dict(portal_counts=counts, raw_count=len(items), warnings=len(warnings))
+        return dict(portal_counts=counts, raw_count=len(items), warnings=len(warnings),
+                    naver_warnings=sum(w.get('portal') == 'naver' for w in warnings))
 
     def committee_probe():
         output = folder / f'{args.date}-{args.slot}.review.json'
         error = None
         try:
-            committee.collect(args.date, args.slot, output)
+            committee.collect(args.date, args.slot, output, search_only=True)
         except Exception as exc:
             error = type(exc).__name__ + ': ' + str(exc)
         path = output if output.exists() else output.with_suffix('.collection.json')
@@ -73,6 +74,7 @@ def main():
                     naver_successes=sum(r['portal'] == 'naver' and r['status'] == 'ok' for r in logs),
                     naver_raw_count=sum(r['count'] for r in logs if r['portal'] == 'naver'),
                     confirmed=len(data.get('confirmed_candidates', [])), articles=len(data.get('articles', [])),
+                    source_review_performed=not data.get('collection_only', False),
                     editorial_error=error)
 
     with patch.object(requests, 'get', monitored_get), ThreadPoolExecutor(max_workers=2) as pool:
@@ -81,7 +83,8 @@ def main():
         result = dict(date=args.date, slot=args.slot, oil=oil.result(), committee=assembly.result())
     result['naver_http_status_counts'] = dict(Counter(str(c['http_status']) for c in calls))
     result['ok'] = bool(calls) and all(c['http_status'] == 200 for c in calls) and (
-        result['oil']['portal_counts']['naver'] > 0 and result['committee']['naver_raw_count'] > 0 and
+        result['oil']['portal_counts']['naver'] > 0 and result['oil']['naver_warnings'] == 0 and
+        result['committee']['naver_raw_count'] > 0 and
         result['committee']['naver_successes'] == result['committee']['naver_queries'])
     save(folder / 'result.json', result)
     print(json.dumps(result, ensure_ascii=False, indent=2))

@@ -83,7 +83,7 @@ def paced_naver(collector, query, start, end):
                 _naver_last[0] = time.monotonic()
 
 
-def collect(date, slot, output):
+def collect(date, slot, output, *, search_only=False):
     start, end = window(date, slot)
     _naver_blocked[0] = None
     tasks =[(committee, query) for committee, queries in TOPICS.items() for query in queries]
@@ -118,6 +118,11 @@ def collect(date, slot, output):
     failed_topics = [query for _, query in tasks if not any(r['query'] == query and r['status'] == 'ok' for r in logs)]
     if failed_topics:
         raise RuntimeError(f'All search providers failed for topics: {failed_topics}; see {diagnostic}')
+    if search_only:
+        review['collection_only'] = True
+        review['review_method'] = 'search-collection-probe-without-source-editorial-review'
+        save(diagnostic, review)
+        return
     if not raw and all(record['status'] == 'ok' for record in logs):
         # Explicit zero-result responses across all topics are distinguishable
         # from selector failures or blocked search providers.
