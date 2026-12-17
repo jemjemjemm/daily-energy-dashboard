@@ -3,6 +3,11 @@ name: Daily Energy Dashboard - Daily Data Pipeline
 on:
   workflow_dispatch:
     inputs:
+      telegram_check_only:
+        description: "Check Telegram bot authentication and chat access without sending messages"
+        required: false
+        default: false
+        type: boolean
       naver_api_only:
         description: "Verify NAVER API HUB authentication and collection without publishing"
         required: false
@@ -65,11 +70,14 @@ concurrency:
 
 jobs:
   daily-data-pipeline:
-    if: inputs.simulate_only != true && inputs.naver_api_only != true
+    if: inputs.simulate_only != true && inputs.naver_api_only != true && inputs.telegram_check_only != true
     runs-on: ubuntu-latest
 
     env:
       TZ: Asia/Seoul
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      TELEGRAM_NOTIFY_ON_SUCCESS: ${{ vars.TELEGRAM_NOTIFY_ON_SUCCESS || 'false' }}
       OPINET_API_KEY: ${{ secrets.OPINET_API_KEY }}
       ASSEMBLY_API_KEY: ${{ secrets.ASSEMBLY_API_KEY }}
       # Optional editorial API. Original-source rules remain available when
@@ -579,6 +587,31 @@ jobs:
           echo "[WARN] Initial push failed; rebasing onto the latest origin/main before retrying."
           git pull --rebase origin main
           git push
+
+  verify-telegram-api:
+    if: inputs.telegram_check_only == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - run: python -m unittest tests.test_telegram_api_check
+      - name: Check bot authentication and chat access without sending messages
+        run: python scripts/check_telegram_api.py
+      - name: Save credential-free Telegram evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: telegram-api-check
+          path: .cache/telegram-api-check.json
 
   verify-naver-api:
     if: inputs.naver_api_only == true
