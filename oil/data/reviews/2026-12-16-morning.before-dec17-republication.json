@@ -1,0 +1,461 @@
+{
+  "title": "F-Issue Report",
+  "subtitle": "뉴스 모니터링",
+  "base_date": "2026-12-16",
+  "slot": "morning",
+  "period_start": "2026-12-16T00:00:00+09:00",
+  "period_end": "2026-12-16T08:00:00+09:00",
+  "period_label": "2026-12-16 00:00 ~ 2026-12-16 08:00",
+  "generated_at": "2026-12-16T19:11:44.341996+09:00",
+  "keywords": [
+    "유가담합",
+    "유가 담합",
+    "정유사 담합",
+    "기름값 담합",
+    "석유 담합",
+    "휘발유 담합",
+    "경유 담합",
+    "주유소 담합",
+    "정유업계 담합",
+    "석유제품 담합",
+    "유류가격 담합",
+    "공정위 유가 담합",
+    "공정거래위원회 정유사 담합"
+  ],
+  "total_raw_count": 87,
+  "total_enriched_input_count": 29,
+  "total_in_period_unique_count": 3,
+  "total_unknown_time_count": 1,
+  "total_outside_period_count": 21,
+  "total_deduped_count": 1,
+  "total_ok_count": 1,
+  "total_review_count": 0,
+  "total_excluded_count": 2,
+  "grade_counts": {
+    "A": 0,
+    "B": 0,
+    "C": 1
+  },
+  "portal_counts": {
+    "naver": 60,
+    "daum": 12,
+    "google": 15
+  },
+  "query_counts": {
+    "공정위 유가 담합": 1,
+    "유가 담합": 1,
+    "유가담합": 1
+  },
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "전체 검색",
+      "message": "public search coverage limit",
+      "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+      "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+      "created_at": "2026-12-16T19:10:33.592756+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "공정위 유가 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '공정위 유가 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EA%B3%B5%EC%A0%95%EC%9C%84+%EC%9C%A0%EA%B0%80+%EB%8B%B4%ED%95%A9+after%3A2026-12-15+before%3A2026-12-17&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-16T19:11:15.773921+09:00"
+    }
+  ],
+  "telegram_alert_log": [],
+  "source_review": [
+    {
+      "title": "코스피, 장 초반 4900선 붕괴 딛고 저가매수세에 5000선 지켜",
+      "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126924",
+      "published_at": "2026-12-16T17:13:03+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-16T17:13:03+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[M이코노미뉴스] 코스피, 장중 4,860선까지 밀렸다가 반등...반도체주 강세에 5,000선 사수",
+      "url": "https://www.m-economynews.com/news/article.html?no=74488",
+      "published_at": "2026-12-16T16:28:47+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026.12.16 16:28:47",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[KDF 시황] “장중 4800선까지 밀렸는데”…코스피, 반도체·은행주 반등에 5000선 방어",
+      "url": "http://www.kdfnews.com/news/articleView.html?idxno=192360",
+      "published_at": "2026-12-16T16:12:52+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-16T16:12:52+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[오늘의증시] 4800선 내주더니 '급락' 극복...삼전닉스 반등에 5000피 '턱걸이'",
+      "url": "https://economist.co.kr/article/view/ecn202612160045",
+      "published_at": "2026-12-16T16:08:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026.12.16 16:08",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[특징주] 공정위 담합·리베이트 의혹 조사 탓?…건설주 이틀째 약세(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261216057151008?input=1195m",
+      "published_at": "2026-12-16T15:53:33+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-16T15:53:33+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "코스피, 삼전·닉스 반등에 강보합…외인 9일째 ‘팔자’",
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317812",
+      "published_at": "2026-12-16T15:43:07+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-16T15:43:07+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[특징주] 건설주 동반 약세… 공정위 담합·리베이트 조사 여파",
+      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364477",
+      "published_at": "2026-12-16T15:03:55+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-16T15:03:55+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[2026 석유 · 석유화학 부문 결산] 중동발 원유 · 나프타 수급 불안 심화",
+      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307058",
+      "published_at": "2026-12-16T15:02:10+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-16T15:02:10+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "[2026년 서울채권시장 10대 뉴스-②]",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449830",
+      "published_at": "2026-12-16T10:02:01+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-16T10:02:01+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "식품업계, 내년 덩치 키워도 실속은 '고민' - 신아일보",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095163",
+      "published_at": "2026-12-16T05:00:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-16T05:00:00+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "KB증권 강진두 '원톱' 체제···자본 확충 발판으로 성장 모색",
+      "url": "https://cp.news.search.daum.net/p/185626443",
+      "published_at": "2026-12-15T18:09:52+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-15T18:09:52+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[특징주] 공정위 담합·리베이트 의혹 조사 탓?…건설주 이틀째 약세(종합)",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84UVlBMkt2OXNrTlcxLTBCSUlLNzRkaTVBOGxPUDRXdUk2SWF2ZHhrNFI2dk1tclJtaVcycWxSS1JpQWhIbVlnaE5HN1Bmc1ZkRGc?oc=5",
+      "published_at": "2026-12-16T15:53:33+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "[논현논단-이덕환 칼럼] 최고가격제 출구전략 ‘윈윈’ 모색을",
+      "url": "https://www.etoday.co.kr/news/view/2660726",
+      "published_at": "2026-12-15T06:00:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 최초 등록·입력 2026-12-15 06:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "[초점] 유가 급락에 흔들리는 석유 최고가격제…출구전략보다 손실보전이 난제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ieWNLcTJVcTkyU0hDcEJlY3RiRnVZRUxDTXpaUFJqZGdUbHVkS3VEZ1E2dE9IcmlPaFpGRGNDYzF0TVVLeFJTeUxGYkxuY2NRSE43V3FGaFZ6djhHNWEtbUdOUk1CcGdTVFUyeA?oc=5",
+      "published_at": "2026-12-16T07:34:26+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "AI가 주유소 기름값을 담합시켰나? 소비자들 집단소송",
+      "url": "https://thedrive.co.kr/news/newsview.php?ncode=1065601399141558",
+      "published_at": "2026-12-15T17:23:04+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-15T17:23:04+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "[박원재의 경제가 답이다] 서민을 위한 정부? 약자부터 밀려난다 | 아주경제",
+      "url": "https://www.ajunews.com/view/20261211162521301",
+      "published_at": "2026-12-15T06:00:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026-12-15 06:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "AI가 주유소 기름값을 담합시켰나? 소비자들 집단소송",
+      "url": "https://cp.news.search.daum.net/p/185621389",
+      "published_at": "2026-12-15T17:23:04+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-15T17:23:04+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "[SK지오센트릭 리스크] 김원기, 재활용 합작사업 잇단 종료… 울산 NCC 재편 난항",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087185",
+      "published_at": "2026-12-16T16:20:44+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-16T16:20:44+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "[더벨][극동유화 바이오연료 시험대] 신사업 바이오디젤, 단기 성과냈지...",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612141543232120101816",
+      "published_at": "2026-12-16T07:10:49.947683+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "공정위, 자산매각 입찰도 담합 감시…17개 기관과 예방방안 논의",
+      "url": "https://www.news1.kr/economy/trend/6387404",
+      "published_at": "2026-12-15T14:30:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-15T14:30:00+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "공정위, 공공부문 입찰담합 근절 위한 제26회 관계기관 협의회 개최 - 日刊 NTN(국세신문사)",
+      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000966",
+      "published_at": "2026-12-15T14:30:00+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-15T14:30:00+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "[‘2027년 경제정책방향’ 내주 발표] 4% 육박 성장세 속 ‘양극화 해법’ 주목…‘모두의 성장’ 윤곽",
+      "url": "https://www.naeil.com/news/read/612374?ref=naver",
+      "published_at": "2026-12-15T13:00:05+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-15T13:00:05+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[극동유화 바이오연료 시험대] 신사업 바이오디젤, 단기 성과냈지만 원가 부담 '숙제'",
+      "url": "https://cp.news.search.daum.net/p/185638954",
+      "published_at": "",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "정유업계 누적 손실 5조7000억원 추산…정부 보전금은 2조원대",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5TER0RXdYZHQ0Uzd0My1GbkZSU0dxUldWSWVIbFllM2ozSERtcUl4SDBPdzU3Wjd0bUVoQ0ExVU13UDhUaENYakhwNjFnSWdPS1gweUxBRERHdUJoTmZpbXpmSVU1RnhSUldV?oc=5",
+      "published_at": "2026-12-16T12:10:52+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "의령군체육회장, 보조금 부정 집행 수사 의뢰",
+      "url": "http://v.daum.net/v/20261215225736803",
+      "published_at": "2026-12-15T22:57:00+09:00",
+      "verified": false,
+      "time_evidence": "포털 본문 최초 입력 2026. 12. 15. 22:57",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    }
+  ],
+  "articles": [
+    {
+      "title": "식품업계, 내년 덩치 키워도 실속은 '고민' - 신아일보",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095163",
+      "source": "신아일보",
+      "published_at": "2026-12-16T05:00:00+09:00",
+      "snippet": "다만 원재료 가격 상승과 정부의 담합 제재 강화로 수익성 개선은 쉽지 않을 전망이다. 16일 NICE(나이스)신용평가의 '2027 산업전망' 보고서에 따르면... 이는 러시아·우크라이나 전쟁에 따른 흑해 항만 수출 차질, 중동전쟁에 따른 유가 상승, 이상기후로 인한 작황 불안 등이 복합적으로 작용한 결과다. 현재...",
+      "collected_at": "2026-12-16T19:10:34.955642+09:00",
+      "normalized_title": "식품업계, 내년 덩치 키워도 실속은 '고민' - 신아일보",
+      "source_normalized": "신아일보",
+      "duplicate_key": "신아일보::식품업계, 내년 덩치 키워도 실속은 '고민' - 신아일보",
+      "portals": [
+        "naver",
+        "daum"
+      ],
+      "queries": [
+        "공정위 유가 담합",
+        "유가 담합",
+        "유가담합"
+      ],
+      "duplicate_count": 0,
+      "canonical_url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095163",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 published_time 2026-12-16T05:00:00+09:00",
+      "verified": true,
+      "verification_reason": "발행사 본문·최초시각 확인",
+      "id": "100ca9a50874757d",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "유가",
+        "담합",
+        "제재"
+      ],
+      "quality_status": "ok",
+      "status_label": "정상",
+      "status_reason": "유가담합 관련 맥락 확인"
+    }
+  ],
+  "summary": "수집 기사 1건, 발행사 본문·최초시각 확인 1건, 미확인 0건 구분",
+  "editorial_audit": {
+    "method": "automated-source-audit",
+    "raw_result_count": 87,
+    "exclusions": [
+      {
+        "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126924",
+        "title": "코스피, 장 초반 4900선 붕괴 딛고 저가매수세에 5000선 지켜",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.m-economynews.com/news/article.html?no=74488",
+        "title": "[M이코노미뉴스] 코스피, 장중 4,860선까지 밀렸다가 반등...반도체주 강세에 5,000선 사수",
+        "reason": "outside_period"
+      },
+      {
+        "url": "http://www.kdfnews.com/news/articleView.html?idxno=192360",
+        "title": "[KDF 시황] “장중 4800선까지 밀렸는데”…코스피, 반도체·은행주 반등에 5000선 방어",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://economist.co.kr/article/view/ecn202612160045",
+        "title": "[오늘의증시] 4800선 내주더니 '급락' 극복...삼전닉스 반등에 5000피 '턱걸이'",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.yna.co.kr/view/AKR20261216057151008?input=1195m",
+        "title": "[특징주] 공정위 담합·리베이트 의혹 조사 탓?…건설주 이틀째 약세(종합)",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317812",
+        "title": "코스피, 삼전·닉스 반등에 강보합…외인 9일째 ‘팔자’",
+        "reason": "outside_period"
+      },
+      {
+        "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364477",
+        "title": "[특징주] 건설주 동반 약세… 공정위 담합·리베이트 조사 여파",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307058",
+        "title": "[2026 석유 · 석유화학 부문 결산] 중동발 원유 · 나프타 수급 불안 심화",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449830",
+        "title": "[2026년 서울채권시장 10대 뉴스-②]",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://cp.news.search.daum.net/p/185626443",
+        "title": "KB증권 강진두 '원톱' 체제···자본 확충 발판으로 성장 모색",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84UVlBMkt2OXNrTlcxLTBCSUlLNzRkaTVBOGxPUDRXdUk2SWF2ZHhrNFI2dk1tclJtaVcycWxSS1JpQWhIbVlnaE5HN1Bmc1ZkRGc?oc=5",
+        "title": "[특징주] 공정위 담합·리베이트 의혹 조사 탓?…건설주 이틀째 약세(종합)",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.etoday.co.kr/news/view/2660726",
+        "title": "[논현논단-이덕환 칼럼] 최고가격제 출구전략 ‘윈윈’ 모색을",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ieWNLcTJVcTkyU0hDcEJlY3RiRnVZRUxDTXpaUFJqZGdUbHVkS3VEZ1E2dE9IcmlPaFpGRGNDYzF0TVVLeFJTeUxGYkxuY2NRSE43V3FGaFZ6djhHNWEtbUdOUk1CcGdTVFUyeA?oc=5",
+        "title": "[초점] 유가 급락에 흔들리는 석유 최고가격제…출구전략보다 손실보전이 난제",
+        "reason": "duplicate_or_quality_exclusion"
+      },
+      {
+        "url": "https://thedrive.co.kr/news/newsview.php?ncode=1065601399141558",
+        "title": "AI가 주유소 기름값을 담합시켰나? 소비자들 집단소송",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.ajunews.com/view/20261211162521301",
+        "title": "[박원재의 경제가 답이다] 서민을 위한 정부? 약자부터 밀려난다 | 아주경제",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://cp.news.search.daum.net/p/185621389",
+        "title": "AI가 주유소 기름값을 담합시켰나? 소비자들 집단소송",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087185",
+        "title": "[SK지오센트릭 리스크] 김원기, 재활용 합작사업 잇단 종료… 울산 NCC 재편 난항",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612141543232120101816",
+        "title": "[더벨][극동유화 바이오연료 시험대] 신사업 바이오디젤, 단기 성과냈지...",
+        "reason": "duplicate_or_quality_exclusion"
+      },
+      {
+        "url": "https://www.news1.kr/economy/trend/6387404",
+        "title": "공정위, 자산매각 입찰도 담합 감시…17개 기관과 예방방안 논의",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000966",
+        "title": "공정위, 공공부문 입찰담합 근절 위한 제26회 관계기관 협의회 개최 - 日刊 NTN(국세신문사)",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.naeil.com/news/read/612374?ref=naver",
+        "title": "[‘2027년 경제정책방향’ 내주 발표] 4% 육박 성장세 속 ‘양극화 해법’ 주목…‘모두의 성장’ 윤곽",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://cp.news.search.daum.net/p/185638954",
+        "title": "[극동유화 바이오연료 시험대] 신사업 바이오디젤, 단기 성과냈지만 원가 부담 '숙제'",
+        "reason": "unknown_search_time"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5TER0RXdYZHQ0Uzd0My1GbkZSU0dxUldWSWVIbFllM2ozSERtcUl4SDBPdzU3Wjd0bUVoQ0ExVU13UDhUaENYakhwNjFnSWdPS1gweUxBRERHdUJoTmZpbXpmSVU1RnhSUldV?oc=5",
+        "title": "정유업계 누적 손실 5조7000억원 추산…정부 보전금은 2조원대",
+        "reason": "outside_period"
+      },
+      {
+        "url": "http://v.daum.net/v/20261215225736803",
+        "title": "의령군체육회장, 보조금 부정 집행 수사 의뢰",
+        "reason": "outside_period"
+      }
+    ],
+    "collection_warnings": [
+      {
+        "level": "warning",
+        "portal": "naver",
+        "query": "전체 검색",
+        "message": "public search coverage limit",
+        "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+        "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+        "created_at": "2026-12-16T19:10:33.592756+09:00"
+      },
+      {
+        "level": "warning",
+        "portal": "google",
+        "query": "공정위 유가 담합",
+        "message": "google collection failed",
+        "user_message": "구글뉴스에서 '공정위 유가 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+        "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EA%B3%B5%EC%A0%95%EC%9C%84+%EC%9C%A0%EA%B0%80+%EB%8B%B4%ED%95%A9+after%3A2026-12-15+before%3A2026-12-17&hl=ko&gl=KR&ceid=KR:ko",
+        "created_at": "2026-12-16T19:11:15.773921+09:00"
+      }
+    ],
+    "limitations": [
+      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+    ]
+  }
+}

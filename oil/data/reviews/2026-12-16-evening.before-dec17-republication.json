@@ -1,0 +1,413 @@
+{
+  "title": "F-Issue Report",
+  "subtitle": "뉴스 모니터링",
+  "base_date": "2026-12-16",
+  "slot": "evening",
+  "period_start": "2026-12-16T08:00:00+09:00",
+  "period_end": "2026-12-16T17:00:00+09:00",
+  "period_label": "2026-12-16 08:00 ~ 2026-12-16 17:00",
+  "generated_at": "2026-12-17T03:53:49.802470+09:00",
+  "keywords": [
+    "유가담합",
+    "유가 담합",
+    "정유사 담합",
+    "기름값 담합",
+    "석유 담합",
+    "휘발유 담합",
+    "경유 담합",
+    "주유소 담합",
+    "정유업계 담합",
+    "석유제품 담합",
+    "유류가격 담합",
+    "공정위 유가 담합",
+    "공정거래위원회 정유사 담합"
+  ],
+  "total_raw_count": 79,
+  "total_enriched_input_count": 23,
+  "total_in_period_unique_count": 10,
+  "total_unknown_time_count": 0,
+  "total_outside_period_count": 4,
+  "total_deduped_count": 4,
+  "total_ok_count": 2,
+  "total_review_count": 2,
+  "total_excluded_count": 6,
+  "grade_counts": {
+    "A": 0,
+    "B": 0,
+    "C": 4
+  },
+  "portal_counts": {
+    "naver": 42,
+    "daum": 35,
+    "google": 2
+  },
+  "query_counts": {
+    "SK에너지 담합": 2,
+    "경유 담합": 1,
+    "공정위 유가 담합": 2,
+    "석유 담합": 2,
+    "석유제품 담합": 2,
+    "유가 담합": 3,
+    "유가담합": 3,
+    "정유사 담합": 1,
+    "정유업계 담합": 2,
+    "현대오일뱅크 담합": 1,
+    "휘발유 담합": 1
+  },
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "전체 검색",
+      "message": "public search coverage limit",
+      "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+      "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+      "created_at": "2026-12-17T03:52:39.923692+09:00"
+    }
+  ],
+  "telegram_alert_log": [],
+  "source_review": [
+    {
+      "title": "코스피, 장중 '5천선' 이탈…5040으로 반등 - 코리아리포트",
+      "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56037",
+      "published_at": "2026-12-16T20:01:30+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-16T20:01:30+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "코스피, 장 초반 4900선 붕괴 딛고 저가매수세에 5000선 지켜",
+      "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126924",
+      "published_at": "2026-12-16T17:13:03+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-16T17:13:03+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[M이코노미뉴스] 코스피, 장중 4,860선까지 밀렸다가 반등...반도체주 강세에 5,000선 사수",
+      "url": "https://www.m-economynews.com/news/article.html?no=74488",
+      "published_at": "2026-12-16T16:28:47+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026.12.16 16:28:47",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[KDF 시황] “장중 4800선까지 밀렸는데”…코스피, 반도체·은행주 반등에 5000선 방어",
+      "url": "http://www.kdfnews.com/news/articleView.html?idxno=192360",
+      "published_at": "2026-12-16T16:12:52+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-16T16:12:52+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[오늘의증시] 4800선 내주더니 '급락' 극복...삼전닉스 반등에 5000피 '턱걸이'",
+      "url": "https://economist.co.kr/article/view/ecn202612160045",
+      "published_at": "2026-12-16T16:08:00+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026.12.16 16:08",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[특징주] 공정위 담합·리베이트 의혹 조사 탓?…건설주 이틀째 약세(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261216057151008?input=1195m",
+      "published_at": "2026-12-16T15:53:33+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-16T15:53:33+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "코스피, 삼전·닉스 반등에 강보합…외인 9일째 ‘팔자’",
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317812",
+      "published_at": "2026-12-16T15:43:07+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-16T15:43:07+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[특징주] 건설주 동반 약세… 공정위 담합·리베이트 조사 여파",
+      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364477",
+      "published_at": "2026-12-16T15:03:55+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-16T15:03:55+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[2026 석유 · 석유화학 부문 결산] 중동발 원유 · 나프타 수급 불안 심화",
+      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307058",
+      "published_at": "2026-12-16T15:02:10+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-16T15:02:10+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "[2026년 서울채권시장 10대 뉴스-②]",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449830",
+      "published_at": "2026-12-16T10:02:01+09:00",
+      "verified": false,
+      "time_evidence": "원문 published_time 2026-12-16T10:02:01+09:00",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[M이코노미뉴스] 코스피, 장중 4,860선까지 밀렸다가 반등...반도체주 강세에 5,000선 사수",
+      "url": "https://cp.news.search.daum.net/p/185674509",
+      "published_at": "2026-12-16T16:28:47+09:00",
+      "verified": false,
+      "time_evidence": "원문 최초 등록·입력 2026.12.16 16:28:47",
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[마감시황] 장중 급락 딛고…코스피 5000선 지켰다",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xbGQ5OTZBX3IzUmVjRkluQ0ZXcjlPc3R3RzFXUXg0cHhmaGRjNnNpd0hvWmMyaGFIWk50enF6QWFrQXUyMTJkN0FkZVZubnE2Z3EzdFJ4YThzSzhFOWgxNlFMbnlEWDYt?oc=5",
+      "published_at": "2026-12-16T17:00:00+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "Google RSS 검색시각·문맥 확인. 발행사 원문 미확인."
+    },
+    {
+      "title": "[SK지오센트릭 리스크] 김원기, 재활용 합작사업 잇단 종료… 울산 NCC 재편 난항",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087185",
+      "published_at": "2026-12-16T16:20:44+09:00",
+      "verified": true,
+      "time_evidence": "원문 published_time 2026-12-16T16:20:44+09:00",
+      "verification_reason": "발행사 본문·최초시각 확인"
+    },
+    {
+      "title": "[더벨][극동유화 바이오연료 시험대] 신사업 바이오디젤, 단기 성과냈지...",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612141543232120101816",
+      "published_at": "2026-12-16T07:52:57.946608+09:00",
+      "verified": false,
+      "time_evidence": null,
+      "verification_reason": "원문 본문 또는 최초시각 미확인"
+    }
+  ],
+  "articles": [
+    {
+      "title": "[M이코노미뉴스] 코스피, 장중 4,860선까지 밀렸다가 반등...반도체주 강세에 5,000선 사수",
+      "url": "https://www.m-economynews.com/news/article.html?no=74488",
+      "source": "M이코노미뉴스",
+      "published_at": "2026-12-16T16:28:47+09:00",
+      "snippet": "미·중 반도체 협력 기대감에 삼전·닉스 동반 상승 외국인 9거래일 연속 순매도 SK하이닉스 20조원 자사주 매입 사실상 종료 건설주, 공정위 담합 ... 유가 증권시장에서 외국인은 9,413억원을 순매도하며 9거래일 연속 매도 우위를 이어갔다. 다만 전날 2조8,294억원과 비교하면 순매도 규모는 3분의 1...",
+      "collected_at": "2026-12-17T03:52:41.297813+09:00",
+      "normalized_title": "[M이코노미뉴스] 코스피, 장중 4,860선까지 밀렸다가 반등...반도체주 강세에 5,000선 사수",
+      "source_normalized": "M이코노미뉴스",
+      "duplicate_key": "m이코노미뉴스::[m이코노미뉴스] 코스피, 장중 4,860선까지 밀렸다가 반등...반도체주 강세에 5,000선 사수",
+      "portals": [
+        "naver"
+      ],
+      "queries": [
+        "공정위 유가 담합",
+        "유가 담합",
+        "유가담합"
+      ],
+      "duplicate_count": 0,
+      "canonical_url": "https://www.m-economynews.com/news/article.html?no=74488",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 최초 등록·입력 2026.12.16 16:28:47",
+      "verified": false,
+      "verification_reason": "원문 본문 또는 최초시각 미확인",
+      "id": "232780e133a3c947",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "유가",
+        "공정위",
+        "담합"
+      ],
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "원문 본문 또는 최초시각 미확인"
+    },
+    {
+      "title": "[SK지오센트릭 리스크] 김원기, 재활용 합작사업 잇단 종료… 울산 NCC 재편 난항",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087185",
+      "source": "뉴스클레임",
+      "published_at": "2026-12-16T16:20:44+09:00",
+      "snippet": "중국발 공급과잉과 나프타 수급 불안, 울산공장 사망사고 관련 사법절차, 화학제품 담합 의혹 조사도 김 사장이 넘겨받은 사안들이다. 김 사장은... 김 사장의 취임으로 지난해 12월부터 이어진 김종화 SK에너지 사장의 SK 지오센트릭 대표이사 겸직 체제는 약 11개월 만에 종료됐다. SK 지오센트릭은 2011년...",
+      "collected_at": "2026-12-17T03:52:57.945142+09:00",
+      "normalized_title": "[SK지오센트릭 리스크] 김원기, 재활용 합작사업 잇단 종료… 울산 NCC 재편 난항",
+      "source_normalized": "뉴스클레임",
+      "duplicate_key": "뉴스클레임::[sk지오센트릭 리스크] 김원기, 재활용 합작사업 잇단 종료… 울산 ncc 재편 난항",
+      "portals": [
+        "naver",
+        "daum"
+      ],
+      "queries": [
+        "SK에너지 담합",
+        "석유 담합",
+        "석유제품 담합",
+        "정유업계 담합"
+      ],
+      "duplicate_count": 2,
+      "canonical_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087185",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 published_time 2026-12-16T16:20:44+09:00",
+      "verified": true,
+      "verification_reason": "발행사 본문·최초시각 확인",
+      "id": "bdb2133e10b8a7cc",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "나프타",
+        "담합",
+        "조사"
+      ],
+      "quality_status": "ok",
+      "status_label": "정상",
+      "status_reason": "유가담합 관련 맥락 확인"
+    },
+    {
+      "title": "[2026 석유 · 석유화학 부문 결산] 중동발 원유 · 나프타 수급 불안 심화",
+      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307058",
+      "source": "투데이에너지",
+      "published_at": "2026-12-16T15:02:10+09:00",
+      "snippet": "정유 사 손실 보전 논란 석유화학 업계 사업 구조 재편... 울산 1호 프로젝트 지연 정유 사 '유가 담합 '도 주요 현안으로 부상했다. 지난 3월 서울중앙지방검찰청 공정거래조사부는 정유 사 간 '유가 담합 ' 정황을 포착하고 SK에너지, GS칼텍스, S-OIL, HD현대오일뱅크 등 정유 4사를 전격 압수수색했다. 이후 지난 6월...",
+      "collected_at": "2026-12-17T03:52:41.302307+09:00",
+      "normalized_title": "[2026 석유 · 석유화학 부문 결산] 중동발 원유 · 나프타 수급 불안 심화",
+      "source_normalized": "투데이에너지",
+      "duplicate_key": "투데이에너지::[2026 석유 · 석유화학 부문 결산] 중동발 원유 · 나프타 수급 불안 심화",
+      "portals": [
+        "naver",
+        "daum"
+      ],
+      "queries": [
+        "SK에너지 담합",
+        "경유 담합",
+        "석유 담합",
+        "석유제품 담합",
+        "유가 담합",
+        "유가담합",
+        "정유사 담합",
+        "정유업계 담합",
+        "현대오일뱅크 담합",
+        "휘발유 담합"
+      ],
+      "duplicate_count": 2,
+      "canonical_url": "https://www.todayenergy.kr/news/articleView.html?idxno=307058",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 published_time 2026-12-16T15:02:10+09:00",
+      "verified": true,
+      "verification_reason": "발행사 본문·최초시각 확인",
+      "id": "542452cbb4b7b239",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "유가",
+        "석유",
+        "나프타",
+        "담합",
+        "조사"
+      ],
+      "quality_status": "ok",
+      "status_label": "정상",
+      "status_reason": "유가담합 관련 맥락 확인"
+    },
+    {
+      "title": "[KDF 시황] “장중 4800선까지 밀렸는데”…코스피, 반도체·은행주 반등에 5000선 방어",
+      "url": "http://www.kdfnews.com/news/articleView.html?idxno=192360",
+      "source": "한국면세뉴스",
+      "published_at": "2026-12-16T16:12:52+09:00",
+      "snippet": "유가 증권시장에서 외국인은 9413억원을 순매도하며 9거래일 연속 매도 우위를 보였다. 다만 전날 2조8294억원에 달했던 순매도 규모는 3분의 1... 공정위 는 지난 14일 현대건설과 GS건설, 대우건설 등 건설사 9곳의 본사에 조사관을 보내 관련 자료를 확보한 것으로 알려졌다. 수도권 재건축·재개발...",
+      "collected_at": "2026-12-17T03:52:41.298546+09:00",
+      "normalized_title": "[KDF 시황] “장중 4800선까지 밀렸는데”…코스피, 반도체·은행주 반등에 5000선 방어",
+      "source_normalized": "한국면세뉴스",
+      "duplicate_key": "한국면세뉴스::[kdf 시황] “장중 4800선까지 밀렸는데”…코스피, 반도체·은행주 반등에 5000선 방어",
+      "portals": [
+        "naver",
+        "daum"
+      ],
+      "queries": [
+        "공정위 유가 담합",
+        "유가 담합",
+        "유가담합"
+      ],
+      "duplicate_count": 1,
+      "canonical_url": "http://www.kdfnews.com/news/articleView.html?idxno=192360",
+      "published_at_basis": "original_article",
+      "time_evidence": "원문 published_time 2026-12-16T16:12:52+09:00",
+      "verified": false,
+      "verification_reason": "원문 본문 또는 최초시각 미확인",
+      "id": "62d3c32e42b5c390",
+      "grade": "C",
+      "published_at_status": "known",
+      "matched_keywords": [
+        "유가",
+        "공정위",
+        "조사"
+      ],
+      "quality_status": "review",
+      "status_label": "원문 미확인",
+      "status_reason": "원문 본문 또는 최초시각 미확인"
+    }
+  ],
+  "summary": "수집 기사 4건, 발행사 본문·최초시각 확인 2건, 미확인 2건 구분",
+  "editorial_audit": {
+    "method": "automated-source-audit",
+    "raw_result_count": 79,
+    "exclusions": [
+      {
+        "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56037",
+        "title": "코스피, 장중 '5천선' 이탈…5040으로 반등 - 코리아리포트",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126924",
+        "title": "코스피, 장 초반 4900선 붕괴 딛고 저가매수세에 5000선 지켜",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://economist.co.kr/article/view/ecn202612160045",
+        "title": "[오늘의증시] 4800선 내주더니 '급락' 극복...삼전닉스 반등에 5000피 '턱걸이'",
+        "reason": "duplicate_or_quality_exclusion"
+      },
+      {
+        "url": "https://www.yna.co.kr/view/AKR20261216057151008?input=1195m",
+        "title": "[특징주] 공정위 담합·리베이트 의혹 조사 탓?…건설주 이틀째 약세(종합)",
+        "reason": "duplicate_or_quality_exclusion"
+      },
+      {
+        "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317812",
+        "title": "코스피, 삼전·닉스 반등에 강보합…외인 9일째 ‘팔자’",
+        "reason": "duplicate_or_quality_exclusion"
+      },
+      {
+        "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364477",
+        "title": "[특징주] 건설주 동반 약세… 공정위 담합·리베이트 조사 여파",
+        "reason": "duplicate_or_quality_exclusion"
+      },
+      {
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449830",
+        "title": "[2026년 서울채권시장 10대 뉴스-②]",
+        "reason": "duplicate_or_quality_exclusion"
+      },
+      {
+        "url": "https://cp.news.search.daum.net/p/185674509",
+        "title": "[M이코노미뉴스] 코스피, 장중 4,860선까지 밀렸다가 반등...반도체주 강세에 5,000선 사수",
+        "reason": "duplicate_or_quality_exclusion"
+      },
+      {
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xbGQ5OTZBX3IzUmVjRkluQ0ZXcjlPc3R3RzFXUXg0cHhmaGRjNnNpd0hvWmMyaGFIWk50enF6QWFrQXUyMTJkN0FkZVZubnE2Z3EzdFJ4YThzSzhFOWgxNlFMbnlEWDYt?oc=5",
+        "title": "[마감시황] 장중 급락 딛고…코스피 5000선 지켰다",
+        "reason": "outside_period"
+      },
+      {
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612141543232120101816",
+        "title": "[더벨][극동유화 바이오연료 시험대] 신사업 바이오디젤, 단기 성과냈지...",
+        "reason": "outside_period"
+      }
+    ],
+    "collection_warnings": [
+      {
+        "level": "warning",
+        "portal": "naver",
+        "query": "전체 검색",
+        "message": "public search coverage limit",
+        "user_message": "네이버 공개 검색의 페이지 제한으로 일부 기사 누락 가능성이 있습니다. Daum 검색과 구글 검색으로 보완했습니다.",
+        "technical_detail": "네이버 공개 검색은 첫 화면 결과만 제공하며 start 페이지 인수가 동일 결과를 반환합니다. 공식 API 없이 네이버 전수 수집을 보장할 수 없습니다. Daum 검색과 검색어별 Google RSS로 보완합니다.",
+        "created_at": "2026-12-17T03:52:39.923692+09:00"
+      }
+    ],
+    "limitations": [
+      "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+    ]
+  }
+}

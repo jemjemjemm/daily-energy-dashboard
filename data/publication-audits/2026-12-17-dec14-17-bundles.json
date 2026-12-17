@@ -1,0 +1,169 @@
+{
+  "targets": [
+    {
+      "date": "2026-12-14",
+      "slot": "morning",
+      "daily": true,
+      "committees": {
+        "industry": 3,
+        "climate_labor": 3,
+        "finance": 4
+      },
+      "oil": [
+        {
+          "date": "2026-12-14",
+          "slot": "morning",
+          "articles": 0
+        },
+        {
+          "date": "2026-12-13",
+          "slot": "night",
+          "articles": 0
+        }
+      ],
+      "monitoring": 27
+    },
+    {
+      "date": "2026-12-14",
+      "slot": "evening",
+      "daily": true,
+      "committees": {
+        "industry": 2,
+        "climate_labor": 4,
+        "finance": 1
+      },
+      "oil": [
+        {
+          "date": "2026-12-14",
+          "slot": "evening",
+          "articles": 2
+        }
+      ],
+      "monitoring": 27
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "morning",
+      "daily": true,
+      "committees": {
+        "industry": 2,
+        "climate_labor": 1,
+        "finance": 1
+      },
+      "oil": [
+        {
+          "date": "2026-12-15",
+          "slot": "morning",
+          "articles": 3
+        },
+        {
+          "date": "2026-12-14",
+          "slot": "night",
+          "articles": 0
+        }
+      ],
+      "monitoring": 27
+    },
+    {
+      "date": "2026-12-15",
+      "slot": "evening",
+      "daily": true,
+      "committees": {
+        "industry": 6,
+        "climate_labor": 1,
+        "finance": 3
+      },
+      "oil": [
+        {
+          "date": "2026-12-15",
+          "slot": "evening",
+          "articles": 1
+        }
+      ],
+      "monitoring": 27
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "morning",
+      "daily": true,
+      "committees": {
+        "industry": 1,
+        "climate_labor": 1,
+        "finance": 3
+      },
+      "oil": [
+        {
+          "date": "2026-12-16",
+          "slot": "morning",
+          "articles": 2
+        },
+        {
+          "date": "2026-12-15",
+          "slot": "night",
+          "articles": 1
+        }
+      ],
+      "monitoring": 27
+    },
+    {
+      "date": "2026-12-16",
+      "slot": "evening",
+      "daily": true,
+      "committees": {
+        "industry": 2,
+        "climate_labor": 1,
+        "finance": 2
+      },
+      "oil": [
+        {
+          "date": "2026-12-16",
+          "slot": "evening",
+          "articles": 3
+        }
+      ],
+      "monitoring": 27
+    },
+    {
+      "date": "2026-12-17",
+      "slot": "morning",
+      "daily": true,
+      "committees": {
+        "industry": 4,
+        "climate_labor": 3,
+        "finance": 3
+      },
+      "oil": [
+        {
+          "date": "2026-12-17",
+          "slot": "morning",
+          "articles": 0
+        },
+        {
+          "date": "2026-12-16",
+          "slot": "night",
+          "articles": 0
+        }
+      ],
+      "monitoring": 27
+    }
+  ],
+  "tests": {
+    "report_and_collection": 46,
+    "oil": 45
+  },
+  "naver_recheck": {
+    "requests": 208,
+    "http_200": 208,
+    "probe_slots": 5,
+    "secrets_logged": false
+  },
+  "limitations": [
+    "공개 검색 노출·페이지 한도와 일부 발행사 접근 제약은 각 검토 파일에 기록; 원문·최초시각 미확인 기사는 검증 완료로 표시하지 않음."
+  ],
+  "view_checks": [
+    "Daily Morning·Evening 보존 및 Evening 기본 펼침(12/14~12/16)",
+    "국회 1/2/3 순서 및 접힌 Morning 다시 열기",
+    "400px 모바일 화면 줄바꿈·가로 넘침 및 월간 일정 모달 확인",
+    "기존 Morning 12/14·12/17 및 Monitoring 33회의/27보고서 보존"
+  ]
+}

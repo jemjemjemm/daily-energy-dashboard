@@ -183,7 +183,7 @@ class ReportBundleTests(unittest.TestCase):
 
     def test_search_outage_does_not_become_no_news(self):
         from tools import collect_committee_news as collector
-        with tempfile.TemporaryDirectory() as temp, patch.dict('os.environ', {'ANTHROPIC_API_KEY': 'test'}), \
+        with tempfile.TemporaryDirectory() as temp, patch.dict('os.environ', {'ANTHROPIC_API_KEY': 'test', 'NAVER_CLIENT_ID': '', 'NAVER_CLIENT_SECRET': ''}), \
              patch.object(collector, 'TOPICS', {'industry': ['산업부']}), \
              patch.object(collector, 'collect_naver_public', side_effect=ValueError('blocked')), \
              patch.object(collector, 'collect_daum_public', side_effect=ValueError('blocked')), \

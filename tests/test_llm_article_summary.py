@@ -7,6 +7,26 @@ from scripts.llm_article_summary import _build_user_prompt, enrich_article_summa
 
 
 class ArticleContentTest(unittest.TestCase):
+    def test_news1_structured_paragraphs_exclude_related_stories(self) -> None:
+        import json
+        text = '정부는 중소기업의 수출 지원 정책을 발표했다. ' * 12
+        data = {'props': {'pageProps': {'articleView': {'contentArrange': [
+            {'type': 'image', 'content': '사진 설명'}, {'type': 'text', 'content': text}
+        ]}, 'related': '별도 사건'}}}
+        body = extract_article_body('<script id="__NEXT_DATA__" type="application/json">' + json.dumps(data) + '</script><article>' + '관련기사 ' * 100 + '</article>')
+        self.assertIn('수출 지원 정책', body)
+        self.assertNotIn('관련기사', body)
+        self.assertNotIn('사진 설명', body)
+
+    def test_specific_body_precedes_generic_related_article(self) -> None:
+        related = "관련기사 의원 발언과 별도 사건 소개. " * 15
+        main = "정부는 사업장 대기정보 통합플랫폼 구축 계획을 논의했다. " * 10
+        body = extract_article_body(
+            f'<article>{related}</article><div id="article-view-content-div">{main}</div>'
+        )
+        self.assertIn("통합플랫폼", body)
+        self.assertNotIn("관련기사", body)
+
     def test_byline_removal_preserves_the_opening_article_sentence(self) -> None:
         html = """
         <html><body><div class="article_view">

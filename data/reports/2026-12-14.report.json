@@ -12,16 +12,21 @@
     "report_title": "Daily Issue Report",
     "report_badge": "정유 · 석유화학 · LNG",
     "meta_description": "정유·석유화학·LNG 관련 일일 유가 동향 및 주요 이슈 리포트",
-    "previous_source_date": "2026-12-11"
+    "previous_source_date": "2026-12-11",
+    "report_slot": "evening"
   },
   "summary": [
     {
       "type": "today",
-      "text": "금일 주요 일정: 10:00 김동아 의원실 등, 청년의 분노에 답하다: 공천·입법·기후위기 해법모색(의원회관 제4간담회의실), 14:00 서왕진 의원실 등, 기후위기 시대 탈탄소 전력계획의 조건(의원회관 제5간담회의실), 기후부, 금강홍수통제소 신청사 입주식(15:00 공주), 기후부, 석탄발전 폐지지역(경남) 경제 활성화 방안 간담회(15:40 세종)"
+      "text": "금일 주요 일정: 10:00 김동아 의원실 등, 청년의 분노에 답하다: 공천·입법·기후위기 해법모색(의원회관 제4간담회의실), 14:00 서왕진 의원실 등, 기후위기 시대 탈탄소 전력계획의 조건(의원회관 제5간담회의실), 기후부, 금강홍수통제소 신청사 입주식(15:00 공주), 기후부, 석탄발전 폐지지역(경남) 경제 활성화 방안 간담회(15:40 세종) 일정 확인"
     },
     {
       "type": "news_trend",
       "text": "△정유사 휘발유 공급가 2주간 26.85원 인하 대비 주유소 판매가 1.82원 하락 △국제유가 하락·미 국채금리 하락에 따른 달러 약세 △[사설] 석유 최고가격제 장기화에 따른 재정 부담 지적 및 출구전략 제언"
+    },
+    {
+      "type": "news_trend_afternoon",
+      "text": "(Evening) 호르무즈 봉쇄와 정유업계 실적 변화를 중심으로 연간 산업 동향 점검 △경쟁 주유소의 동일 AI 가격 책정 도구 사용과 담합 논란 점검 △전기차 생산세액공제 연계 구매 부담 완화·협력사 지원 추진"
     }
   ],
   "prices": {
@@ -1502,8 +1507,6 @@
         "summary": "정유사 휘발유 공급가 2주간 26.85원 인하 대비 주유소 판매가 1.82원 하락",
         "snippet": "뉴스1 2시간 전 다음뉴스 2 휘발유 공급가 27원 내릴 때 주유소는 2원 '찔끔'…더딘 기름값 인하 정보가 표시돼 있다. 2026.12.10 ⓒ 뉴스1 김진환 기자 (세종=뉴스1) 김승준 기자 = 정부가 석유 최고가격을 인하하기 전부터 정유사 들이 휘발유 공급가격을 2주간 리터(L)당 27원 가까이 내렸지만, 주유소 판매가격은 2원도 채 떨어지지 않은 것으로 나타났다. 통상...",
         "published_at_kst": "",
-        "industry_relevance": 5,
-        "score": 11,
         "score_breakdown": {
           "keyword": 5,
           "title_importance": 2,
@@ -1517,13 +1520,11 @@
       {
         "title": "원·달러 환율, 1325.0원…달러, 국제유가 급락 속 약세",
         "press": "조세일보",
-        "press_grade": "B",
+        "press_grade": "C",
         "url": "https://cp.news.search.daum.net/p/185527502",
         "summary": "국제유가 하락·미 국채금리 하락에 따른 달러 약세",
         "snippet": "조세일보 39분 전 원·달러 환율, 1325.0원…달러, 국제유가 급락 속 약세 다소 낮아진 점이 달러 약세 요인으로 작용했다. 국제유가는 미국 하원의 이란 전쟁 제한 결의안 가결과 호르무즈 해협을 통한 원유 수송량 증가 등에 지정학적 불확실성이 완화되면서 급락했다. 다만 연준 위원들의 매파적인 발언이 이어지며 추가 긴축에 대한...",
         "published_at_kst": "",
-        "industry_relevance": 4,
-        "score": 11,
         "score_breakdown": {
           "keyword": 5,
           "title_importance": 4,
@@ -1542,8 +1543,6 @@
         "summary": "[사설] 석유 최고가격제 장기화에 따른 재정 부담 지적 및 출구전략 제언",
         "snippet": "머니투데이 4시간 전 다음뉴스 [사설] 또 연장된 최고가격제, 출구전략 모색을 작용해 시장 가격이 빠르게 하락하는 것을 막는 역효과를 낳을 수 있다. 국가재정에 미치는 악영향도 무시할 수 없다. 정부가 정유사 손실 보전을 위해 확보·편성한 재원은 올해와 내년 예산을 합해 5조6497억원에 이른다. 이마저도 업계가 주장하는 손해분에는...",
         "published_at_kst": "",
-        "industry_relevance": 4,
-        "score": 13,
         "score_breakdown": {
           "keyword": 5,
           "title_importance": 4,
@@ -1685,6 +1684,63 @@
       "merged_at": "2026-12-14 08:37:32 KST",
       "merge_script": "merge_prices_into_report.py v1.4",
       "needs_review": true
+    },
+    "news_afternoon": {
+      "source_file": "data/news/2026-12-14.evening.json",
+      "article_count": 3,
+      "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
+      "status": "updated",
+      "needs_review": true,
+      "report_slot": "evening"
     }
+  },
+  "news_trend_afternoon": {
+    "summary": "호르무즈 봉쇄와 정유업계 실적 변화를 중심으로 연간 산업 동향 점검 △경쟁 주유소의 동일 AI 가격 책정 도구 사용과 담합 논란 점검 △전기차 생산세액공제 연계 구매 부담 완화·협력사 지원 추진",
+    "trend_paragraphs": [
+      "경향신문은 특히 정유사가 직접 운영하는 직영주유소를 콕 집어 석유제품 판매 가격 인하를 독려했다.",
+      "연합뉴스는 강경 우파인 베냐민 네타냐후 이스라엘 전 총리 실각으로 중동 지역의 지정학적 긴장 완화와 함께 해상 운임과 정제마진이 하락이 이어질 수 있다는 전망이 커지며 14일 해운주와 정유주가 약세를 보였다.",
+      "매일일보는 산업부는 이날 오후 대한석유협회에서 열린 SK에너지·GS칼텍스·S-OIL·HD현대오일뱅크·한화토탈에너지스 등 정유업계와의 석유시장·수급 점검회의에서 직영주유소를 중심으로 최고가격 인하분을 신속히 반영해 줄 것을."
+    ],
+    "articles": [
+      {
+        "title": "[2026 결산-정유] 호르무즈 봉쇄부터 역대급 실적까지…격동의 K정유",
+        "press": "포인트데일리",
+        "press_grade": "C",
+        "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329897",
+        "summary": "호르무즈 봉쇄와 정유업계 실적 변화를 중심으로 연간 산업 동향 점검",
+        "snippet": "호르무즈 봉쇄와 정유업계 실적 변화를 중심으로 연간 산업 동향 점검",
+        "published_at_kst": "2026-12-14 15:18",
+        "summary_basis": "confirmed_original_article",
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-14T15:18:49+09:00"
+      },
+      {
+        "title": "경쟁 주유소가 같은 AI에 기름값 책정 맡긴 결과",
+        "press": "포춘코리아",
+        "press_grade": "C",
+        "url": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55103",
+        "summary": "경쟁 주유소의 동일 AI 가격 책정 도구 사용과 담합 논란 점검",
+        "snippet": "경쟁 주유소의 동일 AI 가격 책정 도구 사용과 담합 논란 점검",
+        "published_at_kst": "2026-12-14 09:30",
+        "summary_basis": "confirmed_original_article",
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-14T09:30:00+09:00"
+      },
+      {
+        "title": "현대차·기아, 전기차 세액공제 화답…\"고객 구매부담 덜겠다\"",
+        "press": "머니투데이",
+        "press_grade": "A",
+        "url": "https://www.mt.co.kr/industry/2026/12/14/2026121409311197678",
+        "summary": "전기차 생산세액공제 연계 구매 부담 완화·협력사 지원 추진",
+        "snippet": "전기차 생산세액공제 연계 구매 부담 완화·협력사 지원 추진",
+        "published_at_kst": "2026-12-14 11:00",
+        "summary_basis": "confirmed_original_article",
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-14T11:00:00+09:00"
+      }
+    ],
+    "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
+    "needs_review": true,
+    "report_slot": "evening"
   }
 }

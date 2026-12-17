@@ -39,7 +39,8 @@ def parse_article_html(content: bytes | str, url: str, source: str = "") -> dict
         basis = "포털 본문 최초 입력"
     timestamp = ""
     if raw_time:
-        value = re.sub(r"[.]\s*", "-", raw_time.strip()).replace("오전", "AM").replace("오후", "PM") if not re.search(r"T\d", raw_time) else raw_time
+        value = re.sub(r"[.]\s*", "-", raw_time.strip()) if not re.search(r"T\d", raw_time) else raw_time
+        value = re.sub(r"(오전|오후)\s*(\d{1,2}):", lambda m: f"{int(m[2]) % 12 + (12 if m[1] == '오후' else 0):02d}:", value)
         value = re.sub(r"(\d)-(?=\s)", r"\1", value)
         try:
             dt = parser.parse(value)

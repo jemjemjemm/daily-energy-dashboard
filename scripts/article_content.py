@@ -24,7 +24,6 @@ ARTICLE_SELECTORS = (
     "#harmonyContainer",
     "#dic_area",
     "#newsct_article",
-    "article",
     ".article-body",
     ".article_body",
     ".news_body",
@@ -36,6 +35,7 @@ ARTICLE_SELECTORS = (
     "#article-view-content-div",
     "#news_body_area",
     ".article_txt",
+    "article",
 )
 
 BOILERPLATE_PATTERNS = (
@@ -80,6 +80,23 @@ def _json_ld_bodies(soup: Any) -> Iterable[str]:
                 stack.extend(v for v in item.values() if isinstance(v, (dict, list)))
             elif isinstance(item, list):
                 stack.extend(item)
+
+    # News1 renders article paragraphs from its explicit articleView payload;
+    # server HTML can contain only captions and related-story cards.
+    node = soup.select_one('script#__NEXT_DATA__')
+    if node:
+        try:
+            from bs4 import BeautifulSoup
+            payload = json.loads(node.string or node.get_text())
+            parts = payload['props']['pageProps']['articleView']['contentArrange']
+            text = ' '.join(
+                clean_text(BeautifulSoup(part.get('content', ''), 'html.parser').get_text(' ', strip=True))
+                for part in parts if part.get('type') in {'text', 'div'}
+            )
+            if text:
+                yield text
+        except (ValueError, TypeError, KeyError):
+            pass
 
 
 def extract_article_body(html: str | bytes, max_chars: int = MAX_BODY_CHARS) -> str:

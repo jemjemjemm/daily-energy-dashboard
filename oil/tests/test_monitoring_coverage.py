@@ -71,6 +71,11 @@ class MonitoringCoverageTests(unittest.TestCase):
         self.assertEqual(row['published_at'], '2026-10-07T14:22:34+09:00')
         self.assertTrue(row['verified'])
 
+    def test_korean_ampm_preserves_initial_publication_hour(self):
+        for label, hour in [('오전 12:05:01', '00:05:01'), ('오전 5:00:04', '05:00:04'), ('오후 5:00:04', '17:00:04')]:
+            row = parse_article_html('등록 2026-12-15 ' + label, 'https://press.test/a')
+            self.assertEqual(row['published_at'], '2026-12-15T' + hour + '+09:00')
+
     def test_later_page_failure_keeps_collected_articles(self):
         with patch('collect_news.requests.get', side_effect=[Mock(content=self.page(1).encode()), requests.Timeout('page two')]):
             with self.assertRaises(PartialCollectionError) as raised:
