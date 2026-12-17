@@ -3,7 +3,7 @@
   "slot": "morning",
   "status": "published",
   "period": "수집 기간: 2026-12-13 17:00 ~ 2026-12-14 08:00 (KST)",
-  "published_at": "2026-12-14T08:41:31+09:00",
+  "published_at": "2026-12-17T10:43:53+09:00",
   "committees": [
     {
       "id": "industry",
@@ -88,6 +88,30 @@
       "priority": [],
       "all": [
         {
+          "title": "[취재수첩] 도덕적 해이 우려되는 '산재 추정제'",
+          "url": "https://www.hankyung.com/article/2026121367591",
+          "press": "한국경제",
+          "published_at": "2026-12-13T17:52:00+09:00",
+          "time_evidence": "원문 최초 등록·입력 2026.12.13 17:52",
+          "source_body_sha256": "2bb8741423fc76c4d417470a6a7f2d2b0226af735022f1f6b64eefb8a420cae8",
+          "summary": "산재 추정제 법안 심사에 대한 기업 반론권 보장 및 제도 재검토 제언",
+          "event_id": "occupational-disease-presumption",
+          "committees": [
+            "climate_labor"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "본문 기노위 고용노동법안심사소위의 산업재해보상보험법 개정안 심사 명시. 취재수첩의 우려·제언을 확정 사실과 구분",
+          "categories": [],
+          "category_reason": "",
+          "importance": {
+            "legislation": 2,
+            "impact": 2,
+            "speaker": 1
+          },
+          "verified": true
+        },
+        {
           "title": "73년만에 '노동감독관 직무집행법' 제정...'직무·권한 체계화'",
           "url": "https://www.guminews.net/news/articleView.html?idxno=18100",
           "press": "경북구미신문",
@@ -171,6 +195,57 @@
       ],
       "all": [
         {
+          "title": "국회 묶인 '국부펀드'…투자 골든타임 놓친다",
+          "url": "https://www.hankyung.com/article/2026121367881",
+          "press": "한국경제",
+          "published_at": "2026-12-13T18:18:00+09:00",
+          "time_evidence": "원문 최초 등록·입력 2026.12.13 18:18",
+          "source_body_sha256": "66461390e42b36123bee5e5a31c3a0acbc10fffac4dee2d84977d6b2b723831f",
+          "summary": "전략형 국부펀드 출범 근거 법안 재경위 계류와 출범 준비 점검",
+          "event_id": "sovereign-fund-bill",
+          "committees": [
+            "finance"
+          ],
+          "members": [
+            "오기형",
+            "김태년"
+          ],
+          "speaker_role": "member",
+          "committee_reason": "한국투자공사법 개정안의 재경위 계류를 본문에서 확인. 발의자 오기형·김태년은 roster Sheet0!D437·D442 재경위 소속 대조",
+          "categories": [],
+          "category_reason": "",
+          "importance": {
+            "legislation": 2,
+            "impact": 3,
+            "speaker": 2
+          },
+          "verified": true
+        },
+        {
+          "title": "공공기관 109곳 줄인다는데⋯‘숫자’ 너머 개혁 효과는[공공기관 개혁 100일]",
+          "url": "https://www.etoday.co.kr/news/view/2660143",
+          "press": "이투데이",
+          "published_at": "2026-12-14T05:00:00+09:00",
+          "time_evidence": "원문 최초 등록·입력 2026-12-14 05:00",
+          "source_body_sha256": "a3788cf7ef50f3296eccce08de15f701d50ba0f1e274a221a673f173c9ac8fcc",
+          "summary": "공공기관 기능개혁의 기관 수 감축·정원·인건비 효과 점검",
+          "event_id": "public-institution-reform",
+          "committees": [
+            "finance"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "재정경제부 기능개혁 계획 및 국회 입법조사처 자료에 근거한 공공기관 재정·인력운용 정책 분석. 개별 발전사 통합은 보조 사례",
+          "categories": [],
+          "category_reason": "",
+          "importance": {
+            "legislation": 0,
+            "impact": 3,
+            "speaker": 1
+          },
+          "verified": true
+        },
+        {
           "summary": "안도걸 의원, 외국인 신원확인 통합시스템 구축비 19억 7100만원 예산 반영",
           "event_id": "e572a65ac40382a0b4a9",
           "committees": [
@@ -225,10 +300,10 @@
       ]
     }
   ],
-  "review_method": "agent-original-body-and-initial-time-editorial-review",
+  "review_method": "preserved-reviewed-articles-plus-api-hub-source-recheck",
   "limitations": [
-    "일부 검색원 오류; 주제별 검색 결과·오류 및 보완 검색 기록은 검토 파일 참조",
-    "발행사 원문·최초시각 미확인 후보는 제외; 확인 기사만 수록하며 전체 뉴스 부재를 의미하지 않음",
-    "자동 후보 분류 후 발행사 본문 재확인·보완 검색 수행. 공개 검색 노출 한계로 전수성 보장 불가; 미확인 후보는 제외 기록 보존."
+    "API HUB 재점검: 네이버 23개 검색어 모두 성공. 유가·국회 합계 API 요청 43회 전부 HTTP 200",
+    "Daum·Google 일부 검색 실패 및 발행사 원문 접근 제한은 별도 기록. 원수집 수치는 중복·시간대 밖 포함",
+    "기존 확인 기사 7건을 보존하고 새 후보 중 본문·최초시각·소관 확인 기사 3건만 추가. 나머지 새 검색 후보는 확인 완료로 간주하지 않음"
   ]
 }

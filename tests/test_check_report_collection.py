@@ -48,3 +48,20 @@ class CollectionProbeTests(unittest.TestCase):
         code, result = self.run_probe(401)
         self.assertEqual(code, 1)
         self.assertFalse(result['ok'])
+
+    def test_search_only_preserves_raw_results_without_claiming_editorial_review(self):
+        collector = probe.committee
+        with tempfile.TemporaryDirectory() as temp, \
+             patch.dict('os.environ', {'NAVER_CLIENT_ID': '', 'NAVER_CLIENT_SECRET': ''}), \
+             patch.object(collector, 'TOPICS', {'industry': ['test']}), \
+             patch.object(collector, 'collect_naver_public', return_value=[{'url': 'https://example.com', 'title': 'candidate'}]), \
+             patch.object(collector, 'collect_daum_public', return_value=[]), \
+             patch.object(collector, 'collect_google_rss', return_value=[]), \
+             patch.object(collector, 'parse_article_html', side_effect=AssertionError('Unexpected source review')):
+            target = Path(temp) / 'probe.review.json'
+            collector.collect('2026-12-14', 'morning', target, search_only=True)
+            self.assertFalse(target.exists())
+            data = json.loads(target.with_suffix('.collection.json').read_text(encoding='utf-8'))
+            self.assertTrue(data['collection_only'])
+            self.assertEqual(data['search_log'][0]['count'], 1)
+            self.assertEqual(data['articles'], [])
