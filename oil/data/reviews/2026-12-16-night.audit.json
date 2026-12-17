@@ -1,0 +1,298 @@
+{
+  "method": "automated-source-audit-and-assistant-review",
+  "raw_result_count": 7,
+  "exclusions": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xbGQ5OTZBX3IzUmVjRkluQ0ZXcjlPc3R3RzFXUXg0cHhmaGRjNnNpd0hvWmMyaGFIWk50enF6QWFrQXUyMTJkN0FkZVZubnE2Z3EzdFJ4YThzSzhFOWgxNlFMbnlEWDYt?oc=5",
+      "title": "[마감시황] 장중 급락 딛고…코스피 5000선 지켰다",
+      "published_at": "2026-12-16T17:00:00+09:00",
+      "verified": null,
+      "time_evidence": null,
+      "verification_reason": null,
+      "reason": "유가담합 직접 관련성 미확보"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xbGQ5OTZBX3IzUmVjRkluQ0ZXcjlPc3R3RzFXUXg0cHhmaGRjNnNpd0hvWmMyaGFIWk50enF6QWFrQXUyMTJkN0FkZVZubnE2Z3EzdFJ4YThzSzhFOWgxNlFMbnlEWDYt?oc=5",
+      "title": "[마감시황] 장중 급락 딛고…코스피 5000선 지켰다",
+      "published_at": "2026-12-16T17:00:00+09:00",
+      "verified": null,
+      "time_evidence": null,
+      "verification_reason": null,
+      "reason": "유가담합 직접 관련성 미확보"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91b1VkREdQVFJ3SlFEU3M3VGFPbkdxLXNwTjZOa0lLd2I3NmppQ3FuUW43WV9oOGprTjk2M1lSVXlpQ0hBZkh3WGVtT1pta090YlE?oc=5",
+      "title": "치솟는 기름값 1900원 코앞…\"몰염치한 폭리\" 칼 뽑았다",
+      "published_at": "2026-12-17T08:11:17+09:00",
+      "verified": null,
+      "time_evidence": null,
+      "verification_reason": null,
+      "reason": "outside_period"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VT3hiM1ZJZmJXTVF0UlFRcmRGTzl1elczOEFvdkRoMWlQMkNHWjByOEhlRUNWeUw3SENLNGJxT3g3dVpYTmVUcmNjc3BieVJHSmc?oc=5",
+      "title": "호르무즈 ‘완전 봉쇄’ 경고...생명줄 ‘담수화 설비’도 공격 예고",
+      "published_at": "2026-12-17T06:43:42+09:00",
+      "verified": null,
+      "time_evidence": null,
+      "verification_reason": null,
+      "reason": "outside_period"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xbGQ5OTZBX3IzUmVjRkluQ0ZXcjlPc3R3RzFXUXg0cHhmaGRjNnNpd0hvWmMyaGFIWk50enF6QWFrQXUyMTJkN0FkZVZubnE2Z3EzdFJ4YThzSzhFOWgxNlFMbnlEWDYt?oc=5",
+      "title": "[마감시황] 장중 급락 딛고…코스피 5000선 지켰다",
+      "published_at": "2026-12-16T17:00:00+09:00",
+      "verified": null,
+      "time_evidence": null,
+      "verification_reason": null,
+      "reason": "유가담합 직접 관련성 미확보"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xbGQ5OTZBX3IzUmVjRkluQ0ZXcjlPc3R3RzFXUXg0cHhmaGRjNnNpd0hvWmMyaGFIWk50enF6QWFrQXUyMTJkN0FkZVZubnE2Z3EzdFJ4YThzSzhFOWgxNlFMbnlEWDYt?oc=5",
+      "title": "[마감시황] 장중 급락 딛고…코스피 5000선 지켰다",
+      "published_at": "2026-12-16T17:00:00+09:00",
+      "verified": null,
+      "time_evidence": null,
+      "verification_reason": null,
+      "reason": "유가담합 직접 관련성 미확보"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VT3hiM1ZJZmJXTVF0UlFRcmRGTzl1elczOEFvdkRoMWlQMkNHWjByOEhlRUNWeUw3SENLNGJxT3g3dVpYTmVUcmNjc3BieVJHSmc?oc=5",
+      "title": "호르무즈 ‘완전 봉쇄’ 경고...생명줄 ‘담수화 설비’도 공격 예고",
+      "published_at": "2026-12-17T06:43:42+09:00",
+      "verified": null,
+      "time_evidence": null,
+      "verification_reason": null,
+      "reason": "outside_period"
+    }
+  ],
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "유가담합",
+      "message": "naver collection failed",
+      "user_message": "네이버뉴스에서 '유가담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 401 Client Error: Unauthorized for url: https://openapi.naver.com/v1/search/news.json?query=%EC%9C%A0%EA%B0%80%EB%8B%B4%ED%95%A9&display=100&start=1&sort=date",
+      "created_at": "2026-12-17T10:07:55.107537+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "유가 담합",
+      "message": "naver collection failed",
+      "user_message": "네이버뉴스에서 '유가 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 401 Client Error: Unauthorized for url: https://openapi.naver.com/v1/search/news.json?query=%EC%9C%A0%EA%B0%80+%EB%8B%B4%ED%95%A9&display=100&start=1&sort=date",
+      "created_at": "2026-12-17T10:07:57.098478+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "정유사 담합",
+      "message": "naver collection failed",
+      "user_message": "네이버뉴스에서 '정유사 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 401 Client Error: Unauthorized for url: https://openapi.naver.com/v1/search/news.json?query=%EC%A0%95%EC%9C%A0%EC%82%AC+%EB%8B%B4%ED%95%A9&display=100&start=1&sort=date",
+      "created_at": "2026-12-17T10:07:58.860036+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "기름값 담합",
+      "message": "naver collection failed",
+      "user_message": "네이버뉴스에서 '기름값 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 401 Client Error: Unauthorized for url: https://openapi.naver.com/v1/search/news.json?query=%EA%B8%B0%EB%A6%84%EA%B0%92+%EB%8B%B4%ED%95%A9&display=100&start=1&sort=date",
+      "created_at": "2026-12-17T10:08:00.861348+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "석유 담합",
+      "message": "naver collection failed",
+      "user_message": "네이버뉴스에서 '석유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 401 Client Error: Unauthorized for url: https://openapi.naver.com/v1/search/news.json?query=%EC%84%9D%EC%9C%A0+%EB%8B%B4%ED%95%A9&display=100&start=1&sort=date",
+      "created_at": "2026-12-17T10:08:02.731361+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "휘발유 담합",
+      "message": "naver collection failed",
+      "user_message": "네이버뉴스에서 '휘발유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 401 Client Error: Unauthorized for url: https://openapi.naver.com/v1/search/news.json?query=%ED%9C%98%EB%B0%9C%EC%9C%A0+%EB%8B%B4%ED%95%A9&display=100&start=1&sort=date",
+      "created_at": "2026-12-17T10:08:04.601324+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "경유 담합",
+      "message": "naver collection failed",
+      "user_message": "네이버뉴스에서 '경유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 401 Client Error: Unauthorized for url: https://openapi.naver.com/v1/search/news.json?query=%EA%B2%BD%EC%9C%A0+%EB%8B%B4%ED%95%A9&display=100&start=1&sort=date",
+      "created_at": "2026-12-17T10:08:06.429301+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "경유 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '경유 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EA%B2%BD%EC%9C%A0+%EB%8B%B4%ED%95%A9+after%3A2026-12-16+before%3A2026-12-18&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-17T10:08:07.861694+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "주유소 담합",
+      "message": "naver collection failed",
+      "user_message": "네이버뉴스에서 '주유소 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 401 Client Error: Unauthorized for url: https://openapi.naver.com/v1/search/news.json?query=%EC%A3%BC%EC%9C%A0%EC%86%8C+%EB%8B%B4%ED%95%A9&display=100&start=1&sort=date",
+      "created_at": "2026-12-17T10:08:08.502344+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "정유업계 담합",
+      "message": "naver collection failed",
+      "user_message": "네이버뉴스에서 '정유업계 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 401 Client Error: Unauthorized for url: https://openapi.naver.com/v1/search/news.json?query=%EC%A0%95%EC%9C%A0%EC%97%85%EA%B3%84+%EB%8B%B4%ED%95%A9&display=100&start=1&sort=date",
+      "created_at": "2026-12-17T10:08:10.415164+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "석유제품 담합",
+      "message": "naver collection failed",
+      "user_message": "네이버뉴스에서 '석유제품 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 401 Client Error: Unauthorized for url: https://openapi.naver.com/v1/search/news.json?query=%EC%84%9D%EC%9C%A0%EC%A0%9C%ED%92%88+%EB%8B%B4%ED%95%A9&display=100&start=1&sort=date",
+      "created_at": "2026-12-17T10:08:12.241016+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "유류가격 담합",
+      "message": "naver collection failed",
+      "user_message": "네이버뉴스에서 '유류가격 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 401 Client Error: Unauthorized for url: https://openapi.naver.com/v1/search/news.json?query=%EC%9C%A0%EB%A5%98%EA%B0%80%EA%B2%A9+%EB%8B%B4%ED%95%A9&display=100&start=1&sort=date",
+      "created_at": "2026-12-17T10:08:14.187152+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "공정위 유가 담합",
+      "message": "naver collection failed",
+      "user_message": "네이버뉴스에서 '공정위 유가 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 401 Client Error: Unauthorized for url: https://openapi.naver.com/v1/search/news.json?query=%EA%B3%B5%EC%A0%95%EC%9C%84+%EC%9C%A0%EA%B0%80+%EB%8B%B4%ED%95%A9&display=100&start=1&sort=date",
+      "created_at": "2026-12-17T10:08:15.955748+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "공정거래위원회 정유사 담합",
+      "message": "naver collection failed",
+      "user_message": "네이버뉴스에서 '공정거래위원회 정유사 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 401 Client Error: Unauthorized for url: https://openapi.naver.com/v1/search/news.json?query=%EA%B3%B5%EC%A0%95%EA%B1%B0%EB%9E%98%EC%9C%84%EC%9B%90%ED%9A%8C+%EC%A0%95%EC%9C%A0%EC%82%AC+%EB%8B%B4%ED%95%A9&display=100&start=1&sort=date",
+      "created_at": "2026-12-17T10:08:17.720802+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "SK에너지 담합",
+      "message": "naver collection failed",
+      "user_message": "네이버뉴스에서 'SK에너지 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 401 Client Error: Unauthorized for url: https://openapi.naver.com/v1/search/news.json?query=SK%EC%97%90%EB%84%88%EC%A7%80+%EB%8B%B4%ED%95%A9&display=100&start=1&sort=date",
+      "created_at": "2026-12-17T10:08:19.609383+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "현대오일뱅크 담합",
+      "message": "naver collection failed",
+      "user_message": "네이버뉴스에서 '현대오일뱅크 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 401 Client Error: Unauthorized for url: https://openapi.naver.com/v1/search/news.json?query=%ED%98%84%EB%8C%80%EC%98%A4%EC%9D%BC%EB%B1%85%ED%81%AC+%EB%8B%B4%ED%95%A9&display=100&start=1&sort=date",
+      "created_at": "2026-12-17T10:08:21.604182+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "정유 44조",
+      "message": "naver collection failed",
+      "user_message": "네이버뉴스에서 '정유 44조' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 401 Client Error: Unauthorized for url: https://openapi.naver.com/v1/search/news.json?query=%EC%A0%95%EC%9C%A0+44%EC%A1%B0&display=100&start=1&sort=date",
+      "created_at": "2026-12-17T10:08:23.336672+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "유가 짬짜미",
+      "message": "naver collection failed",
+      "user_message": "네이버뉴스에서 '유가 짬짜미' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 401 Client Error: Unauthorized for url: https://openapi.naver.com/v1/search/news.json?query=%EC%9C%A0%EA%B0%80+%EC%A7%AC%EC%A7%9C%EB%AF%B8&display=100&start=1&sort=date",
+      "created_at": "2026-12-17T10:08:25.169823+09:00"
+    },
+    {
+      "level": "warning",
+      "portal": "naver",
+      "query": "전체 검색",
+      "message": "naver blocked",
+      "user_message": "네이버 검색이 수집 서버에서 차단(HTTP 403)되어 검색어 17개 중 17개를 네이버에서 수집하지 못했습니다. Daum·구글 검색 결과로 보완했습니다.",
+      "technical_detail": "HTTPError: 403 Client Error: Forbidden for url: https://search.naver.com/search.naver?where=news&query=%EC%9C%A0%EA%B0%80%EB%8B%B4%ED%95%A9&sort=1&pd=3&ds=2026.12.16&de=2026.12.17",
+      "created_at": "2026-12-17T10:04:12.109895+09:00",
+      "skipped_queries": [
+        "유가담합",
+        "유가 담합",
+        "정유사 담합",
+        "기름값 담합",
+        "석유 담합",
+        "휘발유 담합",
+        "경유 담합",
+        "주유소 담합",
+        "정유업계 담합",
+        "석유제품 담합",
+        "유류가격 담합",
+        "공정위 유가 담합",
+        "공정거래위원회 정유사 담합",
+        "SK에너지 담합",
+        "현대오일뱅크 담합",
+        "정유 44조",
+        "유가 짬짜미"
+      ]
+    },
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "공정거래위원회 정유사 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '공정거래위원회 정유사 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EA%B3%B5%EC%A0%95%EA%B1%B0%EB%9E%98%EC%9C%84%EC%9B%90%ED%9A%8C+%EC%A0%95%EC%9C%A0%EC%82%AC+%EB%8B%B4%ED%95%A9+after%3A2026-12-16+before%3A2026-12-18&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-17T10:04:04.732652+09:00"
+    }
+  ],
+  "naver_api_check": {
+    "endpoint": "https://openapi.naver.com/v1/search/news.json",
+    "credentials_present": true,
+    "http_status": 401,
+    "ok": false,
+    "error_code": "024"
+  },
+  "limitations": [
+    "GitHub 네이버 공식 API HTTP 401·024; 로컬 공개검색 HTTP 403",
+    "Daum 검색 결과 0건·Google 일부 HTTP 429; 전체 뉴스 부재를 의미하지 않음",
+    "동일 매체·정규화 제목만 병합하며 다른 매체 동일 사건 보존; 원수집 두 실행 결과를 그대로 보존"
+  ],
+  "supplemental_searches": [
+    {
+      "query": "2026.12.17 유가담합 정유사 담합 기름값 담합",
+      "results": "시간대 안 유가담합 직접 관련 원문 확인 근거 미확보"
+    },
+    {
+      "query": "2026.12.16 정유 담합",
+      "results": "시간대 안 유가담합 직접 관련 원문 확인 근거 미확보"
+    }
+  ],
+  "supplemental_exclusions": [
+    {
+      "url": "https://kpenews.com/View.aspx?No=4360262",
+      "reason": "12/16 08:02 보도: Night 및 Morning 시간대 밖, 최고가격제 일반 정책 기사"
+    }
+  ]
+}

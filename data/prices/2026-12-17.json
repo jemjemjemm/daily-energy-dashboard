@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.1",
+  "date": "2026-12-17",
+  "source_site": "오피넷",
+  "category": "국제유가",
+  "unit": "$/Bbl",
+  "collected_at": "2026-12-17 10:07:53 KST",
+  "source_urls": {
+    "crude": "https://www.opinet.co.kr/gloptotSelect.do",
+    "products": "https://www.opinet.co.kr/glopopdSelect.do"
+  },
+  "api": {
+    "opinet_api_key_env": "OPINET_API_KEY",
+    "api_key_provided": true,
+    "note": "국제유가 메뉴 데이터는 현재 HTML 표에서 추출합니다. API Key는 향후 공식 국제유가 API 확인 시 사용합니다."
+  },
+  "crude": {
+    "latest_date": "2026-12-16",
+    "latest": {
+      "Dubai": 78.99,
+      "Brent": 86.18,
+      "WTI": 78.34
+    },
+    "cards": [
+      {
+        "label": "Brent",
+        "value": 86.18,
+        "change": 3.01,
+        "direction": "up",
+        "unit": "$/Bbl"
+      },
+      {
+        "label": "WTI",
+        "value": 78.34,
+        "change": 2.26,
+        "direction": "up",
+        "unit": "$/Bbl"
+      },
+      {
+        "label": "Dubai",
+        "value": 78.99,
+        "change": -0.1,
+        "direction": "down",
+        "unit": "$/Bbl"
+      }
+    ],
+    "chart_series": {
+      "Brent": [
+        {
+          "date": "2026-12-15",
+          "label": "12/15",
+          "value": 83.17
+        },
+        {
+          "date": "2026-12-16",
+          "label": "12/16",
+          "value": 86.18
+        }
+      ],
+      "WTI": [
+        {
+          "date": "2026-12-15",
+          "label": "12/15",
+          "value": 76.08
+        },
+        {
+          "date": "2026-12-16",
+          "label": "12/16",
+          "value": 78.34
+        }
+      ],
+      "Dubai": [
+        {
+          "date": "2026-12-15",
+          "label": "12/15",
+          "value": 79.09
+        },
+        {
+          "date": "2026-12-16",
+          "label": "12/16",
+          "value": 78.99
+        }
+      ]
+    },
+    "rows": [
+      {
+        "date": "2026-12-15",
+        "values": [
+          79.09,
+          83.17,
+          76.08
+        ],
+        "raw": "26년12월15일 79.09 83.17 76.08"
+      },
+      {
+        "date": "2026-12-16",
+        "values": [
+          78.99,
+          86.18,
+          78.34
+        ],
+        "raw": "26년12월16일 78.99 86.18 78.34"
+      }
+    ]
+  },
+  "products": {
+    "latest_date": "2026-12-16",
+    "latest": {
+      "Gasoline_92RON": 92.34,
+      "Diesel_0.001": 117.75,
+      "Naphtha": 82.14
+    },
+    "cards": [
+      {
+        "label": "휘발유",
+        "source_column": "Gasoline_92RON",
+        "value": 92.34,
+        "change": 0.17,
+        "direction": "up",
+        "unit": "$/Bbl"
+      },
+      {
+        "label": "경유",
+        "source_column": "Diesel_0.001",
+        "value": 117.75,
+        "change": -0.56,
+        "direction": "down",
+        "unit": "$/Bbl"
+      },
+      {
+        "label": "나프타",
+        "source_column": "Naphtha",
+        "value": 82.14,
+        "change": -1.02,
+        "direction": "down",
+        "unit": "$/Bbl"
+      }
+    ],
+    "chart_series": {
+      "Gasoline": [
+        {
+          "date": "2026-12-15",
+          "label": "12/15",
+          "value": 92.17
+        },
+        {
+          "date": "2026-12-16",
+          "label": "12/16",
+          "value": 92.34
+        }
+      ],
+      "Diesel": [
+        {
+          "date": "2026-12-15",
+          "label": "12/15",
+          "value": 118.31
+        },
+        {
+          "date": "2026-12-16",
+          "label": "12/16",
+          "value": 117.75
+        }
+      ],
+      "Naphtha": [
+        {
+          "date": "2026-12-15",
+          "label": "12/15",
+          "value": 83.16
+        },
+        {
+          "date": "2026-12-16",
+          "label": "12/16",
+          "value": 82.14
+        }
+      ]
+    },
+    "rows": [
+      {
+        "date": "2026-12-15",
+        "values": [
+          95.05,
+          92.17,
+          117.35,
+          118.31,
+          118.15,
+          79.26,
+          83.16
+        ],
+        "raw": "26년12월15일 95.05 92.17 117.35 118.31 118.15 79.26 83.16"
+      },
+      {
+        "date": "2026-12-16",
+        "values": [
+          95.22,
+          92.34,
+          116.75,
+          117.75,
+          117.59,
+          79.26,
+          82.14
+        ],
+        "raw": "26년12월16일 95.22 92.34 116.75 117.75 117.59 79.26 82.14"
+      }
+    ]
+  },
+  "quality": {
+    "needs_review": false,
+    "warnings": [],
+    "notes": [
+      "오피넷 국제유가 메뉴의 $/Bbl 행만 추출했습니다.",
+      "원화 환산 행은 값의 크기 기준으로 제외했습니다.",
+      "최신 일자는 원유와 석유제품 각각의 표에서 확인된 마지막 가격 일자입니다."
+    ]
+  },
+  "success": true
+}
