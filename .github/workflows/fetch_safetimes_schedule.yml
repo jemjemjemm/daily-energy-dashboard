@@ -81,6 +81,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Sync latest main
+        if: github.ref == 'refs/heads/main'
         run: |
           git pull --ff-only origin main
 
