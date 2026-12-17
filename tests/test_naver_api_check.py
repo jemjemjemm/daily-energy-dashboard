@@ -30,7 +30,7 @@ class NaverApiCheckTests(unittest.TestCase):
         return code, json.loads(saved)
 
     def test_success_requires_search_items(self):
-        code, result = self.check_response(200, {'items': [{'title': 'news'}], 'total': 12})
+        code, result = self.check_response(200, {'items': [{'title': 'news', 'originallink': 'https://example.com/news', 'pubDate': 'Thu, 17 Dec 2026 08:00:00 +0900'}], 'total': 12})
         self.assertEqual(code, 0)
         self.assertEqual(result['returned'], 1)
         self.assertTrue(result['ok'])
@@ -41,3 +41,15 @@ class NaverApiCheckTests(unittest.TestCase):
         self.assertEqual(result['http_status'], 401)
         self.assertEqual(result['error_code'], '024')
         self.assertFalse(result['ok'])
+
+    def test_api_gateway_error_is_recorded_without_response_body(self):
+        code, result = self.check_response(401, {'error': {'errorCode': '200', 'details': 'private-secret'}})
+        self.assertEqual(code, 1)
+        self.assertEqual(result['error_code'], '200')
+
+    def test_empty_or_malformed_success_is_not_accepted(self):
+        for items in [[], [{'title': 'news'}]]:
+            with self.subTest(items=items):
+                code, result = self.check_response(200, {'items': items})
+                self.assertEqual(code, 1)
+                self.assertFalse(result['ok'])

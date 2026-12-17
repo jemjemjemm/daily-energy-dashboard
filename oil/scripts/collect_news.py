@@ -30,6 +30,7 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; F-Issue-Report/1.0; +https://jemjemjemm.github.io/F_issue/)"
 }
 TIMEOUT = 20
+NAVER_NEWS_API_URL = "https://naverapihub.apigw.ntruss.com/search/v1/news"
 RELATIVE_TIME_SOURCE = re.compile(r"^\d+\s*(?:분|시간|일)\s*전$")
 EVENT_KEYWORDS = ["SK에너지 담합", "현대오일뱅크 담합", "정유 44조", "유가 짬짜미"]
 
@@ -111,13 +112,19 @@ def resolve_article_source(url: str) -> str:
     return ""
 
 
+def naver_api_headers() -> dict[str, str]:
+    """Map existing GitHub secret names to NAVER API HUB authentication."""
+    return {**HEADERS, "X-NCP-APIGW-API-KEY-ID": os.environ["NAVER_CLIENT_ID"],
+            "X-NCP-APIGW-API-KEY": os.environ["NAVER_CLIENT_SECRET"]}
+
+
 def collect_naver_api(query: str, start=None, end=None) -> list[dict]:
     results = []
     for offset in range(1, 1001, 100):
         response = requests.get(
-            "https://openapi.naver.com/v1/search/news.json",
-            params={"query": query, "display": 100, "start": offset, "sort": "date"},
-            headers={**HEADERS, "X-Naver-Client-Id": os.environ["NAVER_CLIENT_ID"], "X-Naver-Client-Secret": os.environ["NAVER_CLIENT_SECRET"]},
+            NAVER_NEWS_API_URL,
+            params={"query": query, "display": 100, "start": offset, "sort": "date", "format": "json"},
+            headers=naver_api_headers(),
             timeout=TIMEOUT,
         )
         response.raise_for_status()

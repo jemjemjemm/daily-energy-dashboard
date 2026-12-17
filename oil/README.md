@@ -71,6 +71,13 @@ reports/YYYY-MM-DD-SLOT.html            해당 리포트 진입 링크
 - 알림에 필요: `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`
 - 선택 API: `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET`, `SERPAPI_KEY`, `GOOGLE_CSE_KEY`, `GOOGLE_CSE_ID`
 
+네이버 공식 뉴스 검색은 [NAVER API HUB 규격](https://api.ncloud-docs.com/docs/naver-api-hub-search-news)을 사용합니다.
+기존 Secrets 이름은 유지하며 `NAVER_CLIENT_ID`는 `X-NCP-APIGW-API-KEY-ID`,
+`NAVER_CLIENT_SECRET`은 `X-NCP-APIGW-API-KEY` 헤더로 전달합니다.
+호출 주소는 `https://naverapihub.apigw.ntruss.com/search/v1/news`이며 JSON 응답을 명시합니다.
+보고서 변경 없이 GitHub에서 인증 및 실제 수집을 점검하려면 Daily workflow를
+`-f report_slot=morning -f naver_api_only=true`로 실행합니다. 진단 기록에는 키 값을 저장하지 않습니다.
+
 Telegram 자격정보가 없으면 알림만 건너뛰며 리포트 생성은 계속됩니다. API 관련 값이 없어도 공개 검색/RSS fallback으로 수집합니다.
 
 ## GitHub Pages 배포

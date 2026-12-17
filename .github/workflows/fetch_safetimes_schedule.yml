@@ -3,6 +3,11 @@ name: Daily Energy Dashboard - Daily Data Pipeline
 on:
   workflow_dispatch:
     inputs:
+      naver_api_only:
+        description: "Verify NAVER API HUB authentication and collection without publishing"
+        required: false
+        default: false
+        type: boolean
       report_slot:
         description: "보고서 슬롯"
         required: true
@@ -60,7 +65,7 @@ concurrency:
 
 jobs:
   daily-data-pipeline:
-    if: inputs.simulate_only != true
+    if: inputs.simulate_only != true && inputs.naver_api_only != true
     runs-on: ubuntu-latest
 
     env:
@@ -574,6 +579,34 @@ jobs:
           echo "[WARN] Initial push failed; rebasing onto the latest origin/main before retrying."
           git pull --rebase origin main
           git push
+
+  verify-naver-api:
+    if: inputs.naver_api_only == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    env:
+      NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+      NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r oil/requirements.txt
+      - name: Test API HUB requests and safe diagnostics
+        run: |
+          python -m unittest tests.test_naver_api_check
+          python -m unittest discover -s oil/tests -p test_naver_api_hub.py
+      - name: Verify HTTP 200 and production news collection
+        run: python scripts/check_naver_api.py --collect
+      - name: Save credential-free verification evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: naver-api-hub-check
+          path: .cache/naver-api-check.json
 
   simulate-report-bundles:
     if: inputs.simulate_only == true
