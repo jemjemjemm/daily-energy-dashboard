@@ -136,7 +136,7 @@ class ReportBundleTests(unittest.TestCase):
         decision = dict(index=0, include=True, summary='산업부 산업 정책 지원 및 제도 개선 논의', event_id='policy',
                         committees=['industry'], members=[], speaker_role='policy', committee_reason='산업부 산업 정책 소관',
                         categories=[], category_reason='', importance=dict(legislation=0, impact=2, speaker=1))
-        with tempfile.TemporaryDirectory() as temp, patch.dict('os.environ', {'ANTHROPIC_API_KEY': 'test'}), \
+        with tempfile.TemporaryDirectory() as temp, patch.dict('os.environ', {'ANTHROPIC_API_KEY': 'test', 'NAVER_CLIENT_ID': '', 'NAVER_CLIENT_SECRET': ''}), \
              patch.object(collector, 'TOPICS', {'industry': ['산업부']}), \
              patch.object(collector, 'collect_naver_public', return_value=found), \
              patch.object(collector, 'collect_daum_public', return_value=[]), \

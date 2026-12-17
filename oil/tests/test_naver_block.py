@@ -18,7 +18,7 @@ class NaverBlockTests(unittest.TestCase):
         naver = Mock(side_effect=http_error(403))
         daum = Mock(return_value=[])
         google = Mock(return_value=[])
-        with patch.dict('os.environ', {}, clear=False), \
+        with patch.dict('os.environ', {'NAVER_CLIENT_ID': '', 'NAVER_CLIENT_SECRET': ''}), \
              patch.object(collect_news, 'collect_naver_public', naver), \
              patch.object(collect_news, 'collect_daum_public', daum), \
              patch.object(collect_news, 'collect_google_rss', google):
@@ -34,7 +34,8 @@ class NaverBlockTests(unittest.TestCase):
     def test_other_failures_still_warn_per_query(self):
         naver = Mock(return_value=[])
         daum = Mock(side_effect=ValueError('selector'))
-        with patch.object(collect_news, 'collect_naver_public', naver), \
+        with patch.dict('os.environ', {'NAVER_CLIENT_ID': '', 'NAVER_CLIENT_SECRET': ''}), \
+             patch.object(collect_news, 'collect_naver_public', naver), \
              patch.object(collect_news, 'collect_daum_public', daum), \
              patch.object(collect_news, 'collect_google_rss', Mock(return_value=[])):
             _, warnings, _ = collect_news.collect_all(delay=0)

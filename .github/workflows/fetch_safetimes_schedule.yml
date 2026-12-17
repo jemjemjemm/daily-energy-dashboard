@@ -479,6 +479,10 @@ jobs:
               --end "$DATE_TO"
           fi
 
+      - name: Check Naver official API authentication
+        continue-on-error: true
+        run: python scripts/check_naver_api.py
+
       - name: Generate and validate the complete report bundle
         if: env.RUN_MODE == 'range' || (env.RUN_MODE == 'single' && env.IS_BUSINESS_DAY == 'true')
         timeout-minutes: 45
@@ -504,6 +508,21 @@ jobs:
           name: report-bundle-evidence-${{ github.run_id }}
           path: |
             .cache/bundle-result.json
+            .cache/naver-api-check.json
+            data/schedules/${{ env.TARGET_DATE }}*
+            data/schedules/${{ env.PREVIOUS_DATE }}*
+            data/assembly/${{ env.TARGET_DATE }}*
+            data/reports/${{ env.TARGET_DATE }}*
+            data/prices/${{ env.TARGET_DATE }}*
+            data/news/${{ env.TARGET_DATE }}*
+            docs/reports/${{ env.TARGET_DATE }}*
+            docs/schedules/${{ env.TARGET_DATE }}*
+            oil/data/raw/${{ env.TARGET_DATE }}*
+            oil/data/raw/${{ env.PREVIOUS_DATE }}-night*
+            oil/data/reports/${{ env.TARGET_DATE }}*
+            oil/data/reports/${{ env.PREVIOUS_DATE }}-night*
+            oil/reports/${{ env.TARGET_DATE }}*
+            oil/reports/${{ env.PREVIOUS_DATE }}-night*
             data/committee-news/*.collection.json
           if-no-files-found: ignore
 
@@ -520,7 +539,7 @@ jobs:
           find docs -maxdepth 3 -type f || true
 
       - name: Commit collected data and dashboard files
-        if: env.RUN_MODE == 'range' || (env.RUN_MODE == 'single' && env.IS_BUSINESS_DAY == 'true')
+        if: github.ref == 'refs/heads/main' && (env.RUN_MODE == 'range' || (env.RUN_MODE == 'single' && env.IS_BUSINESS_DAY == 'true'))
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
