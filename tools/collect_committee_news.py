@@ -39,8 +39,20 @@ PORTALS = {'v.daum.net', 'news.daum.net', 'n.news.naver.com', 'news.naver.com', 
 
 
 def save(path, data):
+    # Keep fetched full text in memory for verification and editorial review.
+    # Published review/collection files retain evidence, not article copies.
+    def evidence_only(value):
+        if isinstance(value, list):
+            return [evidence_only(item) for item in value]
+        if isinstance(value, dict):
+            result = {key: evidence_only(item) for key, item in value.items() if key != 'body'}
+            if isinstance(value.get('body'), str):
+                result['source_body_chars'] = len(value['body'])
+                result['source_body_sha256'] = hashlib.sha256(value['body'].encode()).hexdigest()
+            return result
+        return value
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    path.write_text(json.dumps(evidence_only(data), ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
 
 DAUM_MAX_PAGES = 10
