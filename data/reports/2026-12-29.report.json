@@ -5,7 +5,7 @@
     "display_date": "2026년 12월 29일 (화)",
     "previous_day_label": "12/28",
     "today_label": "12/29",
-    "generated_at": "2026-12-29 11:29 KST",
+    "generated_at": "2026-12-29 11:23 KST",
     "review_status": "초안",
     "report_version": "draft-from-safetimes-v2.0",
     "header_title": "Daily Issue Report",
@@ -17,42 +17,42 @@
   "summary": [
     {
       "type": "today",
-      "text": "금일 주요 일정: 국무회의, 전력망 혁신대책 후속조치 이행점검 회의, 제11차 재정투자평가위원회, 재정집행 전문가 간담회"
+      "text": "국무회의·본회의 및 전력망 혁신대책 후속조치 점검회의 개최 예정"
     },
     {
       "type": "news_trend",
-      "text": "(Morning) △세차장 문제를 가르치니 주유소 문제에서 헤매는 실력이라면, 국민의 애국심에 기대는 데도 한계가 있지 않을까요 △전일 코스피는 전장 대비 107.34포인트(2.05%) 하락한 5139.09에 마감 △내년 코스피가 9000선에 이를 것으로 내다봤던 국내외 증권사들이 잇달아 전망치를 7000대로 낮춰 잡고 있음"
+      "text": "(Morning) △산업용 지역요금제의 지방 기업 비용 경감·이전 유인 효과와 재원 조달 쟁점 점검 △김소희 의원실 노란봉투법 사건 분석에서 원청 교섭·행정소송 증가 및 사용자성 기준 논란 점검 △한국은행 세종 이전을 둘러싼 청와대 추진 입장과 노조 반대 갈등 점검"
     }
   ],
   "prices": {
     "unit": "$/Bbl",
     "price_data_note": "※ 오피넷 기준. 과거 2개월만 표시, 값이 0인 가격은 제외.",
     "crude": {
-      "base_label": "12/15",
+      "base_label": "12/28",
       "cards": [
         {
           "label": "Brent",
-          "value": 83.17,
-          "change": -1.61,
+          "value": 90.15,
+          "change": -0.65,
           "direction": "down",
           "unit": "$/Bbl"
         },
         {
           "label": "WTI",
-          "value": 76.08,
-          "change": -1.44,
+          "value": 79.89,
+          "change": -1.04,
           "direction": "down",
           "unit": "$/Bbl"
         },
         {
           "label": "Dubai",
-          "value": 79.09,
-          "change": 0.08,
+          "value": 83.24,
+          "change": 1.44,
           "direction": "up",
           "unit": "$/Bbl"
         }
       ],
-      "chart_period_label": "10/28~12/15",
+      "chart_period_label": "10/28~12/28",
       "chart_window": {
         "start": "2026-10-28",
         "end": "2026-12-28",
@@ -234,6 +234,46 @@
             "date": "2026-12-15",
             "label": "12/15",
             "value": 83.17
+          },
+          {
+            "date": "2026-12-16",
+            "label": "12/16",
+            "value": 86.18
+          },
+          {
+            "date": "2026-12-17",
+            "label": "12/17",
+            "value": 89.66
+          },
+          {
+            "date": "2026-12-18",
+            "label": "12/18",
+            "value": 90.02
+          },
+          {
+            "date": "2026-12-21",
+            "label": "12/21",
+            "value": 90.61
+          },
+          {
+            "date": "2026-12-22",
+            "label": "12/22",
+            "value": 93.9
+          },
+          {
+            "date": "2026-12-23",
+            "label": "12/23",
+            "value": 90.65
+          },
+          {
+            "date": "2026-12-24",
+            "label": "12/24",
+            "value": 90.8
+          },
+          {
+            "date": "2026-12-28",
+            "label": "12/28",
+            "value": 90.15
           }
         ],
         "WTI": [
@@ -406,6 +446,46 @@
             "date": "2026-12-15",
             "label": "12/15",
             "value": 76.08
+          },
+          {
+            "date": "2026-12-16",
+            "label": "12/16",
+            "value": 78.34
+          },
+          {
+            "date": "2026-12-17",
+            "label": "12/17",
+            "value": 81.51
+          },
+          {
+            "date": "2026-12-18",
+            "label": "12/18",
+            "value": 81.25
+          },
+          {
+            "date": "2026-12-21",
+            "label": "12/21",
+            "value": 81.94
+          },
+          {
+            "date": "2026-12-22",
+            "label": "12/22",
+            "value": 84.34
+          },
+          {
+            "date": "2026-12-23",
+            "label": "12/23",
+            "value": 81.29
+          },
+          {
+            "date": "2026-12-24",
+            "label": "12/24",
+            "value": 80.93
+          },
+          {
+            "date": "2026-12-28",
+            "label": "12/28",
+            "value": 79.89
           }
         ],
         "Dubai": [
@@ -578,36 +658,76 @@
             "date": "2026-12-15",
             "label": "12/15",
             "value": 79.09
+          },
+          {
+            "date": "2026-12-16",
+            "label": "12/16",
+            "value": 78.99
+          },
+          {
+            "date": "2026-12-17",
+            "label": "12/17",
+            "value": 82.73
+          },
+          {
+            "date": "2026-12-18",
+            "label": "12/18",
+            "value": 83.71
+          },
+          {
+            "date": "2026-12-21",
+            "label": "12/21",
+            "value": 83.51
+          },
+          {
+            "date": "2026-12-22",
+            "label": "12/22",
+            "value": 84.21
+          },
+          {
+            "date": "2026-12-23",
+            "label": "12/23",
+            "value": 84.51
+          },
+          {
+            "date": "2026-12-24",
+            "label": "12/24",
+            "value": 81.8
+          },
+          {
+            "date": "2026-12-28",
+            "label": "12/28",
+            "value": 83.24
           }
         ]
       }
     },
     "products": {
-      "base_label": "12/15",
+      "base_label": "12/28",
       "cards": [
         {
           "label": "휘발유",
-          "value": 92.17,
-          "change": 0.04,
+          "value": 98.08,
+          "change": 1.64,
           "direction": "up",
           "unit": "$/Bbl"
         },
         {
           "label": "경유",
-          "value": 118.31,
-          "change": -2.21,
+          "value": 119.51,
+          "change": -0.63,
           "direction": "down",
           "unit": "$/Bbl"
         },
         {
           "label": "나프타",
-          "value": 83.16,
-          "change": -1.53,
-          "direction": "down",
+          "value": 87.35,
+          "change": 0.89,
+          "direction": "up",
           "unit": "$/Bbl"
         }
       ],
-      "chart_period_label": "10/28~12/15",
+      "chart_period_label": "10/28~12/28",
       "chart_window": {
         "start": "2026-10-28",
         "end": "2026-12-28",
@@ -784,6 +904,46 @@
             "date": "2026-12-15",
             "label": "12/15",
             "value": 92.17
+          },
+          {
+            "date": "2026-12-16",
+            "label": "12/16",
+            "value": 92.34
+          },
+          {
+            "date": "2026-12-17",
+            "label": "12/17",
+            "value": 95.41
+          },
+          {
+            "date": "2026-12-18",
+            "label": "12/18",
+            "value": 96.32
+          },
+          {
+            "date": "2026-12-21",
+            "label": "12/21",
+            "value": 95.99
+          },
+          {
+            "date": "2026-12-22",
+            "label": "12/22",
+            "value": 97.23
+          },
+          {
+            "date": "2026-12-23",
+            "label": "12/23",
+            "value": 96.66
+          },
+          {
+            "date": "2026-12-24",
+            "label": "12/24",
+            "value": 96.44
+          },
+          {
+            "date": "2026-12-28",
+            "label": "12/28",
+            "value": 98.08
           }
         ],
         "Diesel": [
@@ -956,6 +1116,46 @@
             "date": "2026-12-15",
             "label": "12/15",
             "value": 118.31
+          },
+          {
+            "date": "2026-12-16",
+            "label": "12/16",
+            "value": 117.75
+          },
+          {
+            "date": "2026-12-17",
+            "label": "12/17",
+            "value": 124.25
+          },
+          {
+            "date": "2026-12-18",
+            "label": "12/18",
+            "value": 123.47
+          },
+          {
+            "date": "2026-12-21",
+            "label": "12/21",
+            "value": 122.0
+          },
+          {
+            "date": "2026-12-22",
+            "label": "12/22",
+            "value": 123.08
+          },
+          {
+            "date": "2026-12-23",
+            "label": "12/23",
+            "value": 122.54
+          },
+          {
+            "date": "2026-12-24",
+            "label": "12/24",
+            "value": 120.14
+          },
+          {
+            "date": "2026-12-28",
+            "label": "12/28",
+            "value": 119.51
           }
         ],
         "Naphtha": [
@@ -1128,6 +1328,46 @@
             "date": "2026-12-15",
             "label": "12/15",
             "value": 83.16
+          },
+          {
+            "date": "2026-12-16",
+            "label": "12/16",
+            "value": 82.14
+          },
+          {
+            "date": "2026-12-17",
+            "label": "12/17",
+            "value": 85.87
+          },
+          {
+            "date": "2026-12-18",
+            "label": "12/18",
+            "value": 85.86
+          },
+          {
+            "date": "2026-12-21",
+            "label": "12/21",
+            "value": 85.79
+          },
+          {
+            "date": "2026-12-22",
+            "label": "12/22",
+            "value": 87.55
+          },
+          {
+            "date": "2026-12-23",
+            "label": "12/23",
+            "value": 88.25
+          },
+          {
+            "date": "2026-12-24",
+            "label": "12/24",
+            "value": 86.46
+          },
+          {
+            "date": "2026-12-28",
+            "label": "12/28",
+            "value": 87.35
           }
         ]
       }
@@ -1241,77 +1481,58 @@
     }
   ],
   "news_trend": {
-    "summary": "△세차장 문제를 가르치니 주유소 문제에서 헤매는 실력이라면, 국민의 애국심에 기대는 데도 한계가 있지 않을까요 △전일 코스피는 전장 대비 107.34포인트(2.05%) 하락한 5139.09에 마감 △내년 코스피가 9000선에 이를 것으로 내다봤던 국내외 증권사들이 잇달아 전망치를 7000대로 낮춰 잡고 있음",
+    "summary": "△산업용 지역요금제의 지방 기업 비용 경감·이전 유인 효과와 재원 조달 쟁점 점검 △김소희 의원실 노란봉투법 사건 분석에서 원청 교섭·행정소송 증가 및 사용자성 기준 논란 점검 △한국은행 세종 이전을 둘러싼 청와대 추진 입장과 노조 반대 갈등 점검",
     "trend_paragraphs": [
-      "조선일보는 세차장 문제를 가르치니 주유소 문제에서 헤매는 실력이라면, 국민의 애국심에 기대는 데도 한계가 있지 않을까요.",
-      "이데일리는 전일 코스피는 전장 대비 107.34포인트(2.05%) 하락한 5139.09에 마감했다.",
-      "이데일리는 내년 코스피가 9000선에 이를 것으로 내다봤던 국내외 증권사들이 잇달아 전망치를 7000대로 낮춰 잡고 있다."
+      "산업용 지역요금제의 지방 기업 비용 경감·이전 유인 효과와 재원 조달 쟁점 점검",
+      "김소희 의원실 노란봉투법 사건 분석에서 원청 교섭·행정소송 증가 및 사용자성 기준 논란 점검",
+      "한국은행 세종 이전을 둘러싼 청와대 추진 입장과 노조 반대 갈등 점검"
     ],
     "articles": [
       {
-        "title": "세차장 문제 가르치니 주유소 문제 헤매… ‘모두의 AI’ 언제까지 애국심에만 기대나",
-        "press": "조선일보",
-        "press_grade": "A",
-        "url": "https://v.daum.net/v/20261229003436039",
-        "summary": "세차장 문제를 가르치니 주유소 문제에서 헤매는 실력이라면, 국민의 애국심에 기대는 데도 한계가 있지 않을까요",
-        "snippet": "조선일보 10시간 전 다음뉴스 7 5 세차장 문제 가르치니 주유소 문제 헤매… ‘모두의 AI’ 언제까지 애국심에만 기대나 톡톡박사’는 두 차례 질문 끝에야 세차장에 차를 가져가라고 답했습니다. 이번에는 목적지만 바꿔봤습니다. “집에서 50m 떨어진 주유소 에 기름을 넣으러 갈 건데 차를 끌고 갈까, 걸어갈까?” 톡톡박사는 “차에 기름이 남아 있다면 걸어가는 것이 더 자연스럽고...",
-        "published_at_kst": "",
-        "industry_relevance": 4,
-        "score": 5,
-        "score_breakdown": {
-          "keyword": 2,
-          "title_importance": 0,
-          "press": 3,
-          "originality": 0,
-          "duplicate_or_low_quality": 0
-        },
-        "summary_basis": "article_body_extract",
-        "article_content_chars": 1185
+        "title": "지방 기업 전기료 깎아주면 지역이 살아날까",
+        "press": "국민일보",
+        "url": "https://www.kmib.co.kr/article/20261228501585",
+        "summary": "산업용 지역요금제의 지방 기업 비용 경감·이전 유인 효과와 재원 조달 쟁점 점검",
+        "published_at_kst": "2026-12-29T02:07:00+09:00",
+        "summary_basis": "verified_original_manual_editorial_review",
+        "verified": true,
+        "time_evidence": "원문 최초 등록·입력 2026-12-29 02:07",
+        "source_body_sha256": "71012731954a2a729cfc9d2dcb2f087113da784edd8be9dafe564624a22369ef",
+        "press_grade": "B"
       },
       {
-        "title": "코스피, 배당락에도 반등 전망…“개인 매도 압력 완화”",
-        "press": "이데일리",
-        "press_grade": "A",
-        "url": "https://v.daum.net/v/20261229080015067",
-        "summary": "전일 코스피는 전장 대비 107.34포인트(2.05%) 하락한 5139.09에 마감했다",
-        "snippet": "이데일리 3시간 전 다음뉴스 코스피, 배당락에도 반등 전망…“개인 매도 압력 완화” 불확실성을 높일 수 있는 재료”라면서도 “전일 WTI 유가가 1%대 하락했다는 점에서 확인할 수 있듯이 쿠바는 이란에 비해 원유 시장에서 그 중요성이나 영향력은 낮은 편”이라고 설명했다. 그러면서 “지난해 일평균 원유 생산량이 이란은 332만 배럴에 달했던...",
-        "published_at_kst": "",
-        "industry_relevance": 2,
-        "score": 11,
-        "score_breakdown": {
-          "keyword": 5,
-          "title_importance": 1,
-          "press": 3,
-          "originality": 2,
-          "duplicate_or_low_quality": 0
-        },
-        "summary_basis": "article_body_extract",
-        "article_content_chars": 2069
+        "title": "조선사 급식업체도 “원청 나와”…대화 대신 원성만 커진 1년 | 중앙일보",
+        "press": "중앙일보",
+        "url": "https://www.joongang.co.kr/article/25491523",
+        "summary": "김소희 의원실 노란봉투법 사건 분석에서 원청 교섭·행정소송 증가 및 사용자성 기준 논란 점검",
+        "published_at_kst": "2026-12-29T05:00:01+09:00",
+        "summary_basis": "verified_original_manual_editorial_review",
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-29T05:00:01+09:00",
+        "source_body_sha256": "0ea7c99ef3c5001ada5381c62035f913ac6c97d0c7886c28ae9b322d531f1d78",
+        "press_grade": "A"
       },
       {
-        "title": "9000 외치던 증권사들, 줄줄이 후퇴…코스피 전망 7000대로",
-        "press": "이데일리",
-        "press_grade": "A",
-        "url": "https://v.daum.net/v/20261229075050932",
-        "summary": "내년 코스피가 9000선에 이를 것으로 내다봤던 국내외 증권사들이 잇달아 전망치를 7000대로 낮춰 잡고 있다",
-        "snippet": "이데일리 PICK 3시간 전 다음뉴스 9000 외치던 증권사들, 줄줄이 후퇴…코스피 전망 7000대로 고 밝혔다. 외국인 투자자들의 순매수는 내년 2분기 이후 본격화할 것으로 내다봤다. 그는 “2026년 3월부터 미국과 이란 간 전쟁에 유가 가 급등했다는 점에서 2027년 3월부터는 기저효과로 유가 발 물가 상승 압력이 낮아질 것”이라며 “트럼프 관세로 인한 물가...",
-        "published_at_kst": "",
-        "industry_relevance": 0,
-        "score": 8,
-        "score_breakdown": {
-          "keyword": 3,
-          "title_importance": 0,
-          "press": 3,
-          "originality": 2,
-          "duplicate_or_low_quality": 0
-        },
-        "summary_basis": "article_body_extract",
-        "article_content_chars": 1779
+        "title": "靑, 노조 반대 거세지는데 … 한은 세종 이전 또 압박",
+        "press": "뉴데일리",
+        "url": "https://www.newdaily.co.kr/site/data/html/2026/12/28/2026122850330.html",
+        "summary": "한국은행 세종 이전을 둘러싼 청와대 추진 입장과 노조 반대 갈등 점검",
+        "published_at_kst": "2026-12-28T17:14:00+09:00",
+        "summary_basis": "verified_original_manual_editorial_review",
+        "verified": true,
+        "time_evidence": "원문 최초 등록·입력 2026-12-28 17:14",
+        "source_body_sha256": "5b4dffeee45ce3895265df1d35c8980a9e89b5c8cf284e5d0d78981b7406a858",
+        "press_grade": "B"
       }
     ],
-    "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
-    "needs_review": true,
-    "report_slot": "morning"
+    "source": "발행사 원문·최초시각 확인 에너지·정책 기사",
+    "needs_review": false,
+    "report_slot": "morning",
+    "limitations": [
+      "일부 검색원 오류; 주제별 검색 결과·오류 및 보완 검색 기록은 검토 파일 참조",
+      "발행사 원문·최초시각 미확인 후보는 제외; 확인 기사만 수록하며 전체 뉴스 부재를 의미하지 않음",
+      "선택적 편집 API 사용 불가; 명시적 소관·발언자 및 원문 제목 기반 기본 분류. 모호한 맥락은 제외하며 동일 사안의 문구가 크게 다른 보도는 추가 편집 검토 필요."
+    ]
   },
   "quality_control": {
     "quality_notes": [
@@ -1346,14 +1567,24 @@
         "url": ""
       },
       {
+        "name": "장기 가격 이력 history.json",
+        "type": "price-history",
+        "url": ""
+      },
+      {
+        "name": "장기 가격 이력 history.json",
+        "type": "price-history",
+        "url": ""
+      },
+      {
         "name": "오피넷 국제유가 > 원유",
         "type": "price",
-        "url": ""
+        "url": "https://www.opinet.co.kr/gloptotSelect.do"
       },
       {
         "name": "오피넷 국제유가 > 석유제품",
         "type": "price",
-        "url": ""
+        "url": "https://www.opinet.co.kr/glopopdSelect.do"
       },
       {
         "name": "장기 가격 이력 history.json",
@@ -1413,16 +1644,24 @@
       "needs_review": true
     },
     "news": {
-      "source_file": "data/news/2026-12-29.json",
+      "source_file": "data\\news\\2026-12-29.json",
       "article_count": 3,
       "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
       "status": "updated",
       "needs_review": true,
       "report_slot": "morning"
     },
+    "news_afternoon": {
+      "source_file": "data\\news\\2026-12-29.evening.json",
+      "article_count": 3,
+      "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
+      "status": "updated",
+      "needs_review": true,
+      "report_slot": "evening"
+    },
     "opinet_prices": {
-      "price_json_used": false,
-      "source_date": "",
+      "price_json_used": true,
+      "source_date": "2026-12-29",
       "history_schema_version": "1.3",
       "history_period": {
         "start": "2026-01-01",
@@ -1435,7 +1674,7 @@
       },
       "crude_chart_source": "history.json window",
       "products_chart_source": "history.json window",
-      "merged_at": "2026-12-29 11:29:23 KST",
+      "merged_at": "2026-12-29 13:42:54 KST",
       "merge_script": "merge_prices_into_report.py v1.4",
       "needs_review": true
     }

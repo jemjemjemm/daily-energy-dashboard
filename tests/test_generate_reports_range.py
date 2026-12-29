@@ -7,6 +7,7 @@ from unittest.mock import patch
 
 from scripts.generate_reports_range import (
     cached_incomplete_schedule_file,
+    closed_news_slots,
     fetch_schedule,
     normalize_date_text,
     valid_schedule_file,
@@ -15,6 +16,17 @@ from scripts.generate_reports_range import (
 
 
 class SchedulePublicationValidationTests(unittest.TestCase):
+    def test_backfill_keeps_evening_pending_until_1700_kst(self):
+        from datetime import datetime, timedelta, timezone
+        kst = timezone(timedelta(hours=9))
+        with patch('scripts.generate_reports_range.datetime', wraps=datetime) as clock:
+            clock.now.return_value = datetime(2026, 12, 29, 11, 0, tzinfo=kst)
+            self.assertEqual(closed_news_slots('2026-12-29', 'both'), ['morning'])
+            self.assertEqual(closed_news_slots('2026-12-29', 'evening'), [])
+            self.assertEqual(closed_news_slots('2026-12-28', 'both'), ['morning', 'evening'])
+            clock.now.return_value = datetime(2026, 12, 29, 17, 0, tzinfo=kst)
+            self.assertEqual(closed_news_slots('2026-12-29', 'both'), ['morning', 'evening'])
+
     def test_monday_after_chuseok_is_a_report_workday(self):
         from datetime import date
         from scripts.generate_reports_range import KOREAN_HOLIDAYS_2026, previous_report_workday

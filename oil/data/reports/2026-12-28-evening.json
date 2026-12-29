@@ -27,14 +27,14 @@
   "total_in_period_unique_count": 7,
   "total_unknown_time_count": 1,
   "total_outside_period_count": 633,
-  "total_deduped_count": 5,
+  "total_deduped_count": 4,
   "total_ok_count": 1,
-  "total_review_count": 4,
-  "total_excluded_count": 2,
+  "total_review_count": 3,
+  "total_excluded_count": 3,
   "grade_counts": {
     "A": 0,
     "B": 1,
-    "C": 4
+    "C": 3
   },
   "portal_counts": {
     "naver": 1700,
@@ -5277,39 +5277,6 @@
       "status_reason": "원문 본문 또는 최초시각 미확인"
     },
     {
-      "title": "[국제금융 브리핑] 연준 12월 의사록 공개 앞두고 긴축 주목...미 10년물...",
-      "url": "https://www.tokenpost.kr/news/economy/461032",
-      "source": "매체 미상",
-      "published_at": "2026-12-28T08:32:00+09:00",
-      "snippet": "미국의 내년 두 차례 금리 인상 전망과 유가 상승은 지난주 국채금리 상승 요인으로 작용했다. 25일 기준... 그러나 주 법무장관들이 정치적 이유로 가격 담합 과 AI 관련 소송 등에서 기업보다 유권자 편에 서는 사례가...",
-      "collected_at": "2026-12-29T03:54:59.294082+09:00",
-      "normalized_title": "[국제금융 브리핑] 연준 12월 의사록 공개 앞두고 긴축 주목...미 10년물...",
-      "source_normalized": "매체 미상",
-      "duplicate_key": "매체 미상::[국제금융 브리핑] 연준 12월 의사록 공개 앞두고 긴축 주목...미 10년물...",
-      "portals": [
-        "naver"
-      ],
-      "queries": [
-        "유가 담합",
-        "유가담합"
-      ],
-      "duplicate_count": 0,
-      "canonical_url": "https://www.tokenpost.kr/news/economy/461032",
-      "verified": false,
-      "verification_reason": "원문 확인 실패: HTTPError",
-      "id": "3cc3f479fde25430",
-      "grade": "C",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "유가",
-        "담합"
-      ],
-      "quality_status": "review",
-      "status_label": "검토필요",
-      "status_reason": "언론사 확인 불가",
-      "time_evidence": "원문 확인 실패: HTTPError"
-    },
-    {
       "title": "5908일 기다린 판결···SK가스·E1 LPG 담합 손배소 이제 1심",
       "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331468",
       "source": "포인트데일리",
@@ -5388,7 +5355,7 @@
       "status_reason": "원문 본문 또는 최초시각 미확인"
     }
   ],
-  "summary": "수집 기사 5건, 발행사 본문·최초시각 확인 1건, 미확인 4건 구분",
+  "summary": "직접 관련 기사 4건, 발행사 본문·최초시각 확인 표시 1건, 미확인 3건 구분. 검색 노출·원문 검증 제한은 검토 기록 참조",
   "editorial_audit": {
     "method": "automated-source-audit",
     "raw_result_count": 1728,
@@ -8577,6 +8544,18 @@
     "collection_warnings": [],
     "limitations": [
       "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
-    ]
+    ],
+    "manual_topic_review": {
+      "method": "manual-title-and-source-context-review",
+      "exclusions": [
+        {
+          "url": "https://www.tokenpost.kr/news/economy/461032",
+          "title": "[국제금융 브리핑] 연준 12월 의사록 공개 앞두고 긴축 주목...미 10년물...",
+          "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+          "original_verification_state": false
+        }
+      ],
+      "rule": "유가증권과 비석유 담합의 단순 동시 언급 제외; 다른 매체의 동일 사건 보도 보존; 원문 확인 표시는 기존 소스 검증 상태 보존"
+    }
   }
 }

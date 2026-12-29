@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-20",
+  "slot": "evening",
+  "status": "published",
+  "period": "수집 기간: 2026-12-20 08:00 ~ 2026-12-20 17:00 (KST)",
+  "published_at": "2026-12-29T13:37:55+09:00",
+  "committees": [
+    {
+      "id": "industry",
+      "priority": [],
+      "all": []
+    },
+    {
+      "id": "climate_labor",
+      "priority": [],
+      "all": [
+        {
+          "summary": "정년연장 입법안 시행 시 수혜 규모 추산 및 청년 의무고용률 상향의 내년 재논의",
+          "event_id": "retirement-extension-beneficiaries-2036",
+          "committees": [
+            "climate_labor"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "고용노동부와 한국보건사회연구원 추계를 토대로 한 정년연장 정책. 사진 속 김주영 의원을 기사 주된 발언자로 취급하지 않음",
+          "categories": [],
+          "category_reason": "",
+          "importance": {
+            "legislation": 3,
+            "impact": 2,
+            "speaker": 2
+          },
+          "title": "정년연장 수혜 대상 10년 뒤 60만명...청년 의무고용률 상향은 내년 재논의 | 중앙일보",
+          "url": "https://www.joongang.co.kr/article/25489148",
+          "press": "중앙일보",
+          "published_at": "2026-12-20T15:34:29+09:00",
+          "time_evidence": "원문 published_time 2026-12-20T15:34:29+09:00",
+          "source_body_sha256": "6d004b2146603ba5af49e2afb175f6ae81d0143ebe81b02288906dc7d5266e00",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "priority": [],
+      "all": [
+        {
+          "summary": "국민의힘 재경위원, 예산부수법안 3건의 소위 생략 처리 계획에 반대 입장 표명",
+          "event_id": "finance-opposition-budget-bills-dec20",
+          "committees": [
+            "finance"
+          ],
+          "members": [],
+          "speaker_role": "policy",
+          "committee_reason": "국회 재정경제기획위원회 소속 국민의힘 의원들의 공동 보도자료. 기사 내 반론·단순 언급 인물을 보도자료 발언자로 확대하지 않음",
+          "categories": [],
+          "category_reason": "",
+          "importance": {
+            "legislation": 3,
+            "impact": 2,
+            "speaker": 2
+          },
+          "title": "국힘 재경위원들 \"與, 실수로 빠뜨린 예산부수법안 3건 강행처리 시도\"",
+          "url": "https://www.yna.co.kr/view/AKR20261220022400001?input=1195m",
+          "press": "연합뉴스",
+          "published_at": "2026-12-20T11:22:53+09:00",
+          "time_evidence": "원문 published_time 2026-12-20T11:22:53+09:00",
+          "source_body_sha256": "da759785e331cc260094eeda4304367bd357753daf07e7e577ffb75e3798ab60",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "review_method": "manual-original-source-editorial-review",
+  "limitations": [
+    "일부 검색원 오류; 주제별 검색 결과·오류 및 보완 검색 기록은 검토 파일 참조",
+    "발행사 원문·최초시각 미확인 후보는 제외; 확인 기사만 수록하며 전체 뉴스 부재를 의미하지 않음",
+    "공개 검색 노출 및 원문 접근 한계로 일부 기사 누락 가능; 검색·제외 기록 참조"
+  ]
+}

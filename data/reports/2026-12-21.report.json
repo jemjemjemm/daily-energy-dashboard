@@ -3,9 +3,9 @@
   "report": {
     "report_date": "2026-12-21",
     "display_date": "2026년 12월 21일 (월)",
-    "previous_day_label": "12/20",
+    "previous_day_label": "12/18",
     "today_label": "12/21",
-    "generated_at": "2026-12-29 11:40 KST",
+    "generated_at": "2026-12-29 11:21 KST",
     "review_status": "초안",
     "report_version": "draft-from-safetimes-v2.0",
     "header_title": "Daily Issue Report",
@@ -17,46 +17,46 @@
   "summary": [
     {
       "type": "today",
-      "text": "금일 주요 일정: 세계화상대회 유치 확정서 전달식, 기획예산처·경인사연 공동세미나, 대전 바이오기업 현장방문, 2027년 통합재정사업성과평가단 출범식"
+      "text": "국회 법사위·행안위·국방위 전체회의 및 산업부 통상교섭본부장 미국 출장 일정"
     },
     {
       "type": "news_trend",
-      "text": "(Morning) △주유소 업계의 비용 부담과 영업환경 변화가 정책 현안으로 부각 △황덕현 기후환경전문 정부가 폐플라스틱을 태워 에너지를 얻는 대신 석유화학제품의 원료로 재활용할 수 있도록 열분해유 품질기준을 손질 △19일 한국석유공사 유가정보시스템 오피넷에 따르면, 12월 셋째 주(13~17일) 전국 주유소 휘발유 평균 판매 가격은 전주보다 L(리터)당 18.7원 내린 1833.5원이었음"
+      "text": "(Morning) △전력수급기본계획 원전 공론화의 시민참여·숙의 절차 적정성에 대한 비판 제기 △기후부, 열분해유 석유화학 원료 활용·폐섬유 재활용 규제특례 실증 사업자 모집 △코스피 자사주 취득 결정 102조 2000억 원…소각은 93조 9000억 원"
     },
     {
       "type": "news_trend_afternoon",
-      "text": "(Evening) △나이스신용평가는 지난 18일 SK인천석유화학의 장·단기 신용등급을 각각 'A+'와 'A2+'로 유지하고 하향검토 등급감시대상에 등재했다고 21일 발표 △| 서울=한스경제 이지홍 기자 | 제조 인공지능(AI) 전문기업 인터엑스가 코스닥 상장 첫날 공모가를 크게 웃도는 주가를 기록 △중국 외교부가 일본의 방위비 증액을 재군사화 시도라고 비판"
+      "text": "(Evening) △2027년 확정 예산에서 재생에너지 융자·녹색금융 감액 및 해외 LNG 사업 재검토 의견 확인 △기후테크 토론회에서 법안 제정·실증·사업화 지원 촉구 및 탄소감축 기업 시상 △최고가격제 1차 손실보전 이의신청 마감 앞둔 정유사 검토 및 정부·업계 산정 격차 점검"
     }
   ],
   "prices": {
     "unit": "$/Bbl",
     "price_data_note": "※ 오피넷 기준. 과거 2개월만 표시, 값이 0인 가격은 제외.",
     "crude": {
-      "base_label": "12/15",
+      "base_label": "12/18",
       "cards": [
         {
           "label": "Brent",
-          "value": 83.17,
-          "change": -1.61,
-          "direction": "down",
+          "value": 90.02,
+          "change": 0.36,
+          "direction": "up",
           "unit": "$/Bbl"
         },
         {
           "label": "WTI",
-          "value": 76.08,
-          "change": -1.44,
+          "value": 81.25,
+          "change": -0.26,
           "direction": "down",
           "unit": "$/Bbl"
         },
         {
           "label": "Dubai",
-          "value": 79.09,
-          "change": 0.08,
+          "value": 83.71,
+          "change": 0.98,
           "direction": "up",
           "unit": "$/Bbl"
         }
       ],
-      "chart_period_label": "10/20~12/15",
+      "chart_period_label": "10/20~12/18",
       "chart_window": {
         "start": "2026-10-20",
         "end": "2026-12-20",
@@ -268,6 +268,21 @@
             "date": "2026-12-15",
             "label": "12/15",
             "value": 83.17
+          },
+          {
+            "date": "2026-12-16",
+            "label": "12/16",
+            "value": 86.18
+          },
+          {
+            "date": "2026-12-17",
+            "label": "12/17",
+            "value": 89.66
+          },
+          {
+            "date": "2026-12-18",
+            "label": "12/18",
+            "value": 90.02
           }
         ],
         "WTI": [
@@ -470,6 +485,21 @@
             "date": "2026-12-15",
             "label": "12/15",
             "value": 76.08
+          },
+          {
+            "date": "2026-12-16",
+            "label": "12/16",
+            "value": 78.34
+          },
+          {
+            "date": "2026-12-17",
+            "label": "12/17",
+            "value": 81.51
+          },
+          {
+            "date": "2026-12-18",
+            "label": "12/18",
+            "value": 81.25
           }
         ],
         "Dubai": [
@@ -672,36 +702,51 @@
             "date": "2026-12-15",
             "label": "12/15",
             "value": 79.09
+          },
+          {
+            "date": "2026-12-16",
+            "label": "12/16",
+            "value": 78.99
+          },
+          {
+            "date": "2026-12-17",
+            "label": "12/17",
+            "value": 82.73
+          },
+          {
+            "date": "2026-12-18",
+            "label": "12/18",
+            "value": 83.71
           }
         ]
       }
     },
     "products": {
-      "base_label": "12/15",
+      "base_label": "12/18",
       "cards": [
         {
           "label": "휘발유",
-          "value": 92.17,
-          "change": 0.04,
+          "value": 96.32,
+          "change": 0.91,
           "direction": "up",
           "unit": "$/Bbl"
         },
         {
           "label": "경유",
-          "value": 118.31,
-          "change": -2.21,
+          "value": 123.47,
+          "change": -0.78,
           "direction": "down",
           "unit": "$/Bbl"
         },
         {
           "label": "나프타",
-          "value": 83.16,
-          "change": -1.53,
+          "value": 85.86,
+          "change": -0.01,
           "direction": "down",
           "unit": "$/Bbl"
         }
       ],
-      "chart_period_label": "10/20~12/15",
+      "chart_period_label": "10/20~12/18",
       "chart_window": {
         "start": "2026-10-20",
         "end": "2026-12-20",
@@ -908,6 +953,21 @@
             "date": "2026-12-15",
             "label": "12/15",
             "value": 92.17
+          },
+          {
+            "date": "2026-12-16",
+            "label": "12/16",
+            "value": 92.34
+          },
+          {
+            "date": "2026-12-17",
+            "label": "12/17",
+            "value": 95.41
+          },
+          {
+            "date": "2026-12-18",
+            "label": "12/18",
+            "value": 96.32
           }
         ],
         "Diesel": [
@@ -1110,6 +1170,21 @@
             "date": "2026-12-15",
             "label": "12/15",
             "value": 118.31
+          },
+          {
+            "date": "2026-12-16",
+            "label": "12/16",
+            "value": 117.75
+          },
+          {
+            "date": "2026-12-17",
+            "label": "12/17",
+            "value": 124.25
+          },
+          {
+            "date": "2026-12-18",
+            "label": "12/18",
+            "value": 123.47
           }
         ],
         "Naphtha": [
@@ -1312,6 +1387,21 @@
             "date": "2026-12-15",
             "label": "12/15",
             "value": 83.16
+          },
+          {
+            "date": "2026-12-16",
+            "label": "12/16",
+            "value": 82.14
+          },
+          {
+            "date": "2026-12-17",
+            "label": "12/17",
+            "value": 85.87
+          },
+          {
+            "date": "2026-12-18",
+            "label": "12/18",
+            "value": 85.86
           }
         ]
       }
@@ -1494,77 +1584,58 @@
     }
   ],
   "news_trend": {
-    "summary": "△주유소 업계의 비용 부담과 영업환경 변화가 정책 현안으로 부각 △황덕현 기후환경전문 정부가 폐플라스틱을 태워 에너지를 얻는 대신 석유화학제품의 원료로 재활용할 수 있도록 열분해유 품질기준을 손질 △19일 한국석유공사 유가정보시스템 오피넷에 따르면, 12월 셋째 주(13~17일) 전국 주유소 휘발유 평균 판매 가격은 전주보다 L(리터)당 18.7원 내린 1833.5원이었음",
+    "summary": "△전력수급기본계획 원전 공론화의 시민참여·숙의 절차 적정성에 대한 비판 제기 △기후부, 열분해유 석유화학 원료 활용·폐섬유 재활용 규제특례 실증 사업자 모집 △코스피 자사주 취득 결정 102조 2000억 원…소각은 93조 9000억 원",
     "trend_paragraphs": [
-      "동아일보는 주유소 업계의 비용 부담과 영업환경 변화가 정책 현안으로 부각.",
-      "뉴스1는 황덕현 기후환경전문 정부가 폐플라스틱을 태워 에너지를 얻는 대신 석유화학제품의 원료로 재활용할 수 있도록 열분해유 품질기준을 손질한다.",
-      "조선일보는 19일 한국석유공사 유가정보시스템 오피넷에 따르면, 12월 셋째 주(13~17일) 전국 주유소 휘발유 평균 판매 가격은 전주보다 L(리터)당 18.7원 내린 1833.5원이었다."
+      "전력수급기본계획 원전 공론화의 시민참여·숙의 절차 적정성에 대한 비판 제기",
+      "기후부, 열분해유 석유화학 원료 활용·폐섬유 재활용 규제특례 실증 사업자 모집",
+      "코스피 자사주 취득 결정 102조 2000억 원…소각은 93조 9000억 원"
     ],
     "articles": [
       {
-        "title": "20일 서울 시내의 한 주유소 에서 운전자가 차에 기름을 넣고 있다. 한국석유공사에 따르면 12월 셋째 주 전국 휘발유 평균 판매가격은 전주 대비 L당 18.7원 내리며 31주 연속 하락했다. 뉴스1",
-        "press": "동아일보",
-        "press_grade": "A",
-        "url": "https://v.daum.net/v/20261221003220161",
-        "summary": "주유소 업계의 비용 부담과 영업환경 변화가 정책 현안으로 부각",
-        "snippet": "동아일보 2026.12.21 다음뉴스 휘발유 가격 31주 연속 하락 20일 서울 시내의 한 주유소 에서 운전자가 차에 기름을 넣고 있다. 한국석유공사에 따르면 12월 셋째 주 전국 휘발유 평균 판매가격은 전주 대비 L당 18.7원 내리며 31주 연속 하락했다. 뉴스1",
-        "published_at_kst": "",
-        "industry_relevance": 5,
-        "score": 9,
-        "score_breakdown": {
-          "keyword": 5,
-          "title_importance": 1,
-          "press": 3,
-          "originality": 0,
-          "duplicate_or_low_quality": 0
-        },
-        "summary_basis": "search_snippet_or_title",
-        "article_content_chars": 156
+        "title": "‘시민워싱’이라는 의심 [한겨레 프리즘]",
+        "press": "한겨레",
+        "url": "https://www.hani.co.kr/arti/opinion/column/1292845.html",
+        "summary": "전력수급기본계획 원전 공론화의 시민참여·숙의 절차 적정성에 대한 비판 제기",
+        "published_at_kst": "2026-12-20T18:49:00+09:00",
+        "summary_basis": "verified_original_manual_editorial_review",
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-20T18:49:00+09:00",
+        "source_body_sha256": "f97c97bd6de57263d415c31b4d26cddbcecac540d5c99cc46f9c2c6463cc701e",
+        "press_grade": "B"
       },
       {
         "title": "폐플라스틱 태우는 대신 석유화학 원료로…자투리 원단도 규제 완화",
         "press": "뉴스1",
-        "press_grade": "A",
-        "url": "https://v.daum.net/v/20261221060243390",
-        "summary": "황덕현 기후환경전문 정부가 폐플라스틱을 태워 에너지를 얻는 대신 석유화학제품의 원료로 재활용할 수 있도록 열분해유 품질기준을 손질한다",
-        "snippet": "뉴스1 2026.12.21 다음뉴스 폐플라스틱 태우는 대신 석유화학 원료로…자투리 원단도 규제 완화 석유화학제품 원료로 사용하려면 수분과 침전물, 회분, 카드뮴, 크로뮴, 납, 비소 등 6개 품질기준을 충족해야 한다. 그러나 정유사 등이 중요하게 관리하는 염소 등이 기준에 포함되지 않아 법적 요건을 충족해도 실제 사용이 어려운 경우가 있다. 폐플라스틱을...",
-        "published_at_kst": "",
-        "industry_relevance": 4,
-        "score": 11,
-        "score_breakdown": {
-          "keyword": 5,
-          "title_importance": 3,
-          "press": 3,
-          "originality": 0,
-          "duplicate_or_low_quality": 0
-        },
-        "summary_basis": "article_body_extract",
-        "article_content_chars": 921
+        "url": "https://www.news1.kr/economy/trend/6392851",
+        "summary": "기후부, 열분해유 석유화학 원료 활용·폐섬유 재활용 규제특례 실증 사업자 모집",
+        "published_at_kst": "2026-12-21T06:00:00+09:00",
+        "summary_basis": "verified_original_manual_editorial_review",
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-21T06:00:00+09:00",
+        "source_body_sha256": "cbb870bad0094127c24ff42fccb3ef146e7b55ad88983b37d4e990a577a7ce15",
+        "press_grade": "A"
       },
       {
-        "title": "주유소 기름값 31주 연속으로 하락",
-        "press": "조선일보",
-        "press_grade": "A",
-        "url": "https://v.daum.net/v/20261221003342195",
-        "summary": "19일 한국석유공사 유가정보시스템 오피넷에 따르면, 12월 셋째 주(13~17일) 전국 주유소 휘발유 평균 판매 가격은 전주보다 L(리터)당 18.7원 내린 1833.5원이었다",
-        "snippet": "조선일보 2026.12.21 다음뉴스 주유소 기름값 31주 연속으로 하락 연합뉴스 전국 주유소 기름값이 31주 연속 하락했다. 19일 한국석유공사 유가정보시스템 오피넷에 따르면, 12월 셋째 주(13~17일) 전국 주유소 휘발유 평균 판매 가격은 전주보다 L(리터)당 18.7원 내린 1833.5원이었다. 20일 서울 서초구 만남의광장 주유소 에서...",
-        "published_at_kst": "",
-        "industry_relevance": 4,
-        "score": 9,
-        "score_breakdown": {
-          "keyword": 5,
-          "title_importance": 1,
-          "press": 3,
-          "originality": 0,
-          "duplicate_or_low_quality": 0
-        },
-        "summary_basis": "article_body_extract",
-        "article_content_chars": 161
+        "title": "코스피 자사주 취득 결정 102조 2000억 원…소각은 93조 9000억 원",
+        "press": "뉴데일리",
+        "url": "https://gj.newdaily.co.kr/site/data/html/2026/12/19/2026121950050.html",
+        "summary": "코스피 자사주 취득 결정 102조 2000억 원…소각은 93조 9000억 원",
+        "published_at_kst": "2026-12-20T17:46:00+09:00",
+        "summary_basis": "verified_original_manual_editorial_review",
+        "verified": true,
+        "time_evidence": "원문 최초 등록·입력 2026-12-20 17:46",
+        "source_body_sha256": "ed3ed6c165eb18e91e7f9168b11b73ac813159fd217de1f4f5ee1b5b1a445891",
+        "press_grade": "B"
       }
     ],
-    "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
-    "needs_review": true,
-    "report_slot": "morning"
+    "source": "발행사 원문·최초시각 확인 에너지·정책 기사",
+    "needs_review": false,
+    "report_slot": "morning",
+    "limitations": [
+      "일부 검색원 오류; 주제별 검색 결과·오류 및 보완 검색 기록은 검토 파일 참조",
+      "발행사 원문·최초시각 미확인 후보는 제외; 확인 기사만 수록하며 전체 뉴스 부재를 의미하지 않음",
+      "선택적 편집 API 사용 불가; 명시적 소관·발언자 및 원문 제목 기반 기본 분류. 모호한 맥락은 제외하며 동일 사안의 문구가 크게 다른 보도는 추가 편집 검토 필요."
+    ]
   },
   "quality_control": {
     "quality_notes": [
@@ -1575,8 +1646,7 @@
       "일정은 자동 추출 결과이므로 시간·기관·일정명 확인 필요.",
       "가격 추이 그래프는 기준일 전일 기준 과거 2개월(10/20~12/20)만 표시하며, 전체 장기 데이터는 history.json에 보유합니다.",
       "값이 0인 가격은 그래프 이력에서 제외했습니다.",
-      "과거 날짜에 일별 가격 JSON이 없더라도 history.json에서 가격 카드와 그래프를 생성합니다.",
-      "일정은 자동 추출 결과이므로 시간·기관·일정명 확인 필요."
+      "과거 날짜에 일별 가격 JSON이 없더라도 history.json에서 가격 카드와 그래프를 생성합니다."
     ],
     "sources": [
       {
@@ -1597,6 +1667,11 @@
       {
         "name": "대표 기사 원문",
         "type": "news",
+        "url": ""
+      },
+      {
+        "name": "장기 가격 이력 history.json",
+        "type": "price-history",
         "url": ""
       },
       {
@@ -1668,16 +1743,24 @@
       "previous_source_url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248680",
       "previous_source_schedule_candidate_count": 217,
       "previous_parsed_schedule_count": 12,
-      "parser_version": "build_report_draft_from_schedule.py v2.4-schedule-repair",
+      "parser_version": "build_report_draft_from_schedule.py v2.3-merged-schedule-attendees",
       "needs_review": true
     },
     "news": {
-      "source_file": "data/news/2026-12-21.json",
+      "source_file": "data\\news\\2026-12-21.json",
       "article_count": 3,
       "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
       "status": "updated",
       "needs_review": true,
       "report_slot": "morning"
+    },
+    "news_afternoon": {
+      "source_file": "data\\news\\2026-12-21.evening.json",
+      "article_count": 3,
+      "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
+      "status": "updated",
+      "needs_review": true,
+      "report_slot": "evening"
     },
     "opinet_prices": {
       "price_json_used": false,
@@ -1694,90 +1777,63 @@
       },
       "crude_chart_source": "history.json window",
       "products_chart_source": "history.json window",
-      "merged_at": "2026-12-29 11:40:42 KST",
+      "merged_at": "2026-12-29 13:42:51 KST",
       "merge_script": "merge_prices_into_report.py v1.4",
       "needs_review": true
-    },
-    "news_afternoon": {
-      "source_file": "data/news/2026-12-21.evening.json",
-      "article_count": 3,
-      "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
-      "status": "updated",
-      "needs_review": true,
-      "report_slot": "evening"
     }
   },
   "news_trend_afternoon": {
-    "summary": "△나이스신용평가는 지난 18일 SK인천석유화학의 장·단기 신용등급을 각각 'A+'와 'A2+'로 유지하고 하향검토 등급감시대상에 등재했다고 21일 발표 △| 서울=한스경제 이지홍 기자 | 제조 인공지능(AI) 전문기업 인터엑스가 코스닥 상장 첫날 공모가를 크게 웃도는 주가를 기록 △중국 외교부가 일본의 방위비 증액을 재군사화 시도라고 비판",
+    "summary": "△2027년 확정 예산에서 재생에너지 융자·녹색금융 감액 및 해외 LNG 사업 재검토 의견 확인 △기후테크 토론회에서 법안 제정·실증·사업화 지원 촉구 및 탄소감축 기업 시상 △최고가격제 1차 손실보전 이의신청 마감 앞둔 정유사 검토 및 정부·업계 산정 격차 점검",
     "trend_paragraphs": [
-      "뉴시스는 나이스신용평가는 지난 18일 SK인천석유화학의 장·단기 신용등급을 각각 'A+'와 'A2+'로 유지하고 하향검토 등급감시대상에 등재했다고 21일 밝혔다.",
-      "한스경제는 | 서울=한스경제 이지홍 기자 | 제조 인공지능(AI) 전문기업 인터엑스가 코스닥 상장 첫날 공모가를 크게 웃도는 주가를 기록했다.",
-      "머니투데이는 중국 외교부가 일본의 방위비 증액을 재군사화 시도라고 비판했다."
+      "2027년 확정 예산에서 재생에너지 융자·녹색금융 감액 및 해외 LNG 사업 재검토 의견 확인",
+      "기후테크 토론회에서 법안 제정·실증·사업화 지원 촉구 및 탄소감축 기업 시상",
+      "최고가격제 1차 손실보전 이의신청 마감 앞둔 정유사 검토 및 정부·업계 산정 격차 점검"
     ],
     "articles": [
       {
-        "title": "나신평, SK인천 석유 화학 신용등급 하향 검토…지분 50% 매각 여파",
-        "press": "뉴시스",
-        "press_grade": "A",
-        "url": "https://v.daum.net/v/20261221165524902",
-        "summary": "나이스신용평가는 지난 18일 SK인천석유화학의 장·단기 신용등급을 각각 'A+'와 'A2+'로 유지하고 하향검토 등급감시대상에 등재했다고 21일 밝혔다",
-        "snippet": "뉴시스 2026.12.21 다음뉴스 나신평, SK인천 석유 화학 신용등급 하향 검토…지분 50% 매각 여파 계약에 포함됐다. 매각 예정일은 내년 3월 31일이다. 나신평은 SK인천 석유 화학이 합작법인(JV)으로 전환되면 비톨의 글로벌 트레이딩...계열사와의 거래 유지 여부, 비톨과 체결할 원료 구매 및 제품 판매계약 조건 등에 따라 달라질 것으로 분석했다. SK그룹의 지원...",
-        "published_at_kst": "",
-        "industry_relevance": -1,
-        "score": 8,
-        "score_breakdown": {
-          "keyword": 2,
-          "title_importance": 1,
-          "press": 3,
-          "originality": 2,
-          "duplicate_or_low_quality": 0
-        },
-        "summary_basis": "article_body_extract",
-        "article_content_chars": 1200
+        "title": "재생에너지 융자 4000억·녹색금융 1000억 감액…해외 LNG 사업 재검토 의견도",
+        "press": "전기신문",
+        "url": "https://www.electimes.com/news/articleView.html?idxno=376324",
+        "summary": "2027년 확정 예산에서 재생에너지 융자·녹색금융 감액 및 해외 LNG 사업 재검토 의견 확인",
+        "published_at_kst": "2026-12-21T09:40:00+09:00",
+        "summary_basis": "verified_original_manual_editorial_review",
+        "verified": true,
+        "time_evidence": "원문 최초 등록·입력 2026.12.21 09:40",
+        "source_body_sha256": "37b8f2096fef9e40c34421245087ab670f33b44bfbe88d8cd840a6b1306f439d",
+        "press_grade": "B"
       },
       {
-        "title": "[마켓H] 청약 흥행 부진했던 인터엑스, 코스닥 입성 첫날 급등 '반전'",
-        "press": "한스경제",
-        "press_grade": "B",
-        "url": "https://v.daum.net/v/20261221162838571",
-        "summary": "| 서울=한스경제 이지홍 기자 | 제조 인공지능(AI) 전문기업 인터엑스가 코스닥 상장 첫날 공모가를 크게 웃도는 주가를 기록했다",
-        "snippet": "한스경제 2026.12.21 다음뉴스 [마켓H] 청약 흥행 부진했던 인터엑스, 코스닥 입성 첫날 급등 '반전' 실제 실적 개선으로 이어질 수 있을지가 시장의 주요 관심사다. 회사는 상장 이후 사업 영역을 기존 7대 주력 제조산업에서 조선, 정유 ·석유화학, 방산·항공 등을 포함한 12대 제조산업으로 확대할 계획이다. 대기업 생산현장에서 검증한 기술을 계열사와 협력사로...",
-        "published_at_kst": "",
-        "industry_relevance": 2,
-        "score": 9,
-        "score_breakdown": {
-          "keyword": 5,
-          "title_importance": 2,
-          "press": 2,
-          "originality": 0,
-          "duplicate_or_low_quality": 0
-        },
-        "summary_basis": "article_body_extract",
-        "article_content_chars": 2618
+        "title": "'2026 전자신문 기후테크 대상'에 한수원·기아",
+        "press": "전자신문",
+        "url": "https://www.etnews.com/20261221000245",
+        "summary": "기후테크 토론회에서 법안 제정·실증·사업화 지원 촉구 및 탄소감축 기업 시상",
+        "published_at_kst": "2026-12-21T13:33:33+09:00",
+        "summary_basis": "verified_original_manual_editorial_review",
+        "verified": true,
+        "time_evidence": "원문 published_time 2026-12-21T13:33:33+09:00",
+        "source_body_sha256": "6e5bf5e29b2364b1af2b1c0eaee025608c4b7a98bccf65afb59a5ccc622b557f",
+        "press_grade": "B"
       },
       {
-        "title": "中, 일본 방위비 증액에 \"재군사화 시도\"…美 AI 수출규제도 비판",
-        "press": "머니투데이",
-        "press_grade": "A",
-        "url": "https://v.daum.net/v/20261221170030084",
-        "summary": "중국 외교부가 일본의 방위비 증액을 재군사화 시도라고 비판했다",
-        "snippet": "머니투데이 2026.12.21 다음뉴스 中, 일본 방위비 증액에 \"재군사화 시도\"…美 AI 수출규제도 비판 안보, 발전 이익과 중국 기업의 정당한 권익을 확고히 수호하기 위한 조치를 취할 것\"이라고 밝혔다. 궈 대변인은 미국이 이란산 원유 ·석유제품 거래를 지원했다는 이유로 중국 기업 등을 제재한 데 대해서도 \"중국은 자국 기업의 정당한 권익을 단호히 수호하기...",
-        "published_at_kst": "",
-        "industry_relevance": 2,
-        "score": 9,
-        "score_breakdown": {
-          "keyword": 5,
-          "title_importance": 1,
-          "press": 3,
-          "originality": 0,
-          "duplicate_or_low_quality": 0
-        },
-        "summary_basis": "article_body_extract",
-        "article_content_chars": 1220
+        "title": "2.5조원 손실보전 격차에도 … 정유사들, '정부 눈치'에 이의신청 막판 고심",
+        "press": "뉴데일리",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150105.html",
+        "summary": "최고가격제 1차 손실보전 이의신청 마감 앞둔 정유사 검토 및 정부·업계 산정 격차 점검",
+        "published_at_kst": "2026-12-21T10:31:00+09:00",
+        "summary_basis": "verified_original_manual_editorial_review",
+        "verified": true,
+        "time_evidence": "원문 최초 등록·입력 2026-12-21 10:31",
+        "source_body_sha256": "9121ec25ac57b980e88e9d8104595ae957e74f5be09631bf0141048c27a86bc0",
+        "press_grade": "B"
       }
     ],
-    "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
-    "needs_review": true,
-    "report_slot": "evening"
+    "source": "발행사 원문·최초시각 확인 에너지·정책 기사",
+    "needs_review": false,
+    "report_slot": "evening",
+    "limitations": [
+      "일부 검색원 오류; 주제별 검색 결과·오류 및 보완 검색 기록은 검토 파일 참조",
+      "발행사 원문·최초시각 미확인 후보는 제외; 확인 기사만 수록하며 전체 뉴스 부재를 의미하지 않음",
+      "선택적 편집 API 사용 불가; 명시적 소관·발언자 및 원문 제목 기반 기본 분류. 모호한 맥락은 제외하며 동일 사안의 문구가 크게 다른 보도는 추가 편집 검토 필요."
+    ]
   }
 }

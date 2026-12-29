@@ -5337,7 +5337,7 @@
     }
   ],
   "articles": [],
-  "summary": "수집 기사 0건, 발행사 본문·최초시각 확인 0건, 미확인 0건 구분",
+  "summary": "직접 관련 기사 0건, 발행사 본문·최초시각 확인 표시 0건, 미확인 0건 구분. 검색 노출·원문 검증 제한은 검토 기록 참조",
   "editorial_audit": {
     "method": "automated-source-audit",
     "raw_result_count": 1700,
@@ -8710,6 +8710,11 @@
     ],
     "limitations": [
       "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
-    ]
+    ],
+    "manual_topic_review": {
+      "method": "manual-title-and-source-context-review",
+      "exclusions": [],
+      "rule": "유가증권과 비석유 담합의 단순 동시 언급 제외; 다른 매체의 동일 사건 보도 보존; 원문 확인 표시는 기존 소스 검증 상태 보존"
+    }
   }
 }

@@ -27,14 +27,14 @@
   "total_in_period_unique_count": 2,
   "total_unknown_time_count": 0,
   "total_outside_period_count": 643,
-  "total_deduped_count": 2,
+  "total_deduped_count": 1,
   "total_ok_count": 0,
-  "total_review_count": 2,
-  "total_excluded_count": 0,
+  "total_review_count": 1,
+  "total_excluded_count": 1,
   "grade_counts": {
     "A": 0,
     "B": 0,
-    "C": 2
+    "C": 1
   },
   "portal_counts": {
     "naver": 1700,
@@ -5539,9 +5539,10 @@
       ],
       "queries": [
         "공정거래위원회 정유사 담합",
-        "정유사 담합"
+        "정유사 담합",
+        "현대오일뱅크 담합"
       ],
-      "duplicate_count": 0,
+      "duplicate_count": 1,
       "canonical_url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171434282640107888",
       "verified": false,
       "verification_reason": "원문 본문 또는 최초시각 미확인",
@@ -5558,43 +5559,9 @@
       "status_label": "원문 미확인",
       "status_reason": "원문 본문 또는 최초시각 미확인",
       "time_evidence": "원문 본문 또는 최초시각 미확인"
-    },
-    {
-      "title": "[더벨][2027 HD 현대 프리뷰] 미국 바다 열었지만…캐시카우 정유는 변곡...",
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171434282640107888",
-      "source": "매체 미상",
-      "published_at": "2026-12-21T07:02:00+09:00",
-      "snippet": "반면 중동 전쟁으로 치솟았던 정제마진이 내려오면서 HD 현대오일뱅크 의 이익이 줄어드는 것은 가장 큰... 정유사 담합 사건의 공정거래위원회 과징금도 남은 부담이다. 클로드로 생성한 AI 이미지 빈자리를 메울...",
-      "collected_at": "2026-12-21T11:05:53.829515+09:00",
-      "normalized_title": "[더벨][2027 HD 현대 프리뷰] 미국 바다 열었지만…캐시카우 정유는 변곡...",
-      "source_normalized": "매체 미상",
-      "duplicate_key": "매체 미상::[더벨][2027 hd 현대 프리뷰] 미국 바다 열었지만…캐시카우 정유는 변곡...",
-      "portals": [
-        "naver"
-      ],
-      "queries": [
-        "현대오일뱅크 담합"
-      ],
-      "duplicate_count": 0,
-      "canonical_url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171434282640107888",
-      "verified": false,
-      "verification_reason": "원문 본문 또는 최초시각 미확인",
-      "id": "eec93fa0e74df2cb",
-      "grade": "C",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "정유사",
-        "공정거래위원회",
-        "담합",
-        "과징금"
-      ],
-      "quality_status": "review",
-      "status_label": "원문 미확인",
-      "status_reason": "원문 본문 또는 최초시각 미확인",
-      "time_evidence": "원문 본문 또는 최초시각 미확인"
     }
   ],
-  "summary": "수집 기사 2건, 발행사 본문·최초시각 확인 0건, 미확인 2건 구분",
+  "summary": "직접 관련 기사 1건, 발행사 본문·최초시각 확인 표시 0건, 미확인 1건 구분. 검색 노출·원문 검증 제한은 검토 기록 참조",
   "editorial_audit": {
     "method": "automated-source-audit",
     "raw_result_count": 1700,
@@ -9125,6 +9092,18 @@
     ],
     "limitations": [
       "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
-    ]
+    ],
+    "manual_topic_review": {
+      "method": "manual-title-and-source-context-review",
+      "exclusions": [
+        {
+          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171434282640107888",
+          "title": "[더벨][2027 HD 현대 프리뷰] 미국 바다 열었지만…캐시카우 정유는 변곡...",
+          "reason": "동일 정규화 매체·제목의 중복만 병합",
+          "merged_into": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171434282640107888"
+        }
+      ],
+      "rule": "유가증권과 비석유 담합의 단순 동시 언급 제외; 다른 매체의 동일 사건 보도 보존; 원문 확인 표시는 기존 소스 검증 상태 보존"
+    }
   }
 }

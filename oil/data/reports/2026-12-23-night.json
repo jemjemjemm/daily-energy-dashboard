@@ -27,14 +27,14 @@
   "total_in_period_unique_count": 1,
   "total_unknown_time_count": 0,
   "total_outside_period_count": 643,
-  "total_deduped_count": 1,
-  "total_ok_count": 1,
+  "total_deduped_count": 0,
+  "total_ok_count": 0,
   "total_review_count": 0,
-  "total_excluded_count": 0,
+  "total_excluded_count": 1,
   "grade_counts": {
     "A": 0,
     "B": 0,
-    "C": 1
+    "C": 0
   },
   "portal_counts": {
     "naver": 1700,
@@ -5211,46 +5211,8 @@
       "verification_reason": "발행사 본문·최초시각 확인"
     }
   ],
-  "articles": [
-    {
-      "title": "[2026 식품 결산] K푸드 수출 성장세 잇나…내수 회복·원가 부담 과제",
-      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372633",
-      "source": "파이낸셜투데이",
-      "published_at": "2026-12-23T18:39:38+09:00",
-      "snippet": "따른 포장재 수급 문제도 업계의 변수로 떠올랐다. 나프타 등 석유화학 원료 공급 불안과 국제 물류비 상승이 겹치면서 라면과 과자...하는 만큼 기업별 가격 정책에도 제약이 커졌다. ◆설탕·밀가루·전분당 담합 제재…공정거래 부담 확대 올해 식품업계의 핵심...",
-      "collected_at": "2026-12-24T12:11:21.443635+09:00",
-      "normalized_title": "[2026 식품 결산] K푸드 수출 성장세 잇나…내수 회복·원가 부담 과제",
-      "source_normalized": "파이낸셜투데이",
-      "duplicate_key": "파이낸셜투데이::[2026 식품 결산] k푸드 수출 성장세 잇나…내수 회복·원가 부담 과제",
-      "portals": [
-        "naver",
-        "daum"
-      ],
-      "queries": [
-        "석유 담합",
-        "석유제품 담합"
-      ],
-      "duplicate_count": 1,
-      "canonical_url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372633",
-      "published_at_basis": "original_article",
-      "time_evidence": "원문 published_time 2026-12-23T18:39:38+09:00",
-      "verified": true,
-      "verification_reason": "발행사 본문·최초시각 확인",
-      "id": "3f14cf2c924955fa",
-      "grade": "C",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "석유",
-        "나프타",
-        "담합",
-        "제재"
-      ],
-      "quality_status": "ok",
-      "status_label": "정상",
-      "status_reason": "유가담합 관련 맥락 확인"
-    }
-  ],
-  "summary": "수집 기사 1건, 발행사 본문·최초시각 확인 1건, 미확인 0건 구분",
+  "articles": [],
+  "summary": "직접 관련 기사 0건, 발행사 본문·최초시각 확인 표시 0건, 미확인 0건 구분. 검색 노출·원문 검증 제한은 검토 기록 참조",
   "editorial_audit": {
     "method": "automated-source-audit",
     "raw_result_count": 1718,
@@ -8484,6 +8446,18 @@
     ],
     "limitations": [
       "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
-    ]
+    ],
+    "manual_topic_review": {
+      "method": "manual-title-and-source-context-review",
+      "exclusions": [
+        {
+          "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372633",
+          "title": "[2026 식품 결산] K푸드 수출 성장세 잇나…내수 회복·원가 부담 과제",
+          "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+          "original_verification_state": true
+        }
+      ],
+      "rule": "유가증권과 비석유 담합의 단순 동시 언급 제외; 다른 매체의 동일 사건 보도 보존; 원문 확인 표시는 기존 소스 검증 상태 보존"
+    }
   }
 }

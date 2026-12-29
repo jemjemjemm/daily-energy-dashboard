@@ -27,13 +27,13 @@
   "total_in_period_unique_count": 3,
   "total_unknown_time_count": 0,
   "total_outside_period_count": 640,
-  "total_deduped_count": 2,
+  "total_deduped_count": 1,
   "total_ok_count": 0,
-  "total_review_count": 2,
-  "total_excluded_count": 1,
+  "total_review_count": 1,
+  "total_excluded_count": 2,
   "grade_counts": {
     "A": 0,
-    "B": 2,
+    "B": 1,
     "C": 0
   },
   "portal_counts": {
@@ -5211,6 +5211,8 @@
       "source_normalized": "아주경제",
       "duplicate_key": "아주경제::이의신청이냐 행정소송이냐...정유업계, 최고가격 손실보전 두고 고심 | 아주경제",
       "portals": [
+        "daum",
+        "google",
         "naver"
       ],
       "queries": [
@@ -5223,7 +5225,7 @@
         "현대오일뱅크 담합",
         "휘발유 담합"
       ],
-      "duplicate_count": 1,
+      "duplicate_count": 2,
       "canonical_url": "https://www.ajunews.com/view/20261227135534702",
       "published_at_basis": "original_article",
       "time_evidence": "원문 최초 등록·입력 2026-12-27 18:00",
@@ -5244,55 +5246,9 @@
       "quality_status": "review",
       "status_label": "원문 미확인",
       "status_reason": "원문 본문 또는 최초시각 미확인"
-    },
-    {
-      "title": "이의신청이냐 행정소송이냐...정유업계, 최고가격 손실보전 두고 고심",
-      "url": "http://v.daum.net/v/20261227180050627",
-      "source": "아주경제",
-      "published_at": "2026-12-27T18:00:00+09:00",
-      "snippet": "나오는 배경이다. 반면 HD현대오일뱅크 등 석유제품 가격 담합 혐의로 재판을 받고 있는 정유사는 정부와 각을 세우기가 부담스러운...3월 13일부터 6월 30일(2분기)까지 국내에 판매한 휘발유, 경유, 등유 등이 대상이다. 업계 추산한 손실인 3조6000억원 대비 30%...",
-      "collected_at": "2026-12-28T11:47:31.066109+09:00",
-      "normalized_title": "이의신청이냐 행정소송이냐...정유업계, 최고가격 손실보전 두고 고심",
-      "source_normalized": "아주경제",
-      "duplicate_key": "아주경제::이의신청이냐 행정소송이냐...정유업계, 최고가격 손실보전 두고 고심",
-      "portals": [
-        "daum",
-        "google"
-      ],
-      "queries": [
-        "SK에너지 담합",
-        "경유 담합",
-        "석유 담합",
-        "석유제품 담합",
-        "정유사 담합",
-        "정유업계 담합",
-        "현대오일뱅크 담합",
-        "휘발유 담합"
-      ],
-      "duplicate_count": 0,
-      "canonical_url": "http://v.daum.net/v/20261227180050627",
-      "published_at_basis": "portal_article",
-      "time_evidence": "포털 본문 최초 입력 2026. 12. 27. 18:00",
-      "verified": false,
-      "verification_reason": "원문 본문 또는 최초시각 미확인",
-      "id": "8df32a8fda8d6d06",
-      "grade": "B",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "석유",
-        "정유사",
-        "정유업계",
-        "휘발유",
-        "경유",
-        "석유제품",
-        "담합"
-      ],
-      "quality_status": "review",
-      "status_label": "원문 미확인",
-      "status_reason": "원문 본문 또는 최초시각 미확인"
     }
   ],
-  "summary": "수집 기사 2건, 발행사 본문·최초시각 확인 0건, 미확인 2건 구분",
+  "summary": "직접 관련 기사 1건, 발행사 본문·최초시각 확인 표시 0건, 미확인 1건 구분. 검색 노출·원문 검증 제한은 검토 기록 참조",
   "editorial_audit": {
     "method": "automated-source-audit",
     "raw_result_count": 1734,
@@ -8506,6 +8462,18 @@
     "collection_warnings": [],
     "limitations": [
       "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
-    ]
+    ],
+    "manual_topic_review": {
+      "method": "manual-title-and-source-context-review",
+      "exclusions": [
+        {
+          "url": "http://v.daum.net/v/20261227180050627",
+          "title": "이의신청이냐 행정소송이냐...정유업계, 최고가격 손실보전 두고 고심",
+          "reason": "동일 정규화 매체·제목의 중복만 병합",
+          "merged_into": "https://www.ajunews.com/view/20261227135534702"
+        }
+      ],
+      "rule": "유가증권과 비석유 담합의 단순 동시 언급 제외; 다른 매체의 동일 사건 보도 보존; 원문 확인 표시는 기존 소스 검증 상태 보존"
+    }
   }
 }

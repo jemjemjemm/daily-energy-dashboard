@@ -27,14 +27,14 @@
   "total_in_period_unique_count": 5,
   "total_unknown_time_count": 0,
   "total_outside_period_count": 639,
-  "total_deduped_count": 3,
-  "total_ok_count": 1,
-  "total_review_count": 2,
-  "total_excluded_count": 2,
+  "total_deduped_count": 1,
+  "total_ok_count": 0,
+  "total_review_count": 1,
+  "total_excluded_count": 4,
   "grade_counts": {
-    "A": 2,
+    "A": 1,
     "B": 0,
-    "C": 1
+    "C": 0
   },
   "portal_counts": {
     "naver": 1700,
@@ -5239,7 +5239,8 @@
       "source_normalized": "중앙일보",
       "duplicate_key": "중앙일보::해도 안해도 찝찝…정유사, 최고가격 보전액 이의 신청 고민",
       "portals": [
-        "daum"
+        "daum",
+        "naver"
       ],
       "queries": [
         "SK에너지 담합",
@@ -5252,7 +5253,7 @@
         "현대오일뱅크 담합",
         "휘발유 담합"
       ],
-      "duplicate_count": 0,
+      "duplicate_count": 3,
       "canonical_url": "http://v.daum.net/v/20261224000436251",
       "published_at_basis": "portal_article",
       "time_evidence": "포털 본문 최초 입력 2026. 12. 24. 00:04",
@@ -5273,89 +5274,9 @@
       "quality_status": "review",
       "status_label": "원문 미확인",
       "status_reason": "원문 본문 또는 최초시각 미확인"
-    },
-    {
-      "title": "해도 안해도 찝찝…정유사, 최고가격 보전액 이의 신청 고민 | 중앙일보",
-      "url": "https://www.joongang.co.kr/article/25490362",
-      "source": "중앙일보",
-      "published_at": "2026-12-24T00:02:00+09:00",
-      "snippet": "23일 업계에 따르면 국내 정유사 들은 이의신청 여부를 두고 내부 검토를 이어가고 있다. 정부는 지난 1일... 특히 석유제품 가격 담합 혐의로 공정거래위원회 심의를 앞둔 SK에너지와 HD현대오일뱅크는 이의신청에...",
-      "collected_at": "2026-12-24T12:11:13.820420+09:00",
-      "normalized_title": "해도 안해도 찝찝…정유사, 최고가격 보전액 이의 신청 고민 | 중앙일보",
-      "source_normalized": "중앙일보",
-      "duplicate_key": "중앙일보::해도 안해도 찝찝…정유사, 최고가격 보전액 이의 신청 고민 | 중앙일보",
-      "portals": [
-        "naver"
-      ],
-      "queries": [
-        "SK에너지 담합",
-        "경유 담합",
-        "공정거래위원회 정유사 담합",
-        "석유 담합",
-        "석유제품 담합",
-        "정유사 담합",
-        "정유업계 담합",
-        "현대오일뱅크 담합",
-        "휘발유 담합"
-      ],
-      "duplicate_count": 2,
-      "canonical_url": "https://www.joongang.co.kr/article/25490362",
-      "published_at_basis": "original_article",
-      "time_evidence": "원문 published_time 2026-12-24T00:02:00+09:00",
-      "verified": false,
-      "verification_reason": "원문 본문 또는 최초시각 미확인",
-      "id": "b0cc7de7bb0ef329",
-      "grade": "A",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "석유",
-        "정유사",
-        "석유제품",
-        "공정거래위원회",
-        "담합"
-      ],
-      "quality_status": "review",
-      "status_label": "원문 미확인",
-      "status_reason": "원문 본문 또는 최초시각 미확인"
-    },
-    {
-      "title": "[2026 식품·외식 10대 뉴스] 국내외 변수·악재 점철된 격동의 한 해 - 식품음료신문",
-      "url": "https://cp.news.search.daum.net/p/186005932",
-      "source": "식품음료신문",
-      "published_at": "2026-12-24T07:56:00+09:00",
-      "snippet": "모색한 한 해로 요약된다. 중동 지정학 갈등에 따른 국제 유가 급등과 1500원대 고환율, 국제 곡물 가격 변동성이 겹치며 수입 원재료...인력난과 원가 압박에 대응했다. 하지만 대형 원재료 담합 제재와 표시 규제 전환이 맞물리며 업계 전반의 신뢰와 비용 구조가...",
-      "collected_at": "2026-12-24T12:11:03.510094+09:00",
-      "normalized_title": "[2026 식품·외식 10대 뉴스] 국내외 변수·악재 점철된 격동의 한 해 - 식품음료신문",
-      "source_normalized": "식품음료신문",
-      "duplicate_key": "식품음료신문::[2026 식품·외식 10대 뉴스] 국내외 변수·악재 점철된 격동의 한 해 - 식품음료신문",
-      "portals": [
-        "daum"
-      ],
-      "queries": [
-        "공정위 유가 담합",
-        "유가 담합",
-        "유가담합"
-      ],
-      "duplicate_count": 0,
-      "canonical_url": "https://cp.news.search.daum.net/p/186005932",
-      "published_at_basis": "original_article",
-      "time_evidence": "원문 published_time 2026-12-24T07:56:00+09:00",
-      "verified": true,
-      "verification_reason": "발행사 본문·최초시각 확인",
-      "id": "e880e78a57fa16fe",
-      "grade": "C",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "유가",
-        "담합",
-        "제재"
-      ],
-      "quality_status": "ok",
-      "status_label": "정상",
-      "status_reason": "유가담합 관련 맥락 확인"
     }
   ],
-  "summary": "수집 기사 3건, 발행사 본문·최초시각 확인 1건, 미확인 2건 구분",
+  "summary": "직접 관련 기사 1건, 발행사 본문·최초시각 확인 표시 0건, 미확인 1건 구분. 검색 노출·원문 검증 제한은 검토 기록 참조",
   "editorial_audit": {
     "method": "automated-source-audit",
     "raw_result_count": 1718,
@@ -8579,6 +8500,24 @@
     ],
     "limitations": [
       "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
-    ]
+    ],
+    "manual_topic_review": {
+      "method": "manual-title-and-source-context-review",
+      "exclusions": [
+        {
+          "url": "https://www.joongang.co.kr/article/25490362",
+          "title": "해도 안해도 찝찝…정유사, 최고가격 보전액 이의 신청 고민 | 중앙일보",
+          "reason": "동일 정규화 매체·제목의 중복만 병합",
+          "merged_into": "http://v.daum.net/v/20261224000436251"
+        },
+        {
+          "url": "https://cp.news.search.daum.net/p/186005932",
+          "title": "[2026 식품·외식 10대 뉴스] 국내외 변수·악재 점철된 격동의 한 해 - 식품음료신문",
+          "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+          "original_verification_state": true
+        }
+      ],
+      "rule": "유가증권과 비석유 담합의 단순 동시 언급 제외; 다른 매체의 동일 사건 보도 보존; 원문 확인 표시는 기존 소스 검증 상태 보존"
+    }
   }
 }

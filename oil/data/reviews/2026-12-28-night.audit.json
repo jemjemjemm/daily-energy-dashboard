@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-28",
+  "slot": "night",
+  "raw_result_count": 1707,
+  "before_count": 1,
+  "included_count": 0,
+  "exclusions": [
+    {
+      "url": "https://www.ajunews.com/view/20261228134146763",
+      "title": "[2026 증권가 10대 뉴스] 9000피의 환희와 추락…격동의 여의도 | 아주경제",
+      "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+      "original_verification_state": true
+    }
+  ],
+  "limitations": [
+    "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+  ],
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "현대오일뱅크 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '현대오일뱅크 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%ED%98%84%EB%8C%80%EC%98%A4%EC%9D%BC%EB%B1%85%ED%81%AC+%EB%8B%B4%ED%95%A9+after%3A2026-12-28+before%3A2026-12-30&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-29T11:30:12.713637+09:00"
+    }
+  ]
+}

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import re
 import shutil
@@ -13,6 +14,41 @@ except ModuleNotFoundError:  # Direct script execution in GitHub Actions.
     from committee_news import render as render_committee_news
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def standalone_assembly_report(date: str) -> str:
+    """A reviewed news slot remains accessible when no Daily source exists."""
+    day = html.escape(date)
+    return f'''<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>국회 동향 {day}</title><style>
+*{{box-sizing:border-box}}body{{margin:0;background:#f4f7fb;color:#18324b;font-family:Arial,"Malgun Gothic",sans-serif;overflow-wrap:anywhere}}
+main{{max-width:1080px;margin:auto;padding:12px}}.header{{background:#0a2444;color:white;padding:14px;border-radius:10px}}
+.section{{background:white;margin-top:12px;border:1px solid #e1e7ef;border-radius:10px;overflow:hidden}}
+.section-header{{padding:14px;background:#edf3fb;font-weight:bold}}.section-num{{margin-right:10px}}.source-status{{padding:0 14px;font-size:13px;line-height:1.6}}
+</style></head><body><main><header class="header">국회 동향 · {day}</header>
+<section class="section"><div class="section-header"><span class="section-num">1</span><span class="section-title">금일 주요 일정</span></div>
+<p class="source-status">해당 날짜의 일정 원문 미확보 · 일정 없음으로 단정하지 않음. Daily 완결본은 미발간 상태이며, 아래 국회 주요 이슈는 별도로 확인한 기사 기준입니다.</p></section>
+<section class="section" id="assembly-issues"><div class="section-header"><span class="section-num">2</span><span class="section-title">주요 이슈</span></div>
+{render_committee_news(date)}</section></main></body></html>'''
+
+
+def publish_assembly_index(output: Path, issue_dir: Path | None = None) -> None:
+    issue_dir = issue_dir or ROOT / 'docs/assembly-content/issues'
+    index = load_index(output / 'report-index.json')
+    reports = {r['date']: dict(r) for r in index['reports']}
+    for path in sorted(issue_dir.glob('*.json')):
+        report = json.loads(path.read_text(encoding='utf-8'))
+        date = report.get('date', '')
+        if report.get('status') != 'published' or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', date):
+            continue
+        if date not in reports:
+            (output / f'assembly/reports/{date}.html').write_text(standalone_assembly_report(date), encoding='utf-8')
+            reports[date] = dict(date=date, title=f'국회 동향 {date}', url=f'assembly/reports/{date}.html')
+    dates = sorted(reports)
+    index.update(count=len(dates), latestDate=max(dates, default=''), availableDates=dates,
+                 reports=[reports[date] for date in reversed(dates)])
+    (output / 'assembly/report-index.json').write_text(json.dumps(index, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
 
 def split_report(text: str, date: str | None = None) -> tuple[str, str]:
@@ -88,6 +124,9 @@ def publish_views(output: Path) -> None:
     assembly_dashboard = assembly_dashboard.replace('class="daily-dashboard"', 'class="assembly-dashboard"', 1)
     assembly_dashboard = assembly_dashboard.replace('Daily Issue Dashboard', '국회 동향')
     assembly_dashboard = assembly_dashboard.replace('Daily Issue Report', '국회 동향')
+    assembly_dashboard = assembly_dashboard.replace(
+        "['report-index.json','./report-index.json','docs/report-index.json','public/report-index.json']",
+        "['assembly/report-index.json']")
     assembly_dashboard = assembly_dashboard.replace('정유 · 석유화학 · LNG AI 리포트', '본회의 · 상임위 일정 + 월간 국회일정캘린더')
     assembly_dashboard = assembly_dashboard.replace('href="./" aria-current="page"', 'href="./"')
     assembly_dashboard = assembly_dashboard.replace('href="assembly/"', 'href="assembly/" aria-current="page"')
@@ -98,6 +137,7 @@ def publish_views(output: Path) -> None:
         "state.reports=(data.reports||[]).map(r=>({...r,title:String(r.title||'').replace('Daily Issue Report','국회 동향')})).slice()")
     assembly_dashboard = re.sub(r'\s*<!-- OIL START -->.*?<!-- OIL END -->', '', assembly_dashboard, flags=re.S)
     (output / 'assembly/index.html').write_text(assembly_dashboard, encoding='utf-8')
+    publish_assembly_index(output)
 
     oil = (output / 'oil/index.html').read_text(encoding='utf-8')
     oil = re.sub(r'<nav\b.*?</nav>', '', oil, flags=re.S)

@@ -27,14 +27,14 @@
   "total_in_period_unique_count": 7,
   "total_unknown_time_count": 1,
   "total_outside_period_count": 632,
-  "total_deduped_count": 6,
+  "total_deduped_count": 4,
   "total_ok_count": 2,
-  "total_review_count": 4,
-  "total_excluded_count": 1,
+  "total_review_count": 2,
+  "total_excluded_count": 3,
   "grade_counts": {
-    "A": 2,
+    "A": 1,
     "B": 0,
-    "C": 4
+    "C": 3
   },
   "portal_counts": {
     "naver": 1700,
@@ -5194,7 +5194,8 @@
       "source_normalized": "중앙일보",
       "duplicate_key": "중앙일보::하자니 정부 눈치, 안 하자니 배임 우려…손실보전 이의신청 앞둔 정유사들의 딜레마",
       "portals": [
-        "daum"
+        "daum",
+        "naver"
       ],
       "queries": [
         "SK에너지 담합",
@@ -5208,7 +5209,7 @@
         "현대오일뱅크 담합",
         "휘발유 담합"
       ],
-      "duplicate_count": 0,
+      "duplicate_count": 1,
       "canonical_url": "http://v.daum.net/v/20261223161236165",
       "published_at_basis": "portal_article",
       "time_evidence": "포털 본문 최초 입력 2026. 12. 23. 16:12",
@@ -5224,42 +5225,6 @@
         "경유",
         "석유제품",
         "공정거래위원회",
-        "담합"
-      ],
-      "quality_status": "review",
-      "status_label": "원문 미확인",
-      "status_reason": "원문 본문 또는 최초시각 미확인"
-    },
-    {
-      "title": "하자니 정부 눈치, 안 하자니 배임 우려…손실보전 이의신청 앞둔 정유사들의 딜레마 | 중앙일보",
-      "url": "https://www.joongang.co.kr/article/25490240",
-      "source": "중앙일보",
-      "published_at": "2026-12-23T16:10:59+09:00",
-      "snippet": "정유업계 관계자는 “경영진이 주주를 위해 노력했다고 증명하는 차원에서라도 이의 신청을 할 수밖에 없지 않겠느냐”면서도 “어느 회사가 먼저 나서느냐는 또 다른 문제”라고 말했다. 특히 석유제품 가격 담합 ...",
-      "collected_at": "2026-12-24T00:43:39.598942+09:00",
-      "normalized_title": "하자니 정부 눈치, 안 하자니 배임 우려…손실보전 이의신청 앞둔 정유사들의 딜레마 | 중앙일보",
-      "source_normalized": "중앙일보",
-      "duplicate_key": "중앙일보::하자니 정부 눈치, 안 하자니 배임 우려…손실보전 이의신청 앞둔 정유사들의 딜레마 | 중앙일보",
-      "portals": [
-        "naver"
-      ],
-      "queries": [
-        "정유업계 담합"
-      ],
-      "duplicate_count": 0,
-      "canonical_url": "https://www.joongang.co.kr/article/25490240",
-      "published_at_basis": "original_article",
-      "time_evidence": "원문 published_time 2026-12-23T16:10:59+09:00",
-      "verified": false,
-      "verification_reason": "원문 본문 또는 최초시각 미확인",
-      "id": "d7d2816ded2eb64e",
-      "grade": "A",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "석유",
-        "정유사",
-        "정유업계",
-        "석유제품",
         "담합"
       ],
       "quality_status": "review",
@@ -5358,43 +5323,6 @@
       "time_evidence": "원문 확인 실패: ConnectTimeout"
     },
     {
-      "title": "[2027 경제정책] 지역사랑상품권 32.6조원 발행…설탕 등 식품 원료 17종에 할당관세",
-      "url": "https://www.inthenews.co.kr/news/article.html?no=96280",
-      "source": "매체 미상",
-      "published_at": "2026-12-23T09:06:43+09:00",
-      "snippet": "의무 사용 비율을 15%로 상향할 계획이기 때문입니다. 하반기에는 석유화학 제품과 포장재 등에 재생원료 인증제를 도입할 계획입니다...합니다. 공정거래위원회는 식재료 등 생활과 밀접한 품목의 담합 조사를 이어갑니다. 제품 용량을 편법으로 줄이는 행위도 정부...",
-      "collected_at": "2026-12-24T00:43:18.363740+09:00",
-      "normalized_title": "[2027 경제정책] 지역사랑상품권 32.6조원 발행…설탕 등 식품 원료 17종에 할당관세",
-      "source_normalized": "매체 미상",
-      "duplicate_key": "매체 미상::[2027 경제정책] 지역사랑상품권 32.6조원 발행…설탕 등 식품 원료 17종에 할당관세",
-      "portals": [
-        "naver",
-        "daum"
-      ],
-      "queries": [
-        "석유 담합",
-        "석유제품 담합"
-      ],
-      "duplicate_count": 1,
-      "canonical_url": "https://www.inthenews.co.kr/news/article.html?no=96280",
-      "published_at_basis": "original_article",
-      "time_evidence": "원문 published_time 2026-12-23T09:06:43+09:00",
-      "verified": false,
-      "verification_reason": "원문 본문 또는 최초시각 미확인",
-      "id": "988395b4d4bfa6c0",
-      "grade": "C",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "석유",
-        "공정거래위원회",
-        "담합",
-        "조사"
-      ],
-      "quality_status": "review",
-      "status_label": "원문 미확인",
-      "status_reason": "원문 본문 또는 최초시각 미확인"
-    },
-    {
       "title": "[2026년 석유산업 결산] 글로벌 수급난에 정유사 역대급 이익…정부, 원가 기준 손실 보전 ‘언발란스’",
       "url": "http://www.e-platform.net/news/articleView.html?idxno=108174",
       "source": "에너지플랫폼뉴스",
@@ -5445,7 +5373,7 @@
       "status_reason": "유가담합 관련 맥락 확인"
     }
   ],
-  "summary": "수집 기사 6건, 발행사 본문·최초시각 확인 2건, 미확인 4건 구분",
+  "summary": "직접 관련 기사 4건, 발행사 본문·최초시각 확인 표시 2건, 미확인 2건 구분. 검색 노출·원문 검증 제한은 검토 기록 참조",
   "editorial_audit": {
     "method": "automated-source-audit",
     "raw_result_count": 1742,
@@ -8624,6 +8552,24 @@
     "collection_warnings": [],
     "limitations": [
       "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
-    ]
+    ],
+    "manual_topic_review": {
+      "method": "manual-title-and-source-context-review",
+      "exclusions": [
+        {
+          "url": "https://www.joongang.co.kr/article/25490240",
+          "title": "하자니 정부 눈치, 안 하자니 배임 우려…손실보전 이의신청 앞둔 정유사들의 딜레마 | 중앙일보",
+          "reason": "동일 정규화 매체·제목의 중복만 병합",
+          "merged_into": "http://v.daum.net/v/20261223161236165"
+        },
+        {
+          "url": "https://www.inthenews.co.kr/news/article.html?no=96280",
+          "title": "[2027 경제정책] 지역사랑상품권 32.6조원 발행…설탕 등 식품 원료 17종에 할당관세",
+          "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+          "original_verification_state": false
+        }
+      ],
+      "rule": "유가증권과 비석유 담합의 단순 동시 언급 제외; 다른 매체의 동일 사건 보도 보존; 원문 확인 표시는 기존 소스 검증 상태 보존"
+    }
   }
 }

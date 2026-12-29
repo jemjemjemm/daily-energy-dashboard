@@ -27,14 +27,14 @@
   "total_in_period_unique_count": 4,
   "total_unknown_time_count": 0,
   "total_outside_period_count": 643,
-  "total_deduped_count": 4,
+  "total_deduped_count": 2,
   "total_ok_count": 0,
-  "total_review_count": 4,
-  "total_excluded_count": 0,
+  "total_review_count": 2,
+  "total_excluded_count": 2,
   "grade_counts": {
     "A": 0,
     "B": 0,
-    "C": 4
+    "C": 2
   },
   "portal_counts": {
     "naver": 1700,
@@ -5342,80 +5342,9 @@
       "quality_status": "review",
       "status_label": "원문 미확인",
       "status_reason": "원문 본문 또는 최초시각 미확인"
-    },
-    {
-      "title": "조 단위 과징금에 고환율까지…생존 공식 바꾸는 식품업계 [2026 산업 결...",
-      "url": "https://www.kukinews.com/article/view/kuk202612220145?mtm_campaign=naver",
-      "source": "매체 미상",
-      "published_at": "2026-12-26T06:02:00+09:00",
-      "snippet": "원재료 담합 에 따른 조 단위 과징금과 프랜차이즈 차액가맹금 반환 소송까지 불거지면서 경영 불확실성은... 중동전쟁 여파로 석유 화학 제품 의 기초 원료인 나프타 공급에 차질이 빚어지면서 과자 봉지와 컵라면 용기...",
-      "collected_at": "2026-12-26T11:55:55.255904+09:00",
-      "normalized_title": "조 단위 과징금에 고환율까지…생존 공식 바꾸는 식품업계 [2026 산업 결...",
-      "source_normalized": "매체 미상",
-      "duplicate_key": "매체 미상::조 단위 과징금에 고환율까지…생존 공식 바꾸는 식품업계 [2026 산업 결...",
-      "portals": [
-        "naver"
-      ],
-      "queries": [
-        "석유 담합",
-        "석유제품 담합"
-      ],
-      "duplicate_count": 0,
-      "canonical_url": "https://www.kukinews.com/article/view/kuk202612220145?mtm_campaign=naver",
-      "verified": false,
-      "verification_reason": "원문 확인 실패: HTTPError",
-      "id": "e3061d5c1c20dd29",
-      "grade": "C",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "석유",
-        "나프타",
-        "담합",
-        "과징금"
-      ],
-      "quality_status": "review",
-      "status_label": "검토필요",
-      "status_reason": "언론사 확인 불가",
-      "time_evidence": "원문 확인 실패: HTTPError"
-    },
-    {
-      "title": "조 단위 과징금에 고환율까지…생존 공식 바꾸는 식품업계 [2026 산업 결산]",
-      "url": "http://v.daum.net/v/20261226060253313",
-      "source": "쿠키뉴스",
-      "published_at": "2026-12-26T06:02:00+09:00",
-      "snippet": "나섰던 식품기업들은 하반기 들어 줄줄이 가격을 올렸다. 원재료 담합에 따른 조 단위 과징금과 프랜차이즈 차액가맹금 반환 소송까지...원가 관리에 예상치 못한 변수가 등장했다. 중동전쟁 여파로 석유화학 제품의 기초 원료인 나프타 공급에 차질이 빚어지면서...",
-      "collected_at": "2026-12-26T11:55:56.454400+09:00",
-      "normalized_title": "조 단위 과징금에 고환율까지…생존 공식 바꾸는 식품업계 [2026 산업 결산]",
-      "source_normalized": "쿠키뉴스",
-      "duplicate_key": "쿠키뉴스::조 단위 과징금에 고환율까지…생존 공식 바꾸는 식품업계 [2026 산업 결산]",
-      "portals": [
-        "daum"
-      ],
-      "queries": [
-        "석유 담합",
-        "석유제품 담합"
-      ],
-      "duplicate_count": 0,
-      "canonical_url": "http://v.daum.net/v/20261226060253313",
-      "published_at_basis": "portal_article",
-      "time_evidence": "포털 본문 최초 입력 2026. 12. 26. 06:02",
-      "verified": false,
-      "verification_reason": "포털 본문·시각 확인, 발행사 원문 미확인",
-      "id": "e0e3c28c6e4808f5",
-      "grade": "C",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "석유",
-        "나프타",
-        "담합",
-        "과징금"
-      ],
-      "quality_status": "review",
-      "status_label": "원문 미확인",
-      "status_reason": "포털 본문·시각 확인, 발행사 원문 미확인"
     }
   ],
-  "summary": "수집 기사 4건, 발행사 본문·최초시각 확인 0건, 미확인 4건 구분",
+  "summary": "직접 관련 기사 2건, 발행사 본문·최초시각 확인 표시 0건, 미확인 2건 구분. 검색 노출·원문 검증 제한은 검토 기록 참조",
   "editorial_audit": {
     "method": "automated-source-audit",
     "raw_result_count": 1714,
@@ -8649,6 +8578,24 @@
     ],
     "limitations": [
       "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
-    ]
+    ],
+    "manual_topic_review": {
+      "method": "manual-title-and-source-context-review",
+      "exclusions": [
+        {
+          "url": "https://www.kukinews.com/article/view/kuk202612220145?mtm_campaign=naver",
+          "title": "조 단위 과징금에 고환율까지…생존 공식 바꾸는 식품업계 [2026 산업 결...",
+          "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+          "original_verification_state": false
+        },
+        {
+          "url": "http://v.daum.net/v/20261226060253313",
+          "title": "조 단위 과징금에 고환율까지…생존 공식 바꾸는 식품업계 [2026 산업 결산]",
+          "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+          "original_verification_state": false
+        }
+      ],
+      "rule": "유가증권과 비석유 담합의 단순 동시 언급 제외; 다른 매체의 동일 사건 보도 보존; 원문 확인 표시는 기존 소스 검증 상태 보존"
+    }
   }
 }

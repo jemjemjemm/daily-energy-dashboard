@@ -27,14 +27,14 @@
   "total_in_period_unique_count": 18,
   "total_unknown_time_count": 1,
   "total_outside_period_count": 629,
-  "total_deduped_count": 10,
-  "total_ok_count": 3,
-  "total_review_count": 7,
-  "total_excluded_count": 8,
+  "total_deduped_count": 3,
+  "total_ok_count": 0,
+  "total_review_count": 3,
+  "total_excluded_count": 15,
   "grade_counts": {
-    "A": 2,
-    "B": 2,
-    "C": 6
+    "A": 1,
+    "B": 1,
+    "C": 1
   },
   "portal_counts": {
     "naver": 1700,
@@ -5276,44 +5276,6 @@
       "status_reason": "원문 본문 또는 최초시각 미확인"
     },
     {
-      "title": "1200억 사기단 잡고 신약 허가 125일 단축…민생 지킨 공무원 포상",
-      "url": "https://view.asiae.co.kr/article/2026122212064099624",
-      "source": "아시아경제",
-      "published_at": "2026-12-22T12:34:00+09:00",
-      "snippet": "이름을 올렸다. 재정경제부 이주섭 국장은 국제 분쟁에 따른 유가 급등과 생활필수품 수급 불안에 대응해 범정부 차원의 '민생물가...정문홍 서기관은 식품업계에서 장기간 이어진 설탕과 전분당 가격 담합을 적발하고 제재하는 데 기여했다. 공정위가 올해 설탕과...",
-      "collected_at": "2026-12-23T00:47:56.099757+09:00",
-      "normalized_title": "1200억 사기단 잡고 신약 허가 125일 단축…민생 지킨 공무원 포상",
-      "source_normalized": "아시아경제",
-      "duplicate_key": "아시아경제::1200억 사기단 잡고 신약 허가 125일 단축…민생 지킨 공무원 포상",
-      "portals": [
-        "naver",
-        "daum"
-      ],
-      "queries": [
-        "공정위 유가 담합",
-        "유가 담합",
-        "유가담합"
-      ],
-      "duplicate_count": 1,
-      "canonical_url": "https://view.asiae.co.kr/article/2026122212064099624",
-      "published_at_basis": "original_article",
-      "time_evidence": "원문 최초 등록·입력 2026.12.22 12:34",
-      "verified": true,
-      "verification_reason": "발행사 본문·최초시각 확인",
-      "id": "1698ef400a2d2e02",
-      "grade": "A",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "유가",
-        "공정위",
-        "담합",
-        "제재"
-      ],
-      "quality_status": "ok",
-      "status_label": "정상",
-      "status_reason": "유가담합 관련 맥락 확인"
-    },
-    {
       "title": "[2027 경제정책] 청년 월세 지원 문턱 낮춘다...239만명에 일자리·훈련 기회",
       "url": "https://www.newspim.com/news/view/20261221000857",
       "source": "뉴스핌",
@@ -5344,158 +5306,6 @@
       "published_at_status": "known",
       "matched_keywords": [
         "유가",
-        "담합"
-      ],
-      "quality_status": "review",
-      "status_label": "원문 미확인",
-      "status_reason": "원문 본문 또는 최초시각 미확인"
-    },
-    {
-      "title": "공정위, 내년도 담합 조사 고삐…설탕·밀가루 이어 먹거리 감시 강화",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450782",
-      "source": "연합인포맥스",
-      "published_at": "2026-12-22T10:45:40+09:00",
-      "snippet": "질 것으로 전망됐다. 올해 1~11월 전년 동기 대비 13.4% 오른 석유류는 내년 물가 기여도가 올해보다 크게 줄어들 것으로 예상됐다...AI 생성 이미지] ◇ 공익신고장려기금 피해구제 시동…과징금·담합 제재는 입법 과제 공정위는 불공정거래 피해 구제 기반도...",
-      "collected_at": "2026-12-23T00:48:21.534024+09:00",
-      "normalized_title": "공정위, 내년도 담합 조사 고삐…설탕·밀가루 이어 먹거리 감시 강화",
-      "source_normalized": "연합인포맥스",
-      "duplicate_key": "연합인포맥스::공정위, 내년도 담합 조사 고삐…설탕·밀가루 이어 먹거리 감시 강화",
-      "portals": [
-        "naver",
-        "daum"
-      ],
-      "queries": [
-        "석유 담합"
-      ],
-      "duplicate_count": 1,
-      "canonical_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450782",
-      "published_at_basis": "original_article",
-      "time_evidence": "원문 published_time 2026-12-22T10:45:40+09:00",
-      "verified": true,
-      "verification_reason": "발행사 본문·최초시각 확인",
-      "id": "6e20b679f3f2b258",
-      "grade": "B",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "석유",
-        "공정위",
-        "담합",
-        "조사",
-        "제재",
-        "과징금"
-      ],
-      "quality_status": "ok",
-      "status_label": "정상",
-      "status_reason": "유가담합 관련 맥락 확인"
-    },
-    {
-      "title": "9000여명 울린 다단계 사기 조직 소탕…올해의 ‘대한민국 공무원상’ 주인공은",
-      "url": "https://cp.news.search.daum.net/p/185907106",
-      "source": "https://www.gosiweek.com/article/1065582118192246",
-      "published_at": "2026-12-22T12:04:19+09:00",
-      "snippet": "경제부 이주섭 국장에게 돌아갔다. 이 국장은 국제 분쟁에 따른 유가 급등과 생활필수품 수급 불안에 대응해 범정부 민생물가 특별...가격에 영향을 미치는 설탕과 전분당의 장기간 가격담합 행위를 적발하고 제재한 공로를 인정받았다.근정포장을 받은 고용노동부...",
-      "collected_at": "2026-12-23T00:47:57.348855+09:00",
-      "normalized_title": "9000여명 울린 다단계 사기 조직 소탕…올해의 ‘대한민국 공무원상’ 주인공은",
-      "source_normalized": "https://www.gosiweek.com/article/1065582118192246",
-      "duplicate_key": "https://www.gosiweek.com/article/1065582118192246::9000여명 울린 다단계 사기 조직 소탕…올해의 ‘대한민국 공무원상’ 주인공은",
-      "portals": [
-        "daum"
-      ],
-      "queries": [
-        "공정위 유가 담합",
-        "석유 담합",
-        "유가 담합",
-        "유가담합"
-      ],
-      "duplicate_count": 0,
-      "canonical_url": "https://cp.news.search.daum.net/p/185907106",
-      "published_at_basis": "original_article",
-      "time_evidence": "원문 published_time 2026-12-22T12:04:19+09:00",
-      "verified": false,
-      "verification_reason": "원문 본문 또는 최초시각 미확인",
-      "id": "564a4993b3e5aeb0",
-      "grade": "C",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "유가",
-        "담합",
-        "가격담합",
-        "제재"
-      ],
-      "quality_status": "review",
-      "status_label": "원문 미확인",
-      "status_reason": "원문 본문 또는 최초시각 미확인"
-    },
-    {
-      "title": "9к°ңмӣ” л„ҳкёҙ м„қмң мөңкі к°ҖкІ©м ңвҖҰм •л¶Җ, лӮҙл…„ лӢЁкі„м Ғ н•ҙм ң м¶”м§„ - мӢңмӮ¬м Җл„җ",
-      "url": "https://www.sisajournal.com/news/articleView.html?idxno=398364",
-      "source": "мӢңмӮ¬м Җл„җ",
-      "published_at": "2026-12-22T11:17:17+09:00",
-      "snippet": "유류세 조정· 유가 연동보조금 통해 소비자 부담 최소화 전기·가스요금 안정 관리…농축수산물 할인 지원... 매점매석 등에 대한 과징금과 이행강제금 부과를 추진하고, 여객·화물운송업 등 17개 업종에서 담합 을 반복한...",
-      "collected_at": "2026-12-23T00:47:56.100556+09:00",
-      "normalized_title": "9к°ңмӣ” л„ҳкёҙ м„қмң мөңкі к°ҖкІ©м ңвҖҰм •л¶Җ, лӮҙл…„ лӢЁкі„м Ғ н•ҙм ң м¶”м§„ - мӢңмӮ¬м Җл„җ",
-      "source_normalized": "мӢңмӮ¬м Җл„җ",
-      "duplicate_key": "мӣңмӯ¬м җл„җ::9к°ңмӣ” л„ҳкёҙ м„қмң мөңкі к°җкі©м ңвҗұм •л¶җ, лӯҙл…„ лӣёкі„м ғ н•ҙм ң м¶”м§„ - мӣңмӯ¬м җл„җ",
-      "portals": [
-        "naver"
-      ],
-      "queries": [
-        "기름값 담합",
-        "석유 담합",
-        "석유제품 담합",
-        "유가 담합",
-        "유가담합",
-        "정유사 담합",
-        "정유업계 담합"
-      ],
-      "duplicate_count": 0,
-      "canonical_url": "https://www.sisajournal.com/news/articleView.html?idxno=398364",
-      "published_at_basis": "original_article",
-      "time_evidence": "원문 published_time 2026-12-22T11:17:17+09:00",
-      "verified": false,
-      "verification_reason": "원문 본문 또는 최초시각 미확인",
-      "id": "f13e8c32435e1c6f",
-      "grade": "C",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "유가",
-        "담합",
-        "과징금"
-      ],
-      "quality_status": "review",
-      "status_label": "원문 미확인",
-      "status_reason": "원문 본문 또는 최초시각 미확인"
-    },
-    {
-      "title": "9000여명 울린 다단계 사기 조직 소탕…올해의 ‘대한민국 공무원상’ 주인공은",
-      "url": "https://www.gosiweek.com/article/1065582118192246",
-      "source": "매체 미상",
-      "published_at": "2026-12-22T12:04:19+09:00",
-      "snippet": "석유 최고가격제와 매점매석 금지 조치, 특별관리 품목 43개에 대한 일일점검 체계 운영 등을 통해 민생경제... 공정거래위원회 정문홍 서기관은 식료품 가격에 영향을 미치는 설탕과 전분당의 장기간 가격 담합 행위를...",
-      "collected_at": "2026-12-23T00:47:56.099906+09:00",
-      "normalized_title": "9000여명 울린 다단계 사기 조직 소탕…올해의 ‘대한민국 공무원상’ 주인공은",
-      "source_normalized": "매체 미상",
-      "duplicate_key": "매체 미상::9000여명 울린 다단계 사기 조직 소탕…올해의 ‘대한민국 공무원상’ 주인공은",
-      "portals": [
-        "naver"
-      ],
-      "queries": [
-        "석유 담합",
-        "유가 담합",
-        "유가담합"
-      ],
-      "duplicate_count": 0,
-      "canonical_url": "https://www.gosiweek.com/article/1065582118192246",
-      "published_at_basis": "original_article",
-      "time_evidence": "원문 published_time 2026-12-22T12:04:19+09:00",
-      "verified": false,
-      "verification_reason": "원문 본문 또는 최초시각 미확인",
-      "id": "fcba672d5596a6ca",
-      "grade": "C",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "석유",
-        "공정거래위원회",
         "담합"
       ],
       "quality_status": "review",
@@ -5536,84 +5346,9 @@
       "quality_status": "review",
       "status_label": "원문 미확인",
       "status_reason": "원문 본문 또는 최초시각 미확인"
-    },
-    {
-      "title": "다단계 사기범 검거부터 신약 허가 단축까지…공무원 66명 포상",
-      "url": "https://www.viva100.com/article/20261222500337",
-      "source": "브릿지경제",
-      "published_at": "2026-12-22T12:02:00+09:00",
-      "snippet": "이 국장은 석유 최고가격제와 매점매석 금지 조치를 비롯해 43개 특별관리 품목의 일일 점검 체계를 운영한... 가격 담합 행위를 적발해 제재한 공로를 인정받았다. 근정포장을 받은 박현건 고용노동부 사무관은 폭염...",
-      "collected_at": "2026-12-23T00:47:56.100054+09:00",
-      "normalized_title": "다단계 사기범 검거부터 신약 허가 단축까지…공무원 66명 포상",
-      "source_normalized": "브릿지경제",
-      "duplicate_key": "브릿지경제::다단계 사기범 검거부터 신약 허가 단축까지…공무원 66명 포상",
-      "portals": [
-        "naver"
-      ],
-      "queries": [
-        "석유 담합",
-        "유가 담합",
-        "유가담합"
-      ],
-      "duplicate_count": 0,
-      "canonical_url": "https://www.viva100.com/article/20261222500337",
-      "verified": false,
-      "verification_reason": "원문 본문 또는 최초시각 미확인",
-      "id": "fde46654c7c80e77",
-      "grade": "C",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "석유",
-        "담합",
-        "제재"
-      ],
-      "quality_status": "review",
-      "status_label": "원문 미확인",
-      "status_reason": "원문 본문 또는 최초시각 미확인",
-      "time_evidence": "원문 본문 또는 최초시각 미확인"
-    },
-    {
-      "title": "공정위, 내년에도 먹거리 담합 정조준…불공정행위 엄단",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516795",
-      "source": "핀포인트뉴스",
-      "published_at": "2026-12-22T16:15:46+09:00",
-      "snippet": "밀가루 공급가격 및 물량 담합에 대해 6710억4500만원의 과징금을 부과했다. 역대 담합 사건 가운데 가장 큰 과징금 규모로 공정위는...내년 2.4%로 낮아질 것으로 내다봤다. 지난 1월부터 지난달까지 석유류 가격은 지난해 같은 기간보다 13.4% 상승했다. 가공식품...",
-      "collected_at": "2026-12-23T00:47:56.099193+09:00",
-      "normalized_title": "공정위, 내년에도 먹거리 담합 정조준…불공정행위 엄단",
-      "source_normalized": "핀포인트뉴스",
-      "duplicate_key": "핀포인트뉴스::공정위, 내년에도 먹거리 담합 정조준…불공정행위 엄단",
-      "portals": [
-        "naver",
-        "daum"
-      ],
-      "queries": [
-        "공정위 유가 담합",
-        "석유 담합",
-        "석유제품 담합",
-        "유가 담합",
-        "유가담합"
-      ],
-      "duplicate_count": 2,
-      "canonical_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516795",
-      "published_at_basis": "original_article",
-      "time_evidence": "원문 published_time 2026-12-22T16:15:46+09:00",
-      "verified": true,
-      "verification_reason": "발행사 본문·최초시각 확인",
-      "id": "a333ee8b59b7f008",
-      "grade": "C",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "석유",
-        "공정위",
-        "담합",
-        "과징금"
-      ],
-      "quality_status": "ok",
-      "status_label": "정상",
-      "status_reason": "유가담합 관련 맥락 확인"
     }
   ],
-  "summary": "수집 기사 10건, 발행사 본문·최초시각 확인 3건, 미확인 7건 구분",
+  "summary": "직접 관련 기사 3건, 발행사 본문·최초시각 확인 표시 0건, 미확인 3건 구분. 검색 노출·원문 검증 제한은 검토 기록 참조",
   "editorial_audit": {
     "method": "automated-source-audit",
     "raw_result_count": 1760,
@@ -8812,6 +8547,54 @@
     "collection_warnings": [],
     "limitations": [
       "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
-    ]
+    ],
+    "manual_topic_review": {
+      "method": "manual-title-and-source-context-review",
+      "exclusions": [
+        {
+          "url": "https://view.asiae.co.kr/article/2026122212064099624",
+          "title": "1200억 사기단 잡고 신약 허가 125일 단축…민생 지킨 공무원 포상",
+          "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+          "original_verification_state": true
+        },
+        {
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450782",
+          "title": "공정위, 내년도 담합 조사 고삐…설탕·밀가루 이어 먹거리 감시 강화",
+          "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+          "original_verification_state": true
+        },
+        {
+          "url": "https://cp.news.search.daum.net/p/185907106",
+          "title": "9000여명 울린 다단계 사기 조직 소탕…올해의 ‘대한민국 공무원상’ 주인공은",
+          "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+          "original_verification_state": false
+        },
+        {
+          "url": "https://www.sisajournal.com/news/articleView.html?idxno=398364",
+          "title": "9к°ңмӣ” л„ҳкёҙ м„қмң мөңкі к°ҖкІ©м ңвҖҰм •л¶Җ, лӮҙл…„ лӢЁкі„м Ғ н•ҙм ң м¶”м§„ - мӢңмӮ¬м Җл„җ",
+          "reason": "제목 인코딩 손상 및 발행사 원문 재확인 실패",
+          "original_verification_state": false
+        },
+        {
+          "url": "https://www.gosiweek.com/article/1065582118192246",
+          "title": "9000여명 울린 다단계 사기 조직 소탕…올해의 ‘대한민국 공무원상’ 주인공은",
+          "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+          "original_verification_state": false
+        },
+        {
+          "url": "https://www.viva100.com/article/20261222500337",
+          "title": "다단계 사기범 검거부터 신약 허가 단축까지…공무원 66명 포상",
+          "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+          "original_verification_state": false
+        },
+        {
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516795",
+          "title": "공정위, 내년에도 먹거리 담합 정조준…불공정행위 엄단",
+          "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+          "original_verification_state": true
+        }
+      ],
+      "rule": "유가증권과 비석유 담합의 단순 동시 언급 제외; 다른 매체의 동일 사건 보도 보존; 원문 확인 표시는 기존 소스 검증 상태 보존"
+    }
   }
 }

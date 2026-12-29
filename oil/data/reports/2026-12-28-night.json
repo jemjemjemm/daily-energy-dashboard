@@ -27,13 +27,13 @@
   "total_in_period_unique_count": 3,
   "total_unknown_time_count": 0,
   "total_outside_period_count": 642,
-  "total_deduped_count": 1,
-  "total_ok_count": 1,
+  "total_deduped_count": 0,
+  "total_ok_count": 0,
   "total_review_count": 0,
-  "total_excluded_count": 2,
+  "total_excluded_count": 3,
   "grade_counts": {
     "A": 0,
-    "B": 1,
+    "B": 0,
     "C": 0
   },
   "portal_counts": {
@@ -5220,44 +5220,8 @@
       "verification_reason": "발행사 본문·최초시각 확인"
     }
   ],
-  "articles": [
-    {
-      "title": "[2026 증권가 10대 뉴스] 9000피의 환희와 추락…격동의 여의도 | 아주경제",
-      "url": "https://www.ajunews.com/view/20261228134146763",
-      "source": "아주경제",
-      "published_at": "2026-12-28T17:27:00+09:00",
-      "snippet": "국고채 담합 ·해킹에 신뢰 타격 아주경제=신동근·송윤서 기자 sdk6425@ajunews.com [사진=챗지피티 생성] 2026년... 시가총액이 유가 증권시장 전체의 절반을 넘어서는 현상도 나타났다. 그러나 하반기 들어 AI 거품론과 미국...",
-      "collected_at": "2026-12-29T11:29:29.998931+09:00",
-      "normalized_title": "[2026 증권가 10대 뉴스] 9000피의 환희와 추락…격동의 여의도 | 아주경제",
-      "source_normalized": "아주경제",
-      "duplicate_key": "아주경제::[2026 증권가 10대 뉴스] 9000피의 환희와 추락…격동의 여의도 | 아주경제",
-      "portals": [
-        "naver"
-      ],
-      "queries": [
-        "공정위 유가 담합",
-        "유가 담합",
-        "유가담합"
-      ],
-      "duplicate_count": 0,
-      "canonical_url": "https://www.ajunews.com/view/20261228134146763",
-      "published_at_basis": "original_article",
-      "time_evidence": "원문 최초 등록·입력 2026-12-28 17:27",
-      "verified": true,
-      "verification_reason": "발행사 본문·최초시각 확인",
-      "id": "cec70ff1e46dc898",
-      "grade": "B",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "유가",
-        "담합"
-      ],
-      "quality_status": "ok",
-      "status_label": "정상",
-      "status_reason": "유가담합 관련 맥락 확인"
-    }
-  ],
-  "summary": "수집 기사 1건, 발행사 본문·최초시각 확인 1건, 미확인 0건 구분",
+  "articles": [],
+  "summary": "직접 관련 기사 0건, 발행사 본문·최초시각 확인 표시 0건, 미확인 0건 구분. 검색 노출·원문 검증 제한은 검토 기록 참조",
   "editorial_audit": {
     "method": "automated-source-audit",
     "raw_result_count": 1707,
@@ -8496,6 +8460,18 @@
     ],
     "limitations": [
       "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
-    ]
+    ],
+    "manual_topic_review": {
+      "method": "manual-title-and-source-context-review",
+      "exclusions": [
+        {
+          "url": "https://www.ajunews.com/view/20261228134146763",
+          "title": "[2026 증권가 10대 뉴스] 9000피의 환희와 추락…격동의 여의도 | 아주경제",
+          "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+          "original_verification_state": true
+        }
+      ],
+      "rule": "유가증권과 비석유 담합의 단순 동시 언급 제외; 다른 매체의 동일 사건 보도 보존; 원문 확인 표시는 기존 소스 검증 상태 보존"
+    }
   }
 }

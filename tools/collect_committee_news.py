@@ -133,10 +133,14 @@ def collect(date, slot, output, *, search_only=False):
     def confirm(item):
         url = item['url']
         try:
+            if url.startswith('http://'):
+                url = 'https://' + url[len('http://'):]
             if urlsplit(url).hostname in PORTALS:
                 raise ValueError('Publisher original URL unresolved')
             response = requests.get(url, headers=HEADERS, timeout=20)
             response.raise_for_status()
+            if urlsplit(response.url).scheme != 'https':
+                raise ValueError('Publisher HTTPS original URL unavailable')
             if urlsplit(response.url).hostname in PORTALS:
                 raise ValueError('Redirected to portal')
             evidence = parse_article_html(response.content, response.url, item.get('source', ''))

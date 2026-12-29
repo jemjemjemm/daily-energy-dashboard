@@ -21,7 +21,7 @@ import os
 import re
 import subprocess
 import sys
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 # 2026년 한국 공휴일/휴무일 중 대시보드 평일 백필에서 제외할 날짜
@@ -64,6 +64,16 @@ def has_completed_news_slot(path: str | Path, slot: str) -> bool:
         return bool(news.get('articles') and news.get('summary') and news.get('report_slot') == slot)
     except (OSError, ValueError, TypeError, AttributeError):
         return False
+
+
+def closed_news_slots(date_text: str, requested_slot: str) -> list[str]:
+    """Range backfills must respect the same cutoffs as single-day runs."""
+    kst = timezone(timedelta(hours=9))
+    now = datetime.now(kst)
+    day = date.fromisoformat(date_text)
+    slots = ['morning', 'evening'] if requested_slot == 'both' else [requested_slot]
+    return [slot for slot in slots if now >= datetime.combine(
+        day, datetime.min.time(), kst) + timedelta(hours=8 if slot == 'morning' else 17)]
 
 
 def normalize_date_text(value: str, option_name: str) -> str:
@@ -354,7 +364,10 @@ def main() -> int:
         # 기사 후보 0건은 정상 상태가 아니므로 백필도 실패시켜 검수하게 한다.
         if not Path("scripts/fetch_news_candidates.py").exists() or not Path("scripts/apply_news_to_report.py").exists():
             raise RuntimeError("뉴스 후보 수집/반영 스크립트가 없습니다.")
-        slots = ['morning', 'evening'] if args.report_slot == 'both' else [args.report_slot]
+        slots = closed_news_slots(date_text, args.report_slot)
+        if not slots:
+            print(f"[SKIP] Reporting window has not closed: {date_text} {args.report_slot}")
+            continue
         for slot in slots:
             if has_completed_news_slot(report_path, slot):
                 print(f"[OK] Preserve existing Daily news: {date_text} {slot}")
@@ -401,7 +414,7 @@ def main() -> int:
         run([
             sys.executable,
             "scripts/generate_html_report.py",
-            "--report-slot", "evening" if args.report_slot == "both" else args.report_slot,
+            "--report-slot", slots[-1],
             "--date", date_text,
             "--report-dir", args.report_dir,
             "--out-dir", args.html_dir,

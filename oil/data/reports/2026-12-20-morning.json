@@ -27,14 +27,14 @@
   "total_in_period_unique_count": 1,
   "total_unknown_time_count": 0,
   "total_outside_period_count": 650,
-  "total_deduped_count": 1,
-  "total_ok_count": 1,
+  "total_deduped_count": 0,
+  "total_ok_count": 0,
   "total_review_count": 0,
-  "total_excluded_count": 0,
+  "total_excluded_count": 1,
   "grade_counts": {
     "A": 0,
     "B": 0,
-    "C": 1
+    "C": 0
   },
   "portal_counts": {
     "naver": 1700,
@@ -5257,46 +5257,8 @@
       "verification_reason": "발행사 본문·최초시각 확인"
     }
   ],
-  "articles": [
-    {
-      "title": "[직썰 2026 결산] 내수 부진 넘는 식품업계…‘디저트 유행·해외 확장’ 승부수",
-      "url": "https://www.ziksir.com/news/articleView.html?idxno=157547",
-      "source": "직썰",
-      "published_at": "2026-12-20T06:00:00+09:00",
-      "snippet": "공급망의 취약성을 드러냈고, 설탕·밀가루 등 주요 원재료 담합에 대한 대규모 제재가 이어졌다. 소비시장에서는 두바이 쫀득 쿠키와...수급 차질 우려가 국내 산업 전반으로 확산했다. 나프타는 석유화학 제품의 기초 원료로, 식품 포장재 생산에도 사용돼 식품...",
-      "collected_at": "2026-12-20T10:51:13.254939+09:00",
-      "normalized_title": "[직썰 2026 결산] 내수 부진 넘는 식품업계…‘디저트 유행·해외 확장’ 승부수",
-      "source_normalized": "직썰",
-      "duplicate_key": "직썰::[직썰 2026 결산] 내수 부진 넘는 식품업계…‘디저트 유행·해외 확장’ 승부수",
-      "portals": [
-        "naver",
-        "daum"
-      ],
-      "queries": [
-        "석유 담합",
-        "석유제품 담합"
-      ],
-      "duplicate_count": 1,
-      "canonical_url": "https://www.ziksir.com/news/articleView.html?idxno=157547",
-      "published_at_basis": "original_article",
-      "time_evidence": "원문 published_time 2026-12-20T06:00:00+09:00",
-      "verified": true,
-      "verification_reason": "발행사 본문·최초시각 확인",
-      "id": "c66a7ef95c95ac98",
-      "grade": "C",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "석유",
-        "나프타",
-        "담합",
-        "제재"
-      ],
-      "quality_status": "ok",
-      "status_label": "정상",
-      "status_reason": "유가담합 관련 맥락 확인"
-    }
-  ],
-  "summary": "수집 기사 1건, 발행사 본문·최초시각 확인 1건, 미확인 0건 구분",
+  "articles": [],
+  "summary": "직접 관련 기사 0건, 발행사 본문·최초시각 확인 표시 0건, 미확인 0건 구분. 검색 노출·원문 검증 제한은 검토 기록 참조",
   "editorial_audit": {
     "method": "automated-source-audit",
     "raw_result_count": 1708,
@@ -8555,6 +8517,18 @@
     "collection_warnings": [],
     "limitations": [
       "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
-    ]
+    ],
+    "manual_topic_review": {
+      "method": "manual-title-and-source-context-review",
+      "exclusions": [
+        {
+          "url": "https://www.ziksir.com/news/articleView.html?idxno=157547",
+          "title": "[직썰 2026 결산] 내수 부진 넘는 식품업계…‘디저트 유행·해외 확장’ 승부수",
+          "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+          "original_verification_state": true
+        }
+      ],
+      "rule": "유가증권과 비석유 담합의 단순 동시 언급 제외; 다른 매체의 동일 사건 보도 보존; 원문 확인 표시는 기존 소스 검증 상태 보존"
+    }
   }
 }

@@ -27,12 +27,12 @@
   "total_in_period_unique_count": 2,
   "total_unknown_time_count": 0,
   "total_outside_period_count": 644,
-  "total_deduped_count": 1,
+  "total_deduped_count": 0,
   "total_ok_count": 0,
-  "total_review_count": 1,
-  "total_excluded_count": 1,
+  "total_review_count": 0,
+  "total_excluded_count": 2,
   "grade_counts": {
-    "A": 1,
+    "A": 0,
     "B": 0,
     "C": 0
   },
@@ -5216,42 +5216,8 @@
       "verification_reason": "발행사 본문·최초시각 확인"
     }
   ],
-  "articles": [
-    {
-      "title": "1200억 다단계 사기 일망타진 경찰 ‘대한민국 공무원상’",
-      "url": "https://www.seoul.co.kr/news/society/2026/12/23/20261223023009?wlog_tag3=naver",
-      "source": "서울신문",
-      "published_at": "2026-12-22T22:54:00+09:00",
-      "snippet": "구성하고 석유 최고가격제와 매점매석 금지, 43개 특별관리 품목 일일 점검 체계를 운영한 공로로... 신약 허가 기간을 420일에서 295일로 약 30% 단축한 이근아 식품의약품안전처 사무관과 설탕·전분당 가격 담합 을...",
-      "collected_at": "2026-12-23T12:16:43.597728+09:00",
-      "normalized_title": "1200억 다단계 사기 일망타진 경찰 ‘대한민국 공무원상’",
-      "source_normalized": "서울신문",
-      "duplicate_key": "서울신문::1200억 다단계 사기 일망타진 경찰 ‘대한민국 공무원상’",
-      "portals": [
-        "naver"
-      ],
-      "queries": [
-        "석유 담합"
-      ],
-      "duplicate_count": 0,
-      "canonical_url": "https://www.seoul.co.kr/news/society/2026/12/23/20261223023009?wlog_tag3=naver",
-      "published_at_basis": "original_article",
-      "time_evidence": "원문 최초 등록·입력 2026-12-22 22:54",
-      "verified": false,
-      "verification_reason": "원문 본문 또는 최초시각 미확인",
-      "id": "ba42cd04f4505dde",
-      "grade": "A",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "석유",
-        "담합"
-      ],
-      "quality_status": "review",
-      "status_label": "원문 미확인",
-      "status_reason": "원문 본문 또는 최초시각 미확인"
-    }
-  ],
-  "summary": "수집 기사 1건, 발행사 본문·최초시각 확인 0건, 미확인 1건 구분",
+  "articles": [],
+  "summary": "직접 관련 기사 0건, 발행사 본문·최초시각 확인 표시 0건, 미확인 0건 구분. 검색 노출·원문 검증 제한은 검토 기록 참조",
   "editorial_audit": {
     "method": "automated-source-audit",
     "raw_result_count": 1720,
@@ -8485,6 +8451,18 @@
     "collection_warnings": [],
     "limitations": [
       "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
-    ]
+    ],
+    "manual_topic_review": {
+      "method": "manual-title-and-source-context-review",
+      "exclusions": [
+        {
+          "url": "https://www.seoul.co.kr/news/society/2026/12/23/20261223023009?wlog_tag3=naver",
+          "title": "1200억 다단계 사기 일망타진 경찰 ‘대한민국 공무원상’",
+          "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+          "original_verification_state": false
+        }
+      ],
+      "rule": "유가증권과 비석유 담합의 단순 동시 언급 제외; 다른 매체의 동일 사건 보도 보존; 원문 확인 표시는 기존 소스 검증 상태 보존"
+    }
   }
 }

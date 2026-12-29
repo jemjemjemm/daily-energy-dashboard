@@ -27,13 +27,13 @@
   "total_in_period_unique_count": 1,
   "total_unknown_time_count": 0,
   "total_outside_period_count": 643,
-  "total_deduped_count": 1,
-  "total_ok_count": 1,
+  "total_deduped_count": 0,
+  "total_ok_count": 0,
   "total_review_count": 0,
-  "total_excluded_count": 0,
+  "total_excluded_count": 1,
   "grade_counts": {
     "A": 0,
-    "B": 1,
+    "B": 0,
     "C": 0
   },
   "portal_counts": {
@@ -5218,47 +5218,8 @@
       "verification_reason": "발행사 본문·최초시각 확인"
     }
   ],
-  "articles": [
-    {
-      "title": "[2027 산업전망⑫] 내수 한계 넘는 K-푸드…해외 신공장 '날개' 달고 성장",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451585",
-      "source": "연합인포맥스",
-      "published_at": "2026-12-29T07:07:16+09:00",
-      "snippet": "만만치 않다. 중동 전쟁과 러시아·우크라이나 전쟁 장기화로 유가와 물류비의 불확실성이 이어지고 있는 탓이다. 올해 하반기 반등한...산업의 어깨가 무거워지고 있다. 올해 1~10월 공정거래위원회가 담합 행위에 부과한 과징금은 총 2조2천억원으로, 이 가운데...",
-      "collected_at": "2026-12-29T11:29:29.998718+09:00",
-      "normalized_title": "[2027 산업전망⑫] 내수 한계 넘는 K-푸드…해외 신공장 '날개' 달고 성장",
-      "source_normalized": "연합인포맥스",
-      "duplicate_key": "연합인포맥스::[2027 산업전망⑫] 내수 한계 넘는 k-푸드…해외 신공장 '날개' 달고 성장",
-      "portals": [
-        "naver",
-        "daum"
-      ],
-      "queries": [
-        "공정위 유가 담합",
-        "유가 담합",
-        "유가담합"
-      ],
-      "duplicate_count": 1,
-      "canonical_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451585",
-      "published_at_basis": "original_article",
-      "time_evidence": "원문 published_time 2026-12-29T07:07:16+09:00",
-      "verified": true,
-      "verification_reason": "발행사 본문·최초시각 확인",
-      "id": "351ace40180e31c1",
-      "grade": "B",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "유가",
-        "공정거래위원회",
-        "담합",
-        "과징금"
-      ],
-      "quality_status": "ok",
-      "status_label": "정상",
-      "status_reason": "유가담합 관련 맥락 확인"
-    }
-  ],
-  "summary": "수집 기사 1건, 발행사 본문·최초시각 확인 1건, 미확인 0건 구분",
+  "articles": [],
+  "summary": "직접 관련 기사 0건, 발행사 본문·최초시각 확인 표시 0건, 미확인 0건 구분. 검색 노출·원문 검증 제한은 검토 기록 참조",
   "editorial_audit": {
     "method": "automated-source-audit",
     "raw_result_count": 1707,
@@ -8492,6 +8453,18 @@
     ],
     "limitations": [
       "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
-    ]
+    ],
+    "manual_topic_review": {
+      "method": "manual-title-and-source-context-review",
+      "exclusions": [
+        {
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451585",
+          "title": "[2027 산업전망⑫] 내수 한계 넘는 K-푸드…해외 신공장 '날개' 달고 성장",
+          "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+          "original_verification_state": true
+        }
+      ],
+      "rule": "유가증권과 비석유 담합의 단순 동시 언급 제외; 다른 매체의 동일 사건 보도 보존; 원문 확인 표시는 기존 소스 검증 상태 보존"
+    }
   }
 }

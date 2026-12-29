@@ -27,14 +27,14 @@
   "total_in_period_unique_count": 1,
   "total_unknown_time_count": 0,
   "total_outside_period_count": 643,
-  "total_deduped_count": 1,
-  "total_ok_count": 1,
+  "total_deduped_count": 0,
+  "total_ok_count": 0,
   "total_review_count": 0,
-  "total_excluded_count": 0,
+  "total_excluded_count": 1,
   "grade_counts": {
     "A": 0,
     "B": 0,
-    "C": 1
+    "C": 0
   },
   "portal_counts": {
     "naver": 1700,
@@ -5361,45 +5361,8 @@
       "verification_reason": "발행사 본문·최초시각 확인"
     }
   ],
-  "articles": [
-    {
-      "title": "서울 자치구 금고 ‘단독입찰’ 반복…KB국민·신한·우리은행 ‘구역 나눠먹기’ 담합 의혹",
-      "url": "https://www.kgnews.co.kr/news/article.html?no=924494",
-      "source": "매체 미상",
-      "published_at": "2026-12-20T14:23:05+09:00",
-      "snippet": "반면, 공정거래위원회 는 담합 으로 보기 어렵다는 입장을 내놓으면서 과거 공정 위의 담합 사건 처리... 과거 정유사 담합 과징금 산정 등 주요 사건에서도 공정 위의 업무 처리 미흡이 지적돼 공정거래 위원장에게 징계처분...",
-      "collected_at": "2026-12-20T23:24:50.692144+09:00",
-      "normalized_title": "서울 자치구 금고 ‘단독입찰’ 반복…KB국민·신한·우리은행 ‘구역 나눠먹기’ 담합 의혹",
-      "source_normalized": "매체 미상",
-      "duplicate_key": "매체 미상::서울 자치구 금고 ‘단독입찰’ 반복…kb국민·신한·우리은행 ‘구역 나눠먹기’ 담합 의혹",
-      "portals": [
-        "naver"
-      ],
-      "queries": [
-        "공정거래위원회 정유사 담합",
-        "정유사 담합"
-      ],
-      "duplicate_count": 0,
-      "canonical_url": "https://www.kgnews.co.kr/news/article.html?no=924494",
-      "published_at_basis": "original_article",
-      "time_evidence": "원문 최초 등록·입력 2026.12.20 14:23:05",
-      "verified": true,
-      "verification_reason": "발행사 본문·최초시각 확인",
-      "id": "9cf9b49c3c59861d",
-      "grade": "C",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "정유사",
-        "공정거래위원회",
-        "담합",
-        "과징금"
-      ],
-      "quality_status": "ok",
-      "status_label": "정상",
-      "status_reason": "유가담합 관련 맥락 확인"
-    }
-  ],
-  "summary": "수집 기사 1건, 발행사 본문·최초시각 확인 1건, 미확인 0건 구분",
+  "articles": [],
+  "summary": "직접 관련 기사 0건, 발행사 본문·최초시각 확인 표시 0건, 미확인 0건 구분. 검색 노출·원문 검증 제한은 검토 기록 참조",
   "editorial_audit": {
     "method": "automated-source-audit",
     "raw_result_count": 1714,
@@ -8777,6 +8740,18 @@
     ],
     "limitations": [
       "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
-    ]
+    ],
+    "manual_topic_review": {
+      "method": "manual-title-and-source-context-review",
+      "exclusions": [
+        {
+          "url": "https://www.kgnews.co.kr/news/article.html?no=924494",
+          "title": "서울 자치구 금고 ‘단독입찰’ 반복…KB국민·신한·우리은행 ‘구역 나눠먹기’ 담합 의혹",
+          "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+          "original_verification_state": true
+        }
+      ],
+      "rule": "유가증권과 비석유 담합의 단순 동시 언급 제외; 다른 매체의 동일 사건 보도 보존; 원문 확인 표시는 기존 소스 검증 상태 보존"
+    }
   }
 }

@@ -27,14 +27,14 @@
   "total_in_period_unique_count": 3,
   "total_unknown_time_count": 0,
   "total_outside_period_count": 637,
-  "total_deduped_count": 2,
+  "total_deduped_count": 1,
   "total_ok_count": 1,
-  "total_review_count": 1,
-  "total_excluded_count": 1,
+  "total_review_count": 0,
+  "total_excluded_count": 2,
   "grade_counts": {
     "A": 0,
     "B": 0,
-    "C": 2
+    "C": 1
   },
   "portal_counts": {
     "naver": 1700,
@@ -5193,6 +5193,8 @@
       "source_normalized": "신아일보",
       "duplicate_key": "신아일보::[2026결산-⑦정유·석화] gs·에쓰오일 '고유가' 수혜…hd현대·롯데 사업재편 - 신아일보",
       "portals": [
+        "daum",
+        "google",
         "naver"
       ],
       "queries": [
@@ -5207,10 +5209,11 @@
         "정유 44조",
         "정유사 담합",
         "정유업계 담합",
+        "주유소 담합",
         "현대오일뱅크 담합",
         "휘발유 담합"
       ],
-      "duplicate_count": 3,
+      "duplicate_count": 4,
       "canonical_url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098831",
       "published_at_basis": "original_article",
       "time_evidence": "원문 published_time 2026-12-27T05:00:00+09:00",
@@ -5229,57 +5232,9 @@
       "quality_status": "ok",
       "status_label": "정상",
       "status_reason": "유가담합 관련 맥락 확인"
-    },
-    {
-      "title": "[2026결산-⑦정유·석화] GS·에쓰오일 '고유가' 수혜…HD현대·롯데 사업재편",
-      "url": "http://v.daum.net/v/20261227050003018",
-      "source": "신아일보",
-      "published_at": "2026-12-27T05:00:00+09:00",
-      "snippet": "오일뱅크(3조6585억원), 에쓰오일(3조6027억원), SK에너지(3조1402억원)가 뒤를 이었다. 고유가는 정부의 시장 개입으로도 이어졌다...보전금액을 총 1조674억원으로 확정했다. 정유업계는 가격 담합 의혹에도 휩싸였다. 지난 7월 검찰이 HD현대오일뱅크를 가격 담합...",
-      "collected_at": "2026-12-27T11:29:10.670902+09:00",
-      "normalized_title": "[2026결산-⑦정유·석화] GS·에쓰오일 '고유가' 수혜…HD현대·롯데 사업재편",
-      "source_normalized": "신아일보",
-      "duplicate_key": "신아일보::[2026결산-⑦정유·석화] gs·에쓰오일 '고유가' 수혜…hd현대·롯데 사업재편",
-      "portals": [
-        "daum",
-        "google"
-      ],
-      "queries": [
-        "SK에너지 담합",
-        "경유 담합",
-        "공정거래위원회 정유사 담합",
-        "공정위 유가 담합",
-        "석유 담합",
-        "석유제품 담합",
-        "유가 담합",
-        "유가담합",
-        "정유 44조",
-        "정유사 담합",
-        "정유업계 담합",
-        "주유소 담합",
-        "현대오일뱅크 담합",
-        "휘발유 담합"
-      ],
-      "duplicate_count": 0,
-      "canonical_url": "http://v.daum.net/v/20261227050003018",
-      "published_at_basis": "portal_article",
-      "time_evidence": "포털 본문 최초 입력 2026. 12. 27. 05:00",
-      "verified": false,
-      "verification_reason": "포털 본문·시각 확인, 발행사 원문 미확인",
-      "id": "858088d7311bcb96",
-      "grade": "C",
-      "published_at_status": "known",
-      "matched_keywords": [
-        "유가",
-        "정유업계",
-        "담합"
-      ],
-      "quality_status": "review",
-      "status_label": "원문 미확인",
-      "status_reason": "포털 본문·시각 확인, 발행사 원문 미확인"
     }
   ],
-  "summary": "수집 기사 2건, 발행사 본문·최초시각 확인 1건, 미확인 1건 구분",
+  "summary": "직접 관련 기사 1건, 발행사 본문·최초시각 확인 표시 1건, 미확인 0건 구분. 검색 노출·원문 검증 제한은 검토 기록 참조",
   "editorial_audit": {
     "method": "automated-source-audit",
     "raw_result_count": 1723,
@@ -8478,6 +8433,18 @@
     "collection_warnings": [],
     "limitations": [
       "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
-    ]
+    ],
+    "manual_topic_review": {
+      "method": "manual-title-and-source-context-review",
+      "exclusions": [
+        {
+          "url": "http://v.daum.net/v/20261227050003018",
+          "title": "[2026결산-⑦정유·석화] GS·에쓰오일 '고유가' 수혜…HD현대·롯데 사업재편",
+          "reason": "동일 정규화 매체·제목의 중복만 병합",
+          "merged_into": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098831"
+        }
+      ],
+      "rule": "유가증권과 비석유 담합의 단순 동시 언급 제외; 다른 매체의 동일 사건 보도 보존; 원문 확인 표시는 기존 소스 검증 상태 보존"
+    }
   }
 }

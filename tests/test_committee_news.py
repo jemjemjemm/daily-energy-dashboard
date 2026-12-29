@@ -124,7 +124,17 @@ class CommitteeNewsTest(unittest.TestCase):
                 review = json.loads(review_path.read_text(encoding='utf-8'))
                 self.assertTrue(review['search_log'])
                 self.assertEqual(report['committees'], select_articles(review['articles'], report['date'], report['slot'], committees=report_committees(report)))
-                self.assertTrue((ROOT / 'docs/reports' / f'{report["date"]}.html').exists())
+                daily = ROOT / 'docs/reports' / f'{report["date"]}.html'
+                if not daily.exists():
+                    from datetime import date
+                    from scripts.kr_holidays import is_business_day
+                    from tools.assemble_site import standalone_assembly_report
+                    self.assertFalse(is_business_day(date.fromisoformat(report['date'])))
+                    error = json.loads((ROOT / 'data/schedules' / f'{report["date"]}.error.json').read_text(encoding='utf-8'))
+                    self.assertFalse(error['success'])
+                    page = standalone_assembly_report(report['date'])
+                    self.assertIn('일정 원문 미확보', page)
+                    self.assertEqual(page.count('class="committee-news"'), 6)
 
     def test_report_validation_rejects_wrong_committee_or_time(self):
         report = dict(date='2026-09-18', slot='morning', status='published',

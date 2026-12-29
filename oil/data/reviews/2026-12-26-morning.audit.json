@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-26",
+  "slot": "morning",
+  "raw_result_count": 1714,
+  "before_count": 4,
+  "included_count": 2,
+  "exclusions": [
+    {
+      "url": "https://www.kukinews.com/article/view/kuk202612220145?mtm_campaign=naver",
+      "title": "조 단위 과징금에 고환율까지…생존 공식 바꾸는 식품업계 [2026 산업 결...",
+      "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+      "original_verification_state": false
+    },
+    {
+      "url": "http://v.daum.net/v/20261226060253313",
+      "title": "조 단위 과징금에 고환율까지…생존 공식 바꾸는 식품업계 [2026 산업 결산]",
+      "reason": "원유·정유 담합 사안과 직접 관련 없는 식품·금융·반도체 담합 또는 포상·시장 일반 기사. 유가증권·별도 유가 언급과 담합의 단순 공존을 직접 관련으로 취급하지 않음",
+      "original_verification_state": false
+    }
+  ],
+  "limitations": [
+    "공개 검색 노출 한계; verified=false 기사는 원문·최초시각 검증 완료를 의미하지 않음"
+  ],
+  "collection_warnings": [
+    {
+      "level": "warning",
+      "portal": "google",
+      "query": "주유소 담합",
+      "message": "google collection failed",
+      "user_message": "구글뉴스에서 '주유소 담합' 검색 결과를 읽지 못했습니다. 검색 서비스가 일시적으로 응답하지 않거나 화면 구조가 바뀌었을 수 있습니다.",
+      "technical_detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%A3%BC%EC%9C%A0%EC%86%8C+%EB%8B%B4%ED%95%A9+after%3A2026-12-25+before%3A2026-12-27&hl=ko&gl=KR&ceid=KR:ko",
+      "created_at": "2026-12-26T11:56:13.371392+09:00"
+    }
+  ]
+}
