@@ -1,0 +1,292 @@
+{
+  "schema_version": "2.6",
+  "date": "2026-12-21",
+  "report_slot": "morning",
+  "collected_at": "2026-12-29 11:21:57 KST",
+  "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS",
+  "queries": [
+    "국제유가 OR 유가 OR 원유 OR 브렌트유 OR WTI OR 두바이유",
+    "정유 OR 정유사 OR 석유제품 OR 주유소 OR 유류세 OR 휘발유 OR 경유",
+    "석유화학 OR 나프타 OR 에틸렌 OR 프로필렌 OR 화학제품",
+    "LNG OR 천연가스 OR 가스공사 OR 도시가스",
+    "최고가격제 OR 가격상한 OR 유류세 OR 석탄및석유제품",
+    "호르무즈 OR 원유 수급 OR 석유 공급망 OR OPEC",
+    "산업부 석유 OR 공정위 석유 OR 국회 유류세",
+    "생산자물가 석유제품 OR 소비자물가 유류세 OR 수입물가 원유",
+    "전력 LNG OR 에너지 국제유가 OR 물가 석유제품",
+    "경제 유가 OR 산업 에너지",
+    "정부 유류세 OR 전력 LNG",
+    "산업부 에너지 OR 기재부 물가 석유",
+    "국제유가",
+    "유가",
+    "원유",
+    "석유제품",
+    "정유",
+    "정유사",
+    "주유소",
+    "유류세",
+    "휘발유",
+    "경유",
+    "석유화학",
+    "나프타",
+    "LNG",
+    "천연가스",
+    "최고가격제",
+    "호르무즈",
+    "전력 LNG",
+    "에너지 국제유가",
+    "물가 석유제품",
+    "생산자물가 석유제품"
+  ],
+  "time_window": "2026-12-20 17:00~2026-12-21 08:00 KST",
+  "summary": "△석유 최고가격제·유류세 등 가격 안정 정책 △정유·석유화학 업계 실적·원가·제품 가격",
+  "topics": [
+    "석유 최고가격제·유류세 등 가격 안정 정책",
+    "정유·석유화학 업계 실적·원가·제품 가격"
+  ],
+  "articles": [
+    {
+      "title": "20일 서울 시내의 한 주유소 에서 운전자가 차에 기름을 넣고 있다. 한국석유공사에 따르면 12월 셋째 주 전국 휘발유 평균 판매가격은 전주 대비 L당 18.7원 내리며 31주 연속 하락했다. 뉴스1",
+      "press": "동아일보",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261221003220161",
+      "published_date": "2026-12-21",
+      "published_at_kst": "",
+      "snippet": "동아일보 2026.12.21 다음뉴스 휘발유 가격 31주 연속 하락 20일 서울 시내의 한 주유소 에서 운전자가 차에 기름을 넣고 있다. 한국석유공사에 따르면 12월 셋째 주 전국 휘발유 평균 판매가격은 전주 대비 L당 18.7원 내리며 31주 연속 하락했다. 뉴스1",
+      "score": 9,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 1,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 5,
+      "source_query": "주유소",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "폐플라스틱 태우는 대신 석유화학 원료로…자투리 원단도 규제 완화",
+      "press": "뉴스1",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261221060243390",
+      "published_date": "2026-12-21",
+      "published_at_kst": "",
+      "snippet": "뉴스1 2026.12.21 다음뉴스 폐플라스틱 태우는 대신 석유화학 원료로…자투리 원단도 규제 완화 석유화학제품 원료로 사용하려면 수분과 침전물, 회분, 카드뮴, 크로뮴, 납, 비소 등 6개 품질기준을 충족해야 한다. 그러나 정유사 등이 중요하게 관리하는 염소 등이 기준에 포함되지 않아 법적 요건을 충족해도 실제 사용이 어려운 경우가 있다. 폐플라스틱을...",
+      "score": 11,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 3,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 4,
+      "source_query": "정유사",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "주유소 기름값 31주 연속으로 하락",
+      "press": "조선일보",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261221003342195",
+      "published_date": "2026-12-21",
+      "published_at_kst": "",
+      "snippet": "조선일보 2026.12.21 다음뉴스 주유소 기름값 31주 연속으로 하락 연합뉴스 전국 주유소 기름값이 31주 연속 하락했다. 19일 한국석유공사 유가정보시스템 오피넷에 따르면, 12월 셋째 주(13~17일) 전국 주유소 휘발유 평균 판매 가격은 전주보다 L(리터)당 18.7원 내린 1833.5원이었다. 20일 서울 서초구 만남의광장 주유소 에서...",
+      "score": 9,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 1,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 4,
+      "source_query": "주유소",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "폐플라스틱 열분해유·폐섬유 규제 푼다…순환경제 샌드박스 참여기업 모집",
+      "press": "이데일리",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261221060335437",
+      "published_date": "2026-12-21",
+      "published_at_kst": "",
+      "snippet": "이데일리 2026.12.21 다음뉴스 폐플라스틱 열분해유·폐섬유 규제 푼다…순환경제 샌드박스 참여기업 모집 석유화학제품 원료로 쓰려면 수분·침전물, 회분, 카드뮴·크로뮴·납·비소 등 6개 법적 품질기준을 지켜야 한다. 하지만 정유사 등 수요처가 중점 관리하는 염소 등은 이 기준에 없어, 기준을 맞춰도 실제로는 쓰기 어려웠다. 이번 실증에는 열분해업계와 정제업체...",
+      "score": 10,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 1,
+        "press": 3,
+        "originality": 1,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 3,
+      "source_query": "정유사",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "정부, 폐플라스틱 고품질 재활용 실증 착수…규제특례 기업 모집",
+      "press": "전자신문",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261221060244393",
+      "published_date": "2026-12-21",
+      "published_at_kst": "",
+      "snippet": "전자신문 2026.12.21 다음뉴스 정부, 폐플라스틱 고품질 재활용 실증 착수…규제특례 기업 모집 현행 석유화학 원료용 열분해유의 법적 품질기준은 수분 및 침전물, 회분, 카드뮴, 크로뮴, 납, 비소 등 6개 항목으로 구성됐다. 정유사 등 수요처가 중점 관리하는 염소 등은 포함되지 않아 법적 품질기준을 충족하더라도 산업현장에서 활용하는 데 어려움이 있었다...",
+      "score": 9,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 1,
+        "press": 2,
+        "originality": 1,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 3,
+      "source_query": "정유사",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "李, 순방 마치고 귀국…한준호, 도착행사 불참",
+      "press": "동아일보",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261221073833778",
+      "published_date": "2026-12-21",
+      "published_at_kst": "",
+      "snippet": "동아일보 PICK 2026.12.21 다음뉴스 3 李, 순방 마치고 귀국…한준호, 도착행사 불참 안게 됐다. 트럼프 대통령은 무역 불균형을 거론하며 주한미군 철수 가능성까지 언급했다. 한미는 미국산 액화천연가스(LNG)와 원유 등 에너지 수입 확대를 비롯한 무역적자 해소 방안을 계속 협의하기로 했다. 정상외교를 마친 이 대통령 앞에는 국내 현안도 산적해...",
+      "score": 8,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 0,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 3,
+      "source_query": "원유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "李대통령, 순방 도착 행사에 한준호 불참…오늘 韓총리와 주례회동(종합)",
+      "press": "뉴스1",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261221072506566",
+      "published_date": "2026-12-21",
+      "published_at_kst": "",
+      "snippet": "뉴스1 PICK 2026.12.21 다음뉴스 70 2 李대통령, 순방 도착 행사에 한준호 불참…오늘 韓총리와 주례회동(종합) 안게 됐다. 트럼프 대통령은 무역 불균형을 거론하며 주한미군 철수 가능성까지 언급했다. 한미는 미국산 액화천연가스(LNG)와 원유 등 에너지 수입 확대를 비롯한 무역적자 해소 방안을 계속 협의하기로 했다. 연말 정상외교를 마친 이 대통령 앞에는 국내 현안도...",
+      "score": 8,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 0,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 3,
+      "source_query": "원유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "최고의 처방[내가 만난 명문장/이웅혁]",
+      "press": "동아일보",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261220230126178",
+      "published_date": "2026-12-21",
+      "published_at_kst": "",
+      "snippet": "동아일보 2026.12.20 다음뉴스 2 최고의 처방[내가 만난 명문장/이웅혁] 핵심 광물까지 동맹과 기술을 엮어 우리의 에너지 자립 생태계를 서둘러 구축해야 하는 이유다. 계속 연장되는 석유 최고가격제와 유류세 인하, 상한에 묶인 연료비 조정단가는 당장의 고통을 가리는 진통제에 불과하다. 이는 천문학적 공기업 부채와 송배전망 투자...",
+      "score": 11,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 1,
+        "press": 3,
+        "originality": 2,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 2,
+      "source_query": "유류세",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "폐플라스틱·폐섬유 재활용에 최대 1억2000만원 지원",
+      "press": "데일리안",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261221060205295",
+      "published_date": "2026-12-21",
+      "published_at_kst": "",
+      "snippet": "데일리안 2026.12.21 다음뉴스 폐플라스틱·폐섬유 재활용에 최대 1억2000만원 지원 화학제품 원료로 사용하려면 수분 및 침전물, 회분, 카드뮴, 크로뮴, 납, 비소 등 6개 항목의 품질기준을 충족해야 한다. 다만 정유사 등 수요처가 중점적으로 관리하는 염소가 법적 품질기준에 포함되지 않아 실제 사용에 어려움이 있었다. 기후부는 열분해·정제...",
+      "score": 7,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 0,
+        "press": 2,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 2,
+      "source_query": "정유사",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "[글로벌 마켓시황] 미국 3분기 경제성장률 확정치…11월 개인소비지출 가격지수 공개",
+      "press": "SBS",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261221074207846",
+      "published_date": "2026-12-21",
+      "published_at_kst": "",
+      "snippet": "SBS 2026.12.21 다음뉴스 동영상 [글로벌 마켓시황] 미국 3분기 경제성장률 확정치…11월 개인소비지출 가격지수 공개 미국 금리 10년 선물은 4.979%를 나타냈습니다. 원자재 선물시장도 살펴보겠습니다. 중동 해역에서 유조선 피격 사건이 잇따르면서 원유 공급 차질에 대한 우려가 다시 커지고 있습니다. 원유 선물은 배럴당 81달러선에서 거래됐습니다. 마지막으로 미 주식선물 주요...",
+      "score": 7,
+      "score_breakdown": {
+        "keyword": 4,
+        "title_importance": 1,
+        "press": 2,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 1,
+      "source_query": "원유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "AI 해킹 공포에… ‘인터넷 끊긴 일상’ 연습하는 지구촌",
+      "press": "조선일보",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261221003333191",
+      "published_date": "2026-12-21",
+      "published_at_kst": "",
+      "snippet": "조선일보 2026.12.21 다음뉴스 2 AI 해킹 공포에… ‘인터넷 끊긴 일상’ 연습하는 지구촌 홍수 등 자연재해에 대비해 온 뉴질랜드 국가비상관리청은 지난 14일 처음으로 ‘사이버 위협 대국민 지침’을 내놨다. 대중교통· 주유소 ·발권 시스템 등이 멈췄을 때 귀가하거나 아이를 데려올 방법을 미리 마련하고, 주거래 은행 마비에 대비해 다른 은행 계좌도...",
+      "score": 5,
+      "score_breakdown": {
+        "keyword": 2,
+        "title_importance": 0,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 1,
+      "source_query": "주유소",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "후티, 사우디 LPG 시설 드론 공격⋯홍해 긴장 고조",
+      "press": "이투데이",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261221063503865",
+      "published_date": "2026-12-21",
+      "published_at_kst": "",
+      "snippet": "이투데이 PICK 2026.12.21 다음뉴스 후티, 사우디 LPG 시설 드론 공격⋯홍해 긴장 고조 지난 9월 예멘 홍해 연안의 전략적 요충지를 장악하고 바브엘만데브 해협 방면으로 진격하면서 격화했다. 후티는 최근 사우디의 정유 시설과 발전소, 항만 등을 겨냥한 공격을 확대하고 있다. 예멘 내 사우디 공습 피해도 이어지는 가운데 후티 측은 사우디의 공습...",
+      "score": 5,
+      "score_breakdown": {
+        "keyword": 3,
+        "title_importance": 0,
+        "press": 2,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 1,
+      "source_query": "정유",
+      "collector": "daum_news_search"
+    }
+  ],
+  "errors": [],
+  "success": true,
+  "used_tier": "naver_html+daum_html"
+}

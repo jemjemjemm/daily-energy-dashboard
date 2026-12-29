@@ -1,0 +1,292 @@
+{
+  "schema_version": "2.6",
+  "date": "2026-12-22",
+  "report_slot": "morning",
+  "collected_at": "2026-12-29 11:24:22 KST",
+  "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS",
+  "queries": [
+    "국제유가 OR 유가 OR 원유 OR 브렌트유 OR WTI OR 두바이유",
+    "정유 OR 정유사 OR 석유제품 OR 주유소 OR 유류세 OR 휘발유 OR 경유",
+    "석유화학 OR 나프타 OR 에틸렌 OR 프로필렌 OR 화학제품",
+    "LNG OR 천연가스 OR 가스공사 OR 도시가스",
+    "최고가격제 OR 가격상한 OR 유류세 OR 석탄및석유제품",
+    "호르무즈 OR 원유 수급 OR 석유 공급망 OR OPEC",
+    "산업부 석유 OR 공정위 석유 OR 국회 유류세",
+    "생산자물가 석유제품 OR 소비자물가 유류세 OR 수입물가 원유",
+    "전력 LNG OR 에너지 국제유가 OR 물가 석유제품",
+    "경제 유가 OR 산업 에너지",
+    "정부 유류세 OR 전력 LNG",
+    "산업부 에너지 OR 기재부 물가 석유",
+    "국제유가",
+    "유가",
+    "원유",
+    "석유제품",
+    "정유",
+    "정유사",
+    "주유소",
+    "유류세",
+    "휘발유",
+    "경유",
+    "석유화학",
+    "나프타",
+    "LNG",
+    "천연가스",
+    "최고가격제",
+    "호르무즈",
+    "전력 LNG",
+    "에너지 국제유가",
+    "물가 석유제품",
+    "생산자물가 석유제품"
+  ],
+  "time_window": "2026-12-21 17:00~2026-12-22 08:00 KST",
+  "summary": "△중동 정세와 원유·LNG 수급 리스크 △정유·석유화학 업계 실적·원가·제품 가격",
+  "topics": [
+    "중동 정세와 원유·LNG 수급 리스크",
+    "정유·석유화학 업계 실적·원가·제품 가격"
+  ],
+  "articles": [
+    {
+      "title": "국제유가 1% 가까이 상승…중동 유조선·정유시설 공격에 공급 불안 - 뉴스1",
+      "press": "뉴스1",
+      "press_grade": "A",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00SHlXX0ZMUXRaTl8wTUF4YzRSUU5od1hxSWw4YkgyemF4RlE5Zk1NazN1UHpLUXNGRmF0NGd1enZlM3VCdkM5MDB5YjFWV1h6NzlmekEwZXRmYXZKbEt0cGdJb1JKblU?oc=5",
+      "published_date": "2026-12-22",
+      "published_at_kst": "2026-12-22 05:30",
+      "snippet": "국제유가 1% 가까이 상승…중동 유조선·정유시설 공격에 공급 불안 뉴스1",
+      "score": 12,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 4,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 5,
+      "source_query": "국제유가 OR 유가 OR 원유 OR 브렌트유 OR WTI OR 두바이유",
+      "collector": "google_news_rss"
+    },
+    {
+      "title": "뉴욕증시, 기술주 반등에 나흘 연속 상승···국제유가도 소폭 올라 - 경향신문",
+      "press": "경향신문",
+      "press_grade": "A",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5raXlHRkl1RWpxeXM1MGkwcDQ2NVJDSzRLUmJVUnliWmxSdnVSelYxblBzX19tb1F1WjlaSmhvRDBPS2tkWkFsdk1YR0JXak04SHlJX1ljc2pFZ9IBX0FVX3lxTE1TTlZySWdSLWdLZi10aDZSM3pOQUsxOXY2OS04MFJjVW9iaXhmS1lJWjZmSUJCMDhUZVF6YlB2TjRFd01tVzJ0SWtrenYwQzY5N0k1enB3UXdBaWlXbFNr?oc=5",
+      "published_date": "2026-12-22",
+      "published_at_kst": "2026-12-22 07:09",
+      "snippet": "뉴욕증시, 기술주 반등에 나흘 연속 상승···국제유가도 소폭 올라 경향신문",
+      "score": 11,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 3,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 4,
+      "source_query": "국제유가 OR 유가 OR 원유 OR 브렌트유 OR WTI OR 두바이유",
+      "collector": "google_news_rss"
+    },
+    {
+      "title": "[국제유가] 한산한 거래 속 소폭 상승 마감 - 파이낸셜뉴스",
+      "press": "파이낸셜뉴스",
+      "press_grade": "A",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tVHdLNVR3cXUwemg1eTBVbVdTeXlSOEtGS3JyOERzNjBQRlpRWEhFZndiYUFQdEhRUlNJUmpxMTN3c21CYkRqLUtRcE9ZdVBqUzlHMHNEa0Q3dw?oc=5",
+      "published_date": "2026-12-22",
+      "published_at_kst": "2026-12-22 06:34",
+      "snippet": "[국제유가] 한산한 거래 속 소폭 상승 마감 파이낸셜뉴스",
+      "score": 11,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 3,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 4,
+      "source_query": "국제유가 OR 유가 OR 원유 OR 브렌트유 OR WTI OR 두바이유",
+      "collector": "google_news_rss"
+    },
+    {
+      "title": "골칫덩이 천연가스·폐수까지 탐낸다… AI가 바꾼 美 산업지도 - 조선일보",
+      "press": "조선일보",
+      "press_grade": "A",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT19VbDEtMlFRWHh2aUlqcmc5YW8tZlF1SklQRDFxbFdiUXdxTVVrMURCZXNKYl9XclU1MEZ6amhZVTNWNDg0OGtNLWQ4aUExd1R3emVyNTliTU9rU2NYNENWbVA3UUxiYWJZQzVYMXA3NEkyOG11XzlOYUllX0FEX2JmZ2xwSkZy?oc=5",
+      "published_date": "2026-12-22",
+      "published_at_kst": "2026-12-22 06:05",
+      "snippet": "골칫덩이 천연가스·폐수까지 탐낸다… AI가 바꾼 美 산업지도 조선일보",
+      "score": 8,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 0,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 4,
+      "source_query": "LNG OR 천연가스 OR 가스공사 OR 도시가스",
+      "collector": "google_news_rss"
+    },
+    {
+      "title": "[기고]AI 시대, 산업경쟁력 확보 위한 천연가스의 역할 - 경향신문",
+      "press": "경향신문",
+      "press_grade": "A",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pbGNzd0VtWDB2YXItZTVGRGdYUXBYVDc0NGtaeVhzd1hENzhMZkRidTZLN1BaZ0RoU0NoaVZNWnlCSHBfNHBaZzdrNHpjUU1tVXdUNWR2dFVBZ9IBX0FVX3lxTFB2WkEwbktJQl9wc2xiZERJWFN3ZkpUaTVnckE0LXVFT19WTVl0dGlyOWQyMVVEUmQzOFFTQ2NQbGpBVU5KOWM5U085cExodjRiS2JOeUh3bU5yTXVGa0VZ?oc=5",
+      "published_date": "2026-12-21",
+      "published_at_kst": "2026-12-21 20:04",
+      "snippet": "[기고]AI 시대, 산업경쟁력 확보 위한 천연가스의 역할 경향신문",
+      "score": 8,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 0,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 4,
+      "source_query": "LNG OR 천연가스 OR 가스공사 OR 도시가스",
+      "collector": "google_news_rss"
+    },
+    {
+      "title": "성남시, 경기도 '공중화장실 관리 시군 평가' 최우수 기관 선정",
+      "press": "매일일보",
+      "press_grade": "B",
+      "url": "https://cp.news.search.daum.net/p/185889662",
+      "published_date": "2026-12-22",
+      "published_at_kst": "",
+      "snippet": "매일일보 2026.12.22 성남시, 경기도 '공중화장실 관리 시군 평가' 최우수 기관 선정 비상벨과 불법 촬영 탐지 시스템을 결합한 제품으로, 성남시 식물원과 성남시의료원 등에 있는 공중화장실 36곳에 설치했다. 주유소 ·충전소·상업시설 등 민간 시설의 화장실은 시민에게 개방하도록 유도하고 개방화장실로 지정해 관리하고 있다. 올해 민간 개방...",
+      "score": 4,
+      "score_breakdown": {
+        "keyword": 2,
+        "title_importance": 0,
+        "press": 2,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 1,
+      "source_query": "주유소",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "[글로벌 마켓시황] 3대 지수 4거래일 연속 상승…빅테크 강세 힘입어",
+      "press": "SBS",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261222074510821",
+      "published_date": "2026-12-22",
+      "published_at_kst": "",
+      "snippet": "SBS 2026.12.22 다음뉴스 동영상 [글로벌 마켓시황] 3대 지수 4거래일 연속 상승…빅테크 강세 힘입어 10년 선물은 5.005%에서 움직였습니다. 원자재 선물 시장도 살펴보겠습니다. 중동 지역의 유조선과 에너지 시설에 대한 공격으로 원유 공급 차질 우려가 높아졌습니다. 다만 내년도 공급 과잉 전망이 유가의 상승폭을 제한했습니다. 원유 선물은 배럴당 81달러 선...",
+      "score": 10,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 1,
+        "press": 2,
+        "originality": 2,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 1,
+      "source_query": "원유",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "[마켓무버]뉴욕증시, 산타랠리 기대에 나흘째 상승…대중 수출 규제에 반도체 장비주 급락",
+      "press": "이데일리",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261222074430807",
+      "published_date": "2026-12-22",
+      "published_at_kst": "",
+      "snippet": "이데일리 2026.12.22 다음뉴스 [마켓무버]뉴욕증시, 산타랠리 기대에 나흘째 상승…대중 수출 규제에 반도체 장비주 급락 했다. 예멘 후티 반군의 사우디아라비아 항만 공격과 미군의 이라크 내 친이란 세력 공습 소식에 중동 지역 긴장이 고조되면서 국제 유가 도 상승 압력을 받았다. 시장은 오는 23일 발표되는 미국의 11월 개인소비지출(PCE) 물가지수와 3분기 국내총생산(GDP) 확정치에...",
+      "score": 10,
+      "score_breakdown": {
+        "keyword": 4,
+        "title_importance": 2,
+        "press": 3,
+        "originality": 1,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 0,
+      "source_query": "국제유가",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "11월 생산자물가 0.4%↓…넉 달 만에 하락 전환 - 이데일리",
+      "press": "이데일리",
+      "press_grade": "A",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQalFiMk1yU3k4am11SVhFczhjRkZISDZTdjhZSFF5eEY1Yzl1R0wxbDdfY3hVU1hDdTBFeERSMGZCUlNQVEJfNE5Db1ZDT1czcDRtN0pjNVg2b3RpMU1LZEk1TEJUaDFBX1BySEZhYVppM1haWTZCU0pKTF9SOEhUbg?oc=5",
+      "published_date": "2026-12-22",
+      "published_at_kst": "2026-12-22 06:00",
+      "snippet": "11월 생산자물가 0.4%↓…넉 달 만에 하락 전환 이데일리",
+      "score": 8,
+      "score_breakdown": {
+        "keyword": 3,
+        "title_importance": 2,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 0,
+      "source_query": "석유화학 OR 나프타 OR 에틸렌 OR 프로필렌 OR 화학제품",
+      "collector": "google_news_rss"
+    },
+    {
+      "title": "농축산물·공산품 가격 하락에 생산자물가 4개월 만에 내려",
+      "press": "매일경제",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261222072400514",
+      "published_date": "2026-12-22",
+      "published_at_kst": "",
+      "snippet": "매일경제 2026.12.22 다음뉴스 농축산물·공산품 가격 하락에 생산자물가 4개월 만에 내려 가격을 반영한 총산출물가지수도 전월 대비 0.4% 하락했다. 다만 전년 동월 대비로는 12.1% 올랐다. 공산품은 석탄· 석유 제품 과 1차 금속 제품 을 중심으로 0.4% 내렸다. 생산자물가는 통상 1~3개월의 시차를 두고 소비자물가에 반영된다. 이흥후 한은 물가통계팀장은...",
+      "score": 9,
+      "score_breakdown": {
+        "keyword": 5,
+        "title_importance": 1,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": 0,
+      "source_query": "석유제품",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "국제 금값, 美 금리인상 전망에 하락⋯금 선물 1.14%↓",
+      "press": "이투데이",
+      "press_grade": "B",
+      "url": "https://v.daum.net/v/20261222075203928",
+      "published_date": "2026-12-22",
+      "published_at_kst": "",
+      "snippet": "이투데이 2026.12.22 다음뉴스 국제 금값, 美 금리인상 전망에 하락⋯금 선물 1.14%↓ 것이 금값 하락의 주요 배경으로 꼽힌다. 파와드 라자크자다 포렉스닷컴 시장 애널리스트는 “올해 큰 타격을 입은 금은 내년 국제 유가 하락과 달러 약세, 중앙은행의 꾸준한 매입에 힘입어 반등 기반을 마련할 수 있다”면서도 “연준의 추가 긴축 가능성을 고려...",
+      "score": 8,
+      "score_breakdown": {
+        "keyword": 2,
+        "title_importance": 2,
+        "press": 2,
+        "originality": 2,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": -1,
+      "source_query": "국제유가",
+      "collector": "daum_news_search"
+    },
+    {
+      "title": "[오늘의 증시]美 기술주 강세에도 반도체는 '주춤'…코스피, 급등 하루 만에 숨고르기?",
+      "press": "뉴시스",
+      "press_grade": "A",
+      "url": "https://v.daum.net/v/20261222074606839",
+      "published_date": "2026-12-22",
+      "published_at_kst": "",
+      "snippet": "뉴시스 2026.12.22 다음뉴스 [오늘의 증시]美 기술주 강세에도 반도체는 '주춤'…코스피, 급등 하루 만에 숨고르기? 폭으로 상승했다. 한국거래소에 따르면 지난 21일 코스피는 전 거래일 대비 139.86포인트(2.72%) 오른 5290.34에 거래를 마쳤다. 유가 증권시장에서 기관이 1조2982억원어치를 순매수하며 지수 상승을 견인했다. 반면 개인과 외국인은 각각 9057억원, 4165억원어치를...",
+      "score": 7,
+      "score_breakdown": {
+        "keyword": 2,
+        "title_importance": 2,
+        "press": 3,
+        "originality": 0,
+        "duplicate_or_low_quality": 0
+      },
+      "industry_relevance": -1,
+      "source_query": "유가",
+      "collector": "daum_news_search"
+    }
+  ],
+  "errors": [],
+  "success": true,
+  "used_tier": "naver_html+daum_html+google_tier1"
+}

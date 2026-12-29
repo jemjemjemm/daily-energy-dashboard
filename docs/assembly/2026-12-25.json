@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0",
+  "source": "열린국회정보",
+  "api": "ALLSCHEDULE",
+  "date": "2026-12-25",
+  "monthCache": "months/2026-12.json",
+  "collectedAt": "2026-12-29T11:15:40+09:00",
+  "count": 1,
+  "apiTotalCount": 1,
+  "fields": [
+    "SCH_KIND",
+    "SCH_CN",
+    "SCH_DT",
+    "SCH_TM",
+    "CONF_DIV",
+    "CMIT_NM",
+    "CONF_SESS",
+    "CONF_DGR",
+    "EV_INST_NM",
+    "EV_PLC"
+  ],
+  "items": [
+    {
+      "SCH_KIND": "기자회견",
+      "SCH_CN": "노종면 의원 기자회견",
+      "SCH_DT": "2026-12-25",
+      "SCH_TM": "14:00",
+      "CONF_DIV": null,
+      "CMIT_NM": null,
+      "CONF_SESS": null,
+      "CONF_DGR": null,
+      "EV_INST_NM": "노종면 의원(더불어민주당)",
+      "EV_PLC": null
+    }
+  ]
+}
