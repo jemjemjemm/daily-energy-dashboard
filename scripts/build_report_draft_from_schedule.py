@@ -39,6 +39,10 @@ import re
 from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
+try:
+    from scripts.reviewed_schedule_source import is_reviewed_wire
+except ImportError:
+    from reviewed_schedule_source import is_reviewed_wire
 
 
 class DraftBuildError(RuntimeError):
@@ -1003,6 +1007,10 @@ def parse_modern_korean_schedule_entries(body: str, max_items: int) -> List[Dict
 
 
 def schedule_items_from_json_or_body(schedule_data: Dict[str, Any], max_items: int) -> List[Dict[str, str]]:
+    if schedule_data.get('source_kind') == 'reviewed-newsis-holiday':
+        if not is_reviewed_wire(schedule_data):
+            raise ValueError('Invalid reviewed holiday source')
+        return list(schedule_data.get('items', []))[:max_items]
     # 세이프타임즈 items는 text만 저장되는 경우가 많아 직전 기관 헤더(▲ 산업부 등)가 사라진다.
     # 따라서 원문 body를 우선 파싱해 기관 문맥을 살리고, body 파싱이 실패할 때만 items를 fallback으로 사용한다.
     parsed = parse_modern_korean_schedule_entries(source_body(schedule_data), max_items=max_items * 60)
@@ -1030,6 +1038,10 @@ def schedule_candidate_count(schedule_data: Dict[str, Any], max_items: int) -> i
     A zero final schedule count can mean either "no report-relevant schedule" or
     "source/parse failed"; this count keeps those cases separate.
     """
+    if schedule_data.get('source_kind') == 'reviewed-newsis-holiday':
+        if not is_reviewed_wire(schedule_data):
+            raise ValueError('Invalid reviewed holiday source')
+        return len(schedule_data['source_review']['schedule_facts'])
     parsed = parse_modern_korean_schedule_entries(source_body(schedule_data), max_items=max_items * 60)
     if parsed:
         return len(parsed)

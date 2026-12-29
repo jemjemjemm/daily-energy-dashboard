@@ -18,6 +18,10 @@ from collections import OrderedDict
 from datetime import datetime
 from pathlib import Path
 from typing import Any
+try:
+    from scripts.reviewed_schedule_source import is_reviewed_wire
+except ImportError:
+    from reviewed_schedule_source import is_reviewed_wire
 
 
 PARTY_NAMES = ["더불어민주당", "국민의힘", "조국혁신당", "개혁신당"]
@@ -398,6 +402,17 @@ def card(num: int, title: str, body: str) -> str:
 
 def render_html(schedule_data: dict[str, Any], date_text: str) -> str:
     core, parties, ministers, fields = parse_schedule(schedule_data)
+    reviewed_content = ''
+    if schedule_data.get('source_kind') == 'reviewed-newsis-holiday':
+        if not is_reviewed_wire(schedule_data):
+            raise ValueError('Invalid reviewed holiday schedule source')
+        review = schedule_data['source_review']
+        rows = ''.join('<div class="event"><div class="event-body"><div class="event-title">'
+                       + esc(f['actor']) + ': ' + esc(f['fact']) + '</div><div class="loc">'
+                       + esc(f['relevance_reason']) + '</div></div></div>' for f in review['schedule_facts'])
+        reviewed_content = card(1, '통신사 공개 일정 검토', '<p>' + esc(review['limitation'])
+                                + '</p><a href="' + esc(schedule_data['url'])
+                                + '" target="_blank" rel="noopener">뉴시스 일정 원문</a>' + rows)
     fallback_url = f"../reports/{date_text}.html"
     return f"""<!doctype html>
 <html lang="ko">
@@ -415,10 +430,7 @@ def render_html(schedule_data: dict[str, Any], date_text: str) -> str:
       <div class="hero-date">{esc(display_date(date_text))}</div>
     </header>
     <div class="back-row"><button type="button" class="back-btn">← 뒤로가기</button></div>
-    {card(1, "핵심 인사 일정", render_core(core))}
-    {card(2, "정당 주요 일정", render_parties(parties))}
-    {card(3, "장·차관 주요 일정", render_ministers(ministers))}
-    {card(4, "부처·분야별 주요 일정", render_fields(fields))}
+    {reviewed_content or (card(1, "핵심 인사 일정", render_core(core)) + card(2, "정당 주요 일정", render_parties(parties)) + card(3, "장·차관 주요 일정", render_ministers(ministers)) + card(4, "부처·분야별 주요 일정", render_fields(fields)))}
     <div class="back-row"><button type="button" class="back-btn">← 뒤로가기</button></div>
     <div class="footer-space"></div>
   </main>

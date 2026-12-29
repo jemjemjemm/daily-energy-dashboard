@@ -7,6 +7,10 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
+try:
+    from scripts.reviewed_schedule_source import review_errors
+except ImportError:
+    from reviewed_schedule_source import review_errors
 
 try:
     from scripts.build_report_draft_from_schedule import (
@@ -30,6 +34,8 @@ OBVIOUS_BUSINESS_KEYWORDS = (
 
 
 def validate_payload(data: dict, expected_date: str, max_items: int = 12) -> list[str]:
+    if data.get('source_kind') == 'reviewed-newsis-holiday':
+        return review_errors(data, expected_date)
     errors: list[str] = []
     body = source_body(data).strip()
     url = source_url(data).strip()

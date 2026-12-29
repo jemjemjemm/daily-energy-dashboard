@@ -565,6 +565,7 @@ jobs:
           git add data/news/ || true
           git add data/committee-news/ docs/assembly-content/ oil/data/ oil/reports/
           git add data/run_status/ || true
+          git add data/publication/ || true
           git add docs/index.html || true
           git add docs/assembly/ docs/assembly-schedule-index.json docs/assets/ || true
           git add docs/reports/ || true

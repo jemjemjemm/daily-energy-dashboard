@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:35:45.643653+09:00",
+  "generated_at": "2026-12-29T13:58:33.650090+09:00",
   "slots": [
     {
       "date": "2026-12-18",
@@ -63,34 +63,120 @@
     {
       "date": "2026-12-19",
       "slot": "morning",
-      "status": "daily-source-unavailable",
-      "committee_source_published": true,
-      "reason": "Daily HTML missing/wrong date: 2026-12-19",
-      "assembly_view": "independent-date-index"
+      "status": "complete",
+      "bundle": {
+        "date": "2026-12-19",
+        "slot": "morning",
+        "daily": true,
+        "committees": {
+          "industry": 0,
+          "climate_labor": 0,
+          "finance": 0
+        },
+        "oil": [
+          {
+            "date": "2026-12-19",
+            "slot": "morning",
+            "articles": 0
+          },
+          {
+            "date": "2026-12-18",
+            "slot": "night",
+            "articles": 0
+          }
+        ],
+        "monitoring": 27
+      },
+      "price_dates": {
+        "crude": "12/18",
+        "products": "12/18"
+      }
     },
     {
       "date": "2026-12-19",
       "slot": "evening",
-      "status": "daily-source-unavailable",
-      "committee_source_published": true,
-      "reason": "Daily HTML missing/wrong date: 2026-12-19",
-      "assembly_view": "independent-date-index"
+      "status": "complete",
+      "bundle": {
+        "date": "2026-12-19",
+        "slot": "evening",
+        "daily": true,
+        "committees": {
+          "industry": 0,
+          "climate_labor": 1,
+          "finance": 1
+        },
+        "oil": [
+          {
+            "date": "2026-12-19",
+            "slot": "evening",
+            "articles": 0
+          }
+        ],
+        "monitoring": 27
+      },
+      "price_dates": {
+        "crude": "12/18",
+        "products": "12/18"
+      }
     },
     {
       "date": "2026-12-20",
       "slot": "morning",
-      "status": "daily-source-unavailable",
-      "committee_source_published": true,
-      "reason": "Daily HTML missing/wrong date: 2026-12-20",
-      "assembly_view": "independent-date-index"
+      "status": "complete",
+      "bundle": {
+        "date": "2026-12-20",
+        "slot": "morning",
+        "daily": true,
+        "committees": {
+          "industry": 1,
+          "climate_labor": 0,
+          "finance": 0
+        },
+        "oil": [
+          {
+            "date": "2026-12-20",
+            "slot": "morning",
+            "articles": 0
+          },
+          {
+            "date": "2026-12-19",
+            "slot": "night",
+            "articles": 0
+          }
+        ],
+        "monitoring": 27
+      },
+      "price_dates": {
+        "crude": "12/18",
+        "products": "12/18"
+      }
     },
     {
       "date": "2026-12-20",
       "slot": "evening",
-      "status": "daily-source-unavailable",
-      "committee_source_published": true,
-      "reason": "Daily HTML missing/wrong date: 2026-12-20",
-      "assembly_view": "independent-date-index"
+      "status": "complete",
+      "bundle": {
+        "date": "2026-12-20",
+        "slot": "evening",
+        "daily": true,
+        "committees": {
+          "industry": 0,
+          "climate_labor": 1,
+          "finance": 1
+        },
+        "oil": [
+          {
+            "date": "2026-12-20",
+            "slot": "evening",
+            "articles": 0
+          }
+        ],
+        "monitoring": 27
+      },
+      "price_dates": {
+        "crude": "12/18",
+        "products": "12/18"
+      }
     },
     {
       "date": "2026-12-21",
@@ -331,50 +417,179 @@
     {
       "date": "2026-12-25",
       "slot": "morning",
-      "status": "daily-source-unavailable",
-      "committee_source_published": true,
-      "reason": "Daily HTML missing/wrong date: 2026-12-25",
-      "assembly_view": "independent-date-index"
+      "status": "complete",
+      "bundle": {
+        "date": "2026-12-25",
+        "slot": "morning",
+        "daily": true,
+        "committees": {
+          "industry": 1,
+          "climate_labor": 2,
+          "finance": 0
+        },
+        "oil": [
+          {
+            "date": "2026-12-25",
+            "slot": "morning",
+            "articles": 0
+          },
+          {
+            "date": "2026-12-24",
+            "slot": "night",
+            "articles": 0
+          }
+        ],
+        "monitoring": 27
+      },
+      "price_dates": {
+        "crude": "12/24",
+        "products": "12/24"
+      }
     },
     {
       "date": "2026-12-25",
       "slot": "evening",
-      "status": "daily-source-unavailable",
-      "committee_source_published": true,
-      "reason": "Daily HTML missing/wrong date: 2026-12-25",
-      "assembly_view": "independent-date-index"
+      "status": "complete",
+      "bundle": {
+        "date": "2026-12-25",
+        "slot": "evening",
+        "daily": true,
+        "committees": {
+          "industry": 0,
+          "climate_labor": 1,
+          "finance": 0
+        },
+        "oil": [
+          {
+            "date": "2026-12-25",
+            "slot": "evening",
+            "articles": 0
+          }
+        ],
+        "monitoring": 27
+      },
+      "price_dates": {
+        "crude": "12/24",
+        "products": "12/24"
+      }
     },
     {
       "date": "2026-12-26",
       "slot": "morning",
-      "status": "daily-source-unavailable",
-      "committee_source_published": true,
-      "reason": "Daily HTML missing/wrong date: 2026-12-26",
-      "assembly_view": "independent-date-index"
+      "status": "complete",
+      "bundle": {
+        "date": "2026-12-26",
+        "slot": "morning",
+        "daily": true,
+        "committees": {
+          "industry": 0,
+          "climate_labor": 0,
+          "finance": 2
+        },
+        "oil": [
+          {
+            "date": "2026-12-26",
+            "slot": "morning",
+            "articles": 2
+          },
+          {
+            "date": "2026-12-25",
+            "slot": "night",
+            "articles": 0
+          }
+        ],
+        "monitoring": 27
+      },
+      "price_dates": {
+        "crude": "12/24",
+        "products": "12/24"
+      }
     },
     {
       "date": "2026-12-26",
       "slot": "evening",
-      "status": "daily-source-unavailable",
-      "committee_source_published": true,
-      "reason": "Daily HTML missing/wrong date: 2026-12-26",
-      "assembly_view": "independent-date-index"
+      "status": "complete",
+      "bundle": {
+        "date": "2026-12-26",
+        "slot": "evening",
+        "daily": true,
+        "committees": {
+          "industry": 2,
+          "climate_labor": 0,
+          "finance": 1
+        },
+        "oil": [
+          {
+            "date": "2026-12-26",
+            "slot": "evening",
+            "articles": 0
+          }
+        ],
+        "monitoring": 27
+      },
+      "price_dates": {
+        "crude": "12/24",
+        "products": "12/24"
+      }
     },
     {
       "date": "2026-12-27",
       "slot": "morning",
-      "status": "daily-source-unavailable",
-      "committee_source_published": true,
-      "reason": "Daily HTML missing/wrong date: 2026-12-27",
-      "assembly_view": "independent-date-index"
+      "status": "complete",
+      "bundle": {
+        "date": "2026-12-27",
+        "slot": "morning",
+        "daily": true,
+        "committees": {
+          "industry": 1,
+          "climate_labor": 1,
+          "finance": 0
+        },
+        "oil": [
+          {
+            "date": "2026-12-27",
+            "slot": "morning",
+            "articles": 1
+          },
+          {
+            "date": "2026-12-26",
+            "slot": "night",
+            "articles": 0
+          }
+        ],
+        "monitoring": 27
+      },
+      "price_dates": {
+        "crude": "12/24",
+        "products": "12/24"
+      }
     },
     {
       "date": "2026-12-27",
       "slot": "evening",
-      "status": "daily-source-unavailable",
-      "committee_source_published": true,
-      "reason": "Daily HTML missing/wrong date: 2026-12-27",
-      "assembly_view": "independent-date-index"
+      "status": "complete",
+      "bundle": {
+        "date": "2026-12-27",
+        "slot": "evening",
+        "daily": true,
+        "committees": {
+          "industry": 0,
+          "climate_labor": 1,
+          "finance": 1
+        },
+        "oil": [
+          {
+            "date": "2026-12-27",
+            "slot": "evening",
+            "articles": 0
+          }
+        ],
+        "monitoring": 27
+      },
+      "price_dates": {
+        "crude": "12/24",
+        "products": "12/24"
+      }
     },
     {
       "date": "2026-12-28",
@@ -471,7 +686,7 @@
       "date": "2026-12-29",
       "slot": "evening",
       "status": "pending-cutoff",
-      "reason": "17:00 KST 수집 마감 전",
+      "reason": "2026-12-29 17:00 KST 이전. 17:04 자동 발간 및 배포 후 온라인 파일 해시 대조 예정.",
       "price_dates": {
         "crude": "12/28",
         "products": "12/28"

@@ -737,7 +737,10 @@ def render_schedules(data: Mapping[str, Any]) -> str:
         rows.append(f'<tr class="schedule-row"><td class="schedule-time">{esc(time)}</td><td class="schedule-main">{esc(title)}{rel_html}</td><td class="schedule-attendees">{esc(attendees)}</td></tr>')
     if not rows:
         validation = dict_of(dict_of(data.get("automation")).get("validation"))
-        if validation.get("today_schedule_parse_failed") or validation.get("today_schedule_status") == "parse_failed":
+        if validation.get('today_schedule_status') == 'reviewed_scope_no_industry_schedule':
+            title = '확인한 공개 일정 중 산업 일정 미수록'
+            rel = validation.get('schedule_scope_note', '')
+        elif validation.get("today_schedule_parse_failed") or validation.get("today_schedule_status") == "parse_failed":
             title = "금일 주요 일정 데이터 확인 필요"
             rel = "일정 원문 수집 또는 파싱 결과 확인 필요."
         else:

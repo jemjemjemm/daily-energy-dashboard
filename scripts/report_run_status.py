@@ -46,6 +46,19 @@ def force_enabled(args: argparse.Namespace) -> bool:
     return args.force or os.environ.get("FORCE_RUN", "").lower() == "true"
 
 
+def update_publication_matrix(root: Path, day: str, slot: str, bundle: dict) -> None:
+    for path in (root / 'data/publication').glob('*.status.json'):
+        matrix = json.loads(path.read_text(encoding='utf-8'))
+        matches = [s for s in matrix.get('slots', []) if s.get('date') == day and s.get('slot') == slot]
+        if not matches:
+            continue
+        for entry in matches:
+            entry.clear()
+            entry.update(date=day, slot=slot, status='complete', bundle=bundle)
+        matrix['generated_at'] = datetime.now(KST).isoformat()
+        atomic_write_json(path, matrix)
+
+
 def main() -> int:
     args = parse_args()
     path = done_path(args.status_dir, args.date, args.report_slot)
@@ -76,6 +89,7 @@ def main() -> int:
         "bundle": bundle,
     }
     atomic_write_json(path, payload)
+    update_publication_matrix(ROOT, args.date, args.report_slot, bundle)
     print(f"[OK] marked done: {path}")
     return 0
 

@@ -5,6 +5,10 @@ from __future__ import annotations
 import argparse, json, sys
 from datetime import date, timedelta
 from pathlib import Path
+try:
+    from scripts.reviewed_schedule_source import is_reviewed_wire
+except ImportError:
+    from reviewed_schedule_source import is_reviewed_wire
 
 try:
     from scripts.kr_holidays import KOREAN_HOLIDAYS_2026 as HOLIDAYS_2026
@@ -69,7 +73,18 @@ def check(path: Path) -> list[str]:
         candidate_count_int = int(today_candidate_count or 0)
     except Exception:
         candidate_count_int = 0
-    if candidate_count_int > 0 and (not schedules or has_placeholder_schedule):
+    reviewed_empty = False
+    if validation.get('today_schedule_status') == 'reviewed_scope_no_industry_schedule':
+        try:
+            source = json.loads((path.parent.parent / 'schedules' / f'{target}.json').read_text(encoding='utf-8'))
+            reviewed_empty = (is_reviewed_wire(source) and not source.get('items')
+                              and auto.get('today_source_url') == source.get('url')
+                              and validation.get('schedule_scope_note') == source['source_review']['limitation'])
+        except (OSError, ValueError, KeyError):
+            pass
+        if not reviewed_empty:
+            errors.append(f'{path}: verified holiday schedule scope evidence missing')
+    if candidate_count_int > 0 and (has_placeholder_schedule or (not schedules and not reviewed_empty)):
         errors.append(f'{path}: 금일 일정 후보가 있으나 report schedules가 비어 있거나 fallback 상태')
 
     # 정상 수집에서는 대표 기사를 요구한다. 다만 모든 외부 뉴스 수집기가
