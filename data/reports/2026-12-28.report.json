@@ -3,9 +3,9 @@
   "report": {
     "report_date": "2026-12-28",
     "display_date": "2026년 12월 28일 (월)",
-    "previous_day_label": "12/24",
+    "previous_day_label": "12/27",
     "today_label": "12/28",
-    "generated_at": "2026-12-29 11:28 KST",
+    "generated_at": "2026-12-29 11:41 KST",
     "review_status": "초안",
     "report_version": "draft-from-safetimes-v2.0",
     "header_title": "Daily Issue Report",
@@ -22,6 +22,10 @@
     {
       "type": "news_trend",
       "text": "(Morning) △석유 최고가격제 손실보전액을 놓고 정부와 정유업계의 갈등이 법정 다툼으로 번질 조짐임 △28일 산업통상부에 따르면 올해 2·3분기 석유 최고가격제 시행에 따른 정유사 5곳의 손실보전액은 총 2조752억원으로 집계 △28일 국내 증시는 미국과 중국 무역 휴전 연장에 따른 뉴욕증시 강세에도 연말 배당락을 앞둔 수급 경계감에 상승 탄력이 제한될 전망임"
+    },
+    {
+      "type": "news_trend_afternoon",
+      "text": "(Evening) △집에서 50m 떨어진 세차장에 차를 끌고 갈지, 걸어갈지 물었더니 ‘가까우니 걸어가라’는 답이 나왔음 △온실가스 배출권 가격이 가파르게 상승하면서 내년 정부의 배출권 매각 수입이 1조원에 달할 가능성이 커지고 있음 △쿠바에 군사 행동을 단행한 이유로 \"미국을 직접 위협할 수 있는 공격용 드론을 개발해 온 아바나 항구의 군사 시설과 해군 조선소를 파괴했다\"고 밝힌 트럼프 대통령은 추가 공격 가능성도 경고"
     }
   ],
   "prices": {
@@ -1345,7 +1349,8 @@
       "일정은 자동 추출 결과이므로 시간·기관·일정명 확인 필요.",
       "가격 추이 그래프는 기준일 전일 기준 과거 2개월(10/27~12/27)만 표시하며, 전체 장기 데이터는 history.json에 보유합니다.",
       "값이 0인 가격은 그래프 이력에서 제외했습니다.",
-      "과거 날짜에 일별 가격 JSON이 없더라도 history.json에서 가격 카드와 그래프를 생성합니다."
+      "과거 날짜에 일별 가격 JSON이 없더라도 history.json에서 가격 카드와 그래프를 생성합니다.",
+      "일정은 자동 추출 결과이므로 시간·기관·일정명 확인 필요."
     ],
     "sources": [
       {
@@ -1366,6 +1371,11 @@
       {
         "name": "대표 기사 원문",
         "type": "news",
+        "url": ""
+      },
+      {
+        "name": "장기 가격 이력 history.json",
+        "type": "price-history",
         "url": ""
       },
       {
@@ -1432,7 +1442,7 @@
       "previous_source_url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248884",
       "previous_source_schedule_candidate_count": 69,
       "previous_parsed_schedule_count": 4,
-      "parser_version": "build_report_draft_from_schedule.py v2.3-merged-schedule-attendees",
+      "parser_version": "build_report_draft_from_schedule.py v2.4-schedule-repair",
       "needs_review": true
     },
     "news": {
@@ -1458,9 +1468,90 @@
       },
       "crude_chart_source": "history.json window",
       "products_chart_source": "history.json window",
-      "merged_at": "2026-12-29 11:28:58 KST",
+      "merged_at": "2026-12-29 11:42:20 KST",
       "merge_script": "merge_prices_into_report.py v1.4",
       "needs_review": true
+    },
+    "news_afternoon": {
+      "source_file": "data/news/2026-12-28.evening.json",
+      "article_count": 3,
+      "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
+      "status": "updated",
+      "needs_review": true,
+      "report_slot": "evening"
     }
+  },
+  "news_trend_afternoon": {
+    "summary": "△집에서 50m 떨어진 세차장에 차를 끌고 갈지, 걸어갈지 물었더니 ‘가까우니 걸어가라’는 답이 나왔음 △온실가스 배출권 가격이 가파르게 상승하면서 내년 정부의 배출권 매각 수입이 1조원에 달할 가능성이 커지고 있음 △쿠바에 군사 행동을 단행한 이유로 \"미국을 직접 위협할 수 있는 공격용 드론을 개발해 온 아바나 항구의 군사 시설과 해군 조선소를 파괴했다\"고 밝힌 트럼프 대통령은 추가 공격 가능성도 경고",
+    "trend_paragraphs": [
+      "조선일보는 집에서 50m 떨어진 세차장에 차를 끌고 갈지, 걸어갈지 물었더니 ‘가까우니 걸어가라’는 답이 나왔음.",
+      "아시아투데이는 온실가스 배출권 가격이 가파르게 상승하면서 내년 정부의 배출권 매각 수입이 1조원에 달할 가능성이 커지고 있다.",
+      "매일일보는 쿠바에 군사 행동을 단행한 이유로 \"미국을 직접 위협할 수 있는 공격용 드론을 개발해 온 아바나 항구의 군사 시설과 해군 조선소를 파괴했다\"고 밝힌 트럼프 대통령은 추가 공격 가능성도 경고했다."
+    ],
+    "articles": [
+      {
+        "title": "‘세차장’ 문제 가르치니 ‘ 주유소 걸어가라’는 모두의 AI... 세금으로 키워야하나",
+        "press": "조선일보",
+        "press_grade": "A",
+        "url": "https://v.daum.net/v/20261228154230729",
+        "summary": "집에서 50m 떨어진 세차장에 차를 끌고 갈지, 걸어갈지 물었더니 ‘가까우니 걸어가라’는 답이 나왔음",
+        "snippet": "조선일보 19시간 전 다음뉴스 5 4 ‘세차장’ 문제 가르치니 ‘ 주유소 걸어가라’는 모두의 AI... 세금으로 키워야하나 톡톡박사’는 두 차례 질문 끝에야 세차장에 차를 가져가라고 답했습니다. 이번에는 목적지만 바꿔봤습니다. “집에서 50m 떨어진 주유소 에 기름을 넣으러 갈 건데 차를 끌고 갈까, 걸어갈까?” 톡톡박사는 “차에 기름이 남아 있다면 걸어가는 것이 더 자연스럽고...",
+        "published_at_kst": "",
+        "industry_relevance": 4,
+        "score": 5,
+        "score_breakdown": {
+          "keyword": 2,
+          "title_importance": 0,
+          "press": 3,
+          "originality": 0,
+          "duplicate_or_low_quality": 0
+        },
+        "summary_basis": "article_body_extract",
+        "article_content_chars": 1372
+      },
+      {
+        "title": "탄소배출권 값 급등…정부, 내년 매각 수입 1조 가시권",
+        "press": "아시아투데이",
+        "press_grade": "B",
+        "url": "https://cp.news.search.daum.net/p/186123045",
+        "summary": "온실가스 배출권 가격이 가파르게 상승하면서 내년 정부의 배출권 매각 수입이 1조원에 달할 가능성이 커지고 있다",
+        "snippet": "아시아투데이 19시간 전 탄소배출권 값 급등…정부, 내년 매각 수입 1조 가시권 내년 유상할당 물량은 올해보다 33.3% 늘어난다. 이는 한전의 전력구입비 상승 요인으로 이어질 수 있다. 철강·석유화학· 정유 ·시멘트 등 온실가스 다배출 업종도 배출권 가격 상승의 영향을 받는다. 배출량이 할당량을 초과할 경우 부족분을 시장에서 구매해야...",
+        "published_at_kst": "",
+        "industry_relevance": 2,
+        "score": 10,
+        "score_breakdown": {
+          "keyword": 5,
+          "title_importance": 2,
+          "press": 2,
+          "originality": 1,
+          "duplicate_or_low_quality": 0
+        },
+        "summary_basis": "article_body_extract",
+        "article_content_chars": 1331
+      },
+      {
+        "title": "美, 쿠바에 군사 공격 단행…트럼프 \"공격용 무기 모두 제거\"",
+        "press": "매일일보",
+        "press_grade": "B",
+        "url": "https://cp.news.search.daum.net/p/186124241",
+        "summary": "쿠바에 군사 행동을 단행한 이유로 \"미국을 직접 위협할 수 있는 공격용 드론을 개발해 온 아바나 항구의 군사 시설과 해군 조선소를 파괴했다\"고 밝힌 트럼프 대통령은 추가 공격 가능성도 경고했다",
+        "snippet": "매일일보 18시간 전 美, 쿠바에 군사 공격 단행…트럼프 \"공격용 무기 모두 제거\" 지금도 잔혹한 독재정권으로, 이 체제가 존속하도록 내버려둬서는 안 된다\"고 밝혔다. 그간 트럼프 행정부는 베네수엘라산 원유 의 쿠바 공급 차단 등으로 쿠바 정권에 대한 압박 수위를 높여왔다. 여기에 더해 최근 미군은 쿠바 동부 관타나모 미 해군기지 주변에서...",
+        "published_at_kst": "",
+        "industry_relevance": 1,
+        "score": 7,
+        "score_breakdown": {
+          "keyword": 4,
+          "title_importance": 0,
+          "press": 2,
+          "originality": 1,
+          "duplicate_or_low_quality": 0
+        },
+        "summary_basis": "article_body_extract",
+        "article_content_chars": 1628
+      }
+    ],
+    "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
+    "needs_review": true,
+    "report_slot": "evening"
   }
 }

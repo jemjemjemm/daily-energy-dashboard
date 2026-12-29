@@ -5,7 +5,7 @@
     "display_date": "2026년 12월 24일 (목)",
     "previous_day_label": "12/23",
     "today_label": "12/24",
-    "generated_at": "2026-12-29 11:27 KST",
+    "generated_at": "2026-12-29 11:41 KST",
     "review_status": "초안",
     "report_version": "draft-from-safetimes-v2.0",
     "header_title": "Daily Issue Report",
@@ -22,6 +22,10 @@
     {
       "type": "news_trend",
       "text": "(Morning) △정부의 석유 최고가격제 손실보전액에 대한 이의 제기 시한이 다가오면서 정유업계의 고민이 깊어지고 있음 △한국투자증권은 글로벌 석유제품 공급 부족으로 정제마진 강세가 지속되면서 에쓰오일(S-OIL)의 내년 영업이익이 올해보다 35.4% 증가할 것으로 내다봤다 △23일(현지시간) 로이터 통신에 따르면, 리비아 국영석유공사(NOC)의 마수드 술레만 회장은 이날 페이스북을 통해 하마다-자위야 송유관을 재개통하고 이를 통한 원유 수송을 재개했다고 밝혔음"
+    },
+    {
+      "type": "news_trend_afternoon",
+      "text": "(Evening) △글로벌 정유업황 호조에도 국내 정유사들은 원유 조달비 부담과 석유 최고가격제 등으로 내년 수익성 개선 폭이 제한될 수 있다는 관측이 나온다 △이란, 봉쇄 장기화에 수출 우회로 모색…판매 수익 '제로' 시나리오 대비 선박 정보업체 케이플러 소속 호마윤 팔라크샤히 애널리스트는 현재 수출길이 막혀 페르시아만 유조선에 저장된 이란산 석유가 △정부가 올해 3월부터 운영해 온 석유 최고가격제를 내년 중 단계적으로 해제하는 방안을 추진"
     }
   ],
   "prices": {
@@ -1388,7 +1392,8 @@
       "일정은 자동 추출 결과이므로 시간·기관·일정명 확인 필요.",
       "가격 추이 그래프는 기준일 전일 기준 과거 2개월(10/23~12/23)만 표시하며, 전체 장기 데이터는 history.json에 보유합니다.",
       "값이 0인 가격은 그래프 이력에서 제외했습니다.",
-      "과거 날짜에 일별 가격 JSON이 없더라도 history.json에서 가격 카드와 그래프를 생성합니다."
+      "과거 날짜에 일별 가격 JSON이 없더라도 history.json에서 가격 카드와 그래프를 생성합니다.",
+      "일정은 자동 추출 결과이므로 시간·기관·일정명 확인 필요."
     ],
     "sources": [
       {
@@ -1409,6 +1414,11 @@
       {
         "name": "대표 기사 원문",
         "type": "news",
+        "url": ""
+      },
+      {
+        "name": "장기 가격 이력 history.json",
+        "type": "price-history",
         "url": ""
       },
       {
@@ -1475,7 +1485,7 @@
       "previous_source_url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248836",
       "previous_source_schedule_candidate_count": 95,
       "previous_parsed_schedule_count": 3,
-      "parser_version": "build_report_draft_from_schedule.py v2.3-merged-schedule-attendees",
+      "parser_version": "build_report_draft_from_schedule.py v2.4-schedule-repair",
       "needs_review": true
     },
     "news": {
@@ -1501,9 +1511,90 @@
       },
       "crude_chart_source": "history.json window",
       "products_chart_source": "history.json window",
-      "merged_at": "2026-12-29 11:28:14 KST",
+      "merged_at": "2026-12-29 11:41:52 KST",
       "merge_script": "merge_prices_into_report.py v1.4",
       "needs_review": true
+    },
+    "news_afternoon": {
+      "source_file": "data/news/2026-12-24.evening.json",
+      "article_count": 3,
+      "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
+      "status": "updated",
+      "needs_review": true,
+      "report_slot": "evening"
     }
+  },
+  "news_trend_afternoon": {
+    "summary": "△글로벌 정유업황 호조에도 국내 정유사들은 원유 조달비 부담과 석유 최고가격제 등으로 내년 수익성 개선 폭이 제한될 수 있다는 관측이 나온다 △이란, 봉쇄 장기화에 수출 우회로 모색…판매 수익 '제로' 시나리오 대비 선박 정보업체 케이플러 소속 호마윤 팔라크샤히 애널리스트는 현재 수출길이 막혀 페르시아만 유조선에 저장된 이란산 석유가 △정부가 올해 3월부터 운영해 온 석유 최고가격제를 내년 중 단계적으로 해제하는 방안을 추진",
+    "trend_paragraphs": [
+      "이데일리는 글로벌 정유업황 호조에도 국내 정유사들은 원유 조달비 부담과 석유 최고가격제 등으로 내년 수익성 개선 폭이 제한될 수 있다는 관측이 나온다.",
+      "뉴스1는 이란, 봉쇄 장기화에 수출 우회로 모색…판매 수익 '제로' 시나리오 대비 선박 정보업체 케이플러 소속 호마윤 팔라크샤히 애널리스트는 현재 수출길이 막혀 페르시아만 유조선에 저장된 이란산 석유가 4300만 배럴로.",
+      "연합뉴스는 정부가 올해 3월부터 운영해 온 석유 최고가격제를 내년 중 단계적으로 해제하는 방안을 추진한다."
+    ],
+    "articles": [
+      {
+        "title": "운임 고공행진에 최고가격제까지… 정유사 , 내년 수익성 개선 복병",
+        "press": "이데일리",
+        "press_grade": "A",
+        "url": "https://v.daum.net/v/20261224143832202",
+        "summary": "글로벌 정유업황 호조에도 국내 정유사들은 원유 조달비 부담과 석유 최고가격제 등으로 내년 수익성 개선 폭이 제한될 수 있다는 관측이 나온다",
+        "snippet": "이데일리 2026.12.24 다음뉴스 운임 고공행진에 최고가격제까지… 정유사 , 내년 수익성 개선 복병 불확실성이 지속되면서 내년에도 해상 운임이 예년보다 높은 수준을 유지할 것으로 점쳐진다. 글로벌 정유업황 호조에도 국내 정유사 들은 원유 조달비 부담과 석유 최고가격제 등으로 내년 수익성 개선 폭이 제한될 수 있다는 관측이 나온다. 24일 로이터통신에...",
+        "published_at_kst": "",
+        "industry_relevance": 5,
+        "score": 12,
+        "score_breakdown": {
+          "keyword": 5,
+          "title_importance": 4,
+          "press": 3,
+          "originality": 0,
+          "duplicate_or_low_quality": 0
+        },
+        "summary_basis": "article_body_extract",
+        "article_content_chars": 1704
+      },
+      {
+        "title": "美봉쇄에 이란 원유 수출 사실상 '제로'…\"내달 마지막 대금 수령\"",
+        "press": "뉴스1",
+        "press_grade": "A",
+        "url": "https://v.daum.net/v/20261224155007703",
+        "summary": "이란, 봉쇄 장기화에 수출 우회로 모색…판매 수익 '제로' 시나리오 대비 선박 정보업체 케이플러 소속 호마윤 팔라크샤히 애널리스트는 현재 수출길이 막혀 페르시아만 유조선에 저장된 이란산 석유가 4300만 배럴로",
+        "snippet": "뉴스1 2026.12.24 다음뉴스 3 美봉쇄에 이란 원유 수출 사실상 '제로'…\"내달 마지막 대금 수령\" 재판매 및 DB금지) 2026.04.20. ⓒ AFP=뉴스1 (서울=뉴스1) 이정환 기자 = 이란이 미국의 해상봉쇄 여파로 이르면 내년 초 기존 원유 수출대금 유입마저 끊길 것으로 보인다는 전망이 나왔다. 뉴욕타임스(NYT)는 23일(현지시간) 이란이 경제 제재에도 지난해 하루...",
+        "published_at_kst": "",
+        "industry_relevance": 4,
+        "score": 10,
+        "score_breakdown": {
+          "keyword": 3,
+          "title_importance": 2,
+          "press": 3,
+          "originality": 2,
+          "duplicate_or_low_quality": 0
+        },
+        "summary_basis": "article_body_extract",
+        "article_content_chars": 1937
+      },
+      {
+        "title": "석유 최고가격제 내년 해제 추진",
+        "press": "연합뉴스",
+        "press_grade": "A",
+        "url": "https://v.daum.net/v/20261224140229424",
+        "summary": "정부가 올해 3월부터 운영해 온 석유 최고가격제를 내년 중 단계적으로 해제하는 방안을 추진한다",
+        "snippet": "연합뉴스 2026.12.24 다음뉴스 석유 최고가격제 내년 해제 추진 가격제를 내년 중 단계적으로 해제하는 방안을 추진한다. 국제유가 안정세가 이어지는 가운데 비상 가격통제 조치를 정상화하되 유류세 조정과 유가보조금 등을 통해 해제 과정에서 발생할 수 있는 소비자 부담을 최소화한다는 방침이다. 재정경제부는 지난 22...",
+        "published_at_kst": "",
+        "industry_relevance": 4,
+        "score": 12,
+        "score_breakdown": {
+          "keyword": 5,
+          "title_importance": 4,
+          "press": 3,
+          "originality": 0,
+          "duplicate_or_low_quality": 0
+        },
+        "summary_basis": "article_body_extract",
+        "article_content_chars": 275
+      }
+    ],
+    "source": "Naver News Search HTML + Daum News Search HTML + Google News RSS (naver_html+daum_html)",
+    "needs_review": true,
+    "report_slot": "evening"
   }
 }
