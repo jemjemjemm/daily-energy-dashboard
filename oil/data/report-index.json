@@ -1,5 +1,45 @@
 [
   {
+    "base_date": "2027-01-02",
+    "slot": "morning",
+    "label": "'27.1.2. Morning Report",
+    "period": "2027-01-02 00:00 ~ 2027-01-02 08:00",
+    "html_path": "reports/2027-01-02-morning.html",
+    "json_path": "data/reports/2027-01-02-morning.json",
+    "period_start": "2027-01-02T00:00:00+09:00",
+    "period_end": "2027-01-02T08:00:00+09:00",
+    "total_deduped_count": 1,
+    "total_ok_count": 0,
+    "total_review_count": 1,
+    "total_excluded_count": 1,
+    "grade_counts": {
+      "A": 0,
+      "B": 1,
+      "C": 0
+    },
+    "generated_at": "2027-01-02T12:32:47.437558+09:00"
+  },
+  {
+    "base_date": "2027-01-01",
+    "slot": "night",
+    "label": "'27.1.1. Night Report",
+    "period": "2027-01-01 17:00 ~ 2027-01-02 00:00",
+    "html_path": "reports/2027-01-01-night.html",
+    "json_path": "data/reports/2027-01-01-night.json",
+    "period_start": "2027-01-01T17:00:00+09:00",
+    "period_end": "2027-01-02T00:00:00+09:00",
+    "total_deduped_count": 0,
+    "total_ok_count": 0,
+    "total_review_count": 0,
+    "total_excluded_count": 0,
+    "grade_counts": {
+      "A": 0,
+      "B": 0,
+      "C": 0
+    },
+    "generated_at": "2027-01-02T12:27:57.732992+09:00"
+  },
+  {
     "base_date": "2027-01-01",
     "slot": "evening",
     "label": "'27.1.1. Evening Report",
